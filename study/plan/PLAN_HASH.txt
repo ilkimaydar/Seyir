@@ -79,19 +79,19 @@ Sixth version of the analysis, fixed at 2026-12-24T15:42:56Z, AFTER CP4-R1 had b
 
 Plan R2 (longer time horizons for every tree, after the closure reading P6-CP4-06) and its code, fixed at 2026-12-24T16:58:56Z, before CP4-R2_horizon and CP4-R2b_horizon_aircraft were placed. PLAN.md, PLAN_ADDENDUM_S.md and PLAN_R1.md unchanged. No page count for a horizon above a quarter of the interval on a real track exists.
 3779373f0f5ef43fd6cb82acb11ed836d88c7be7693baf050cb1abe7b7e540fa  PLAN_R2.md
-d0a7ccff10df91a0179347a398ba74184bf1e5e4ca5cc788efb8e4c2c93e0233  a file of ours
-ea6f57c046d24969136e2071a1945bef0193fb9352840c217555c5723bc73762  a file of ours
-ad5a88ce4d98fa8c0df5dd2633284266cee6aaaee4bc64cc35e689c68597f827  a file of ours
-3e7ae54951c1d92ce114520e6d1879fd1d790207825fa376ffa76cf10c212b78  a file of ours
-3b58594aff9c138b75632fc3886e6dfa893129efccb9b2cf8ee8f9aaa5d2fb91  a file of ours
-587cdb45db22c5ead8484e7d6349b6746afcf637ae5d4e1dcc176f37cc3bc418  a file of ours
-6d24fa606bd8b5b69d86cf9af933b5c113672a92b5ba19511af1c6ccc896ff40  a file of ours
-1dec389444b20e617889a3f42c4f98948c9d7b0213169a9de7e575f46fe63b4e  a file of ours
-65119d466803f601ff301b87cebd758643f45c42c781f17be1ea838a20588ae9  a file of ours
-06fb15112d219756bf70c0f9ecb139026cf9de71530b8d49d2f5de02da6eddef  a file of ours
-c5ddaafa6a43c29ca1170bf3a57a1ed4c382bad9ef88571762fd08ce48aa393f  a file of ours
-caacc290f3eda5d21b5b82fedb3a52a853d437b2e7b33b570d97c970a8513515  a file of ours
-c1e8ef31a2a9ca6139ef9217c2e1b66aa5d49554c18be71c1f64bac0910f5d7a  a file of ours
+d0a7ccff10df91a0179347a398ba74184bf1e5e4ca5cc788efb8e4c2c93e0233  code/engine/boxes.cpp
+ea6f57c046d24969136e2071a1945bef0193fb9352840c217555c5723bc73762  code/engine/boxes.py
+ad5a88ce4d98fa8c0df5dd2633284266cee6aaaee4bc64cc35e689c68597f827  code/experiment.py
+3e7ae54951c1d92ce114520e6d1879fd1d790207825fa376ffa76cf10c212b78  code/horizon.py
+3b58594aff9c138b75632fc3886e6dfa893129efccb9b2cf8ee8f9aaa5d2fb91  code/read_ais.py
+587cdb45db22c5ead8484e7d6349b6746afcf637ae5d4e1dcc176f37cc3bc418  code/rival.py
+6d24fa606bd8b5b69d86cf9af933b5c113672a92b5ba19511af1c6ccc896ff40  code/short.py
+1dec389444b20e617889a3f42c4f98948c9d7b0213169a9de7e575f46fe63b4e  code/stored.json
+65119d466803f601ff301b87cebd758643f45c42c781f17be1ea838a20588ae9  code/stored_r2.json
+06fb15112d219756bf70c0f9ecb139026cf9de71530b8d49d2f5de02da6eddef  code/streams.py
+c5ddaafa6a43c29ca1170bf3a57a1ed4c382bad9ef88571762fd08ce48aa393f  code/tests/test_corner.py
+caacc290f3eda5d21b5b82fedb3a52a853d437b2e7b33b570d97c970a8513515  code/tests/test_engine.py
+c1e8ef31a2a9ca6139ef9217c2e1b66aa5d49554c18be71c1f64bac0910f5d7a  code/tests/test_properties.py
 
 Seventh version of the analysis, for plan R2, fixed at 2026-12-24T17:03:28Z, while CP4-R2_horizon was running and before any of its results was seen. New: the rows of a tree that took a longer horizon take the place of its old ones (analyse.py: moved, renewed; recount.py: longer, fresh; make_numbers.py). Tried on made-up rows: recount.py agrees in 1,429 of 1,429.
 24cea8ab49c952c2dfc2c62879af328be082b0b6f07200350996018ff7f816fd  code/analyse.py
