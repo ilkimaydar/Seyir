@@ -14,6 +14,7 @@ The notebook `Seyir_Benchmarks.ipynb` at the top of the repository repeats the m
 | `code/streams.py`, `code/read_ais.py` | public tracks of ships and aircraft, growth curves of the position error, thinned reports |
 | `code/experiment.py`, `code/short.py` | the measurements and the order in which they were run |
 | `code/rival.py`, `code/stored.json` | the later runs with the TPR-tree over corner points, and the growth curves, settings and checksums of the first runs that they use |
+| `code/horizon.py`, `code/stored_r2.json` | the last runs, with longer time horizons for every tree, and the stored pages that they are compared with |
 | `code/public_tree.py` | our tree without the core against the TPR-tree of libspatialindex |
 | `code/analyse.py`, `code/derive.py`, `code/recount.py` | all numbers, intervals and hypotheses from the rows of the runs; the few numbers that need one more step; the same numbers a second time by a program that shares no code with the first |
 | `code/make_tables.py` | the tables of `../results_seyir/tables/` from the output of `analyse.py` |
@@ -24,7 +25,7 @@ The notebook `Seyir_Benchmarks.ipynb` at the top of the repository repeats the m
 | `results/numbers.json` | the numbers that we state, each with its file |
 | `results/logs/` | logs of the runs, the tests and the checks of the statements |
 | `tables/` | rows behind the drawn points |
-| `plan/` | the plan, its addendum for the short runs, the plan of the later runs (`PLAN_R1.md`), and the checksums that were taken before the runs |
+| `plan/` | the plan, its addendum for the short runs, the plans of the later runs (`PLAN_R1.md` for the tree over corner points, `PLAN_R2.md` for the longer horizons), and the checksums that were taken before the runs |
 
 ## By hand
 ```
@@ -33,6 +34,7 @@ python3 -m pytest -q tests                             # engine against brute fo
 python3 verify_theory.py                               # the statements by numbers
 python3 short.py ships --minutes 26                    # ships; aircraft and time are the two other runs; --mock rehearses without network
 python3 rival.py pages --minutes 19                    # the tree over corner points on the same streams; rival.py time measures all trees in one session
+python3 horizon.py --part ships --minutes 17           # longer time horizons for every tree; --part aircraft for the aircraft
 python3 analyse.py ../results/runs ../my_analysis      # all numbers again from the stored rows
 python3 recount.py ../results/runs ../results/numbers.json      # the same numbers from a second program
 python3 make_tables.py ../my_analysis ../my_tables
@@ -40,10 +42,11 @@ python3 make_tables.py ../my_analysis ../my_tables
 Python 3.10 or newer, numpy, pyarrow, g++ 13; for the tests also pytest and hypothesis, for `public_tree.py` Rtree, for faster reading of the aircraft files orjson. Versions of our runs stand in every result file.
 
 ## What to know about the runs
-- **Two sets of runs.** The first set (`plan/PLAN.md`, `plan/PLAN_ADDENDUM_S.md`; files `pages_`, `structures_`, `truth_` and `time_` in `results/runs`) tested what we had expected. The tree over corner points came later, after a reader had asked for it, with a plan of its own (`plan/PLAN_R1.md`, files with `corner` in the name). Two of the earlier methods ran again as a check: for ships all 8,736 rows of pages and answers equal the stored ones, and all 960 rows of the timing stream.
+- **Three sets of runs.** The first set (`plan/PLAN.md`, `plan/PLAN_ADDENDUM_S.md`; files `pages_`, `structures_`, `truth_` and `time_` in `results/runs`) tested what we had expected. The tree over corner points came later, after a reader had asked for it, with a plan of its own (`plan/PLAN_R1.md`, files with `corner` in the name). Two of the earlier methods ran again as a check: for ships all 8,736 rows of pages and answers equal the stored ones, and all 960 rows of the timing stream. The longer horizons came last (`plan/PLAN_R2.md`, files with `horizon` in the name).
 - **Aircraft of the later run.** They are a second draw of the report times. The parallel reader numbered the aircraft in the order in which its processes delivered them, and the random time of the first report follows this number; files, objects and reports are the same. The two runs are therefore compared only within themselves (keys `aircraft.again.*`). `streams.py` now keeps the order of the archive.
 - **Times.** The times that we state come from the later session (`time_corner_ships.csv`, keys `trees.*`), in which all trees were measured together. The first session (`time_ships.csv`, keys `time.*`) decides the row H5 of `../results_seyir/tables/expected.csv`. The ratios between the methods agree: our tree against the rectangle 0.42 and 0.44 for the certain list, 1.01 and 1.07 for the possible one, 1.87 and 1.86 for updates.
-- **Settings.** Every tree got five time horizons (0, 1/32, 1/16, 1/8, 1/4 of the interval between two reports), the time buckets four lengths and four cell sizes, the corner points also two sides of the zone in their cost. The choice was made on 20 July 2024 by the pages for both lists together; `tuning_*.csv` holds every setting that was tried.
+- **Settings.** Every tree first got five time horizons (0, 1/32, 1/16, 1/8, 1/4 of the interval between two reports), the time buckets four lengths and four cell sizes, the corner points also two sides of the zone in their cost. The choice was made on 20 July 2024 by the pages for both lists together; `tuning_*.csv` holds every setting that was tried.
+- **Longer horizons.** The shortest side had taken the end of this grid at 15 and 30 minutes, so all trees later also got 1/2, 1 and 2 intervals on the same day. At 15, 30 and 60 minutes for ships and at 15 minutes for aircraft (`tuning_horizon_aircraft.csv`) no tree chose a longer one. For ships at 5 minutes four trees did: rectangle 150 seconds, shortest side 150, shortest side with our weight 300, core with the weight 600. As the plan says, their new rows replace the old ones (`analyse.py`), and the control at one minute takes the same shares of the interval. With the choice from the short grid our tree had read 0.88 in place of 0.97 times the pages of the better rectangle for the certain list at 5 minutes, and 1.01 in place of 1.07 times for the possible one; at one minute it was 0.95 in place of 0.99. We state the later numbers. The aircraft at 5 minutes keep the short grid. All 180 old settings gave the stored pages again.
 - **A sharper test.** No box is ever shorter than the core was when it was drawn, so a page could also be skipped if the zone is shorter than that. On the ships at 30 and 60 minutes and on the aircraft this saved not one page, and we do without it (method `core, weighted, sharper test`).
 
 ## Data

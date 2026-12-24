@@ -70,7 +70,7 @@ for method in ("core, weighted", "corner points, best path", "rectangle", "short
 | part | machine | time |
 |---|---|---|
 | package, verification, tables, figures | any Linux computer with g++ | minutes |
-| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13, g++ 13.3 | 45 minutes together |
+| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13, g++ 13.3 | 51 minutes together |
 
 No graphics processor was used.
 
@@ -94,6 +94,8 @@ python verify_seyir_harness.py      # all methods against a loop over all object
 | time | times in memory, up to 8 days laid over one another (the machine must be alone) | 4.0 |
 | corner | the TPR-tree over corner points on the same days of ships, and on aircraft | 9.4 |
 | corner_time | times of all trees in one session (the machine must be alone) | 3.4 |
+| horizon | longer time horizons for every tree, and the test days again for the trees that chose one | 5.0 |
+| horizon_aircraft | the same horizons for aircraft on the training day (no tree chose a longer one) | 1.4 |
 
 ### 3. Tables and figures from the stored results
 
@@ -114,7 +116,8 @@ Ships in United States waters on eight days of 2024 and aircraft on four days, t
 
 * **Who is certainly in the zone.** With one report every 15 minutes the core opens 71 percent of the pages of the best tree without cores (95 percent interval 69 to 74), with one per hour 61 percent (59 to 64), and for aircraft at 15 minutes 50 percent (47 to 53).
 * **The core counts, not our way to group the boxes.** A TPR-tree that takes the lower and the upper sides of a box for one moving point in four dimensions stores the same entries as our tree. We measured it later, after a reader had asked for it. For the certain ships it does about as well: with one report every 15, 30 and 60 minutes our tree opens 0.93, 1.01 and 1.03 times its pages. Both are in the package.
-* **Who may be there.** For ships this list takes 0.95 to 1.02 times the pages of the enclosing rectangle.
+* **Who may be there.** For ships this list takes 0.95 to 1.07 times the pages of the enclosing rectangle, the most with one report every five minutes.
+* **The same chance for every tree.** The insertion of each tree looks ahead over a time horizon that we chose on another day. One rival had taken the longest horizon that we first tried, so we later gave every tree three longer ones, up to two report intervals. With reports every 15, 30 and 60 minutes no tree chose one of them. Every five minutes four trees did, ours too, and our lead over the rectangle there fell from 12 to 3 percent. All tables, figures and numbers here are those after this run.
 * **Right or wrong.** On days that were not used for the settings at most 0.015 percent of the certain answers were wrong and at most 0.009 percent of the objects in a zone were missing from the longer list.
 * **Two expectations failed.** The longer list of aircraft at 15 minutes takes 1.11 times the pages of the rectangle, and we had allowed 1.10. One extrapolated place per ship errs for 4.6 percent of the ships in zones of 5 km at 30 minutes, and we had expected 5 percent or more. `results_seyir/tables/expected.csv` lists all twelve rows of our plan; the aircraft at 15 minutes stand in two of them.
 
@@ -127,7 +130,7 @@ Ships in United States waters on eight days of 2024 and aircraft on four days, t
 
 ## Where it does not help
 
-* **Objects that report often or lie far apart.** Their boxes are small compared with the region of a page, and the core saves hardly anything: with one report per minute 5 percent of the pages. Enclosing rectangles are then the simpler choice.
+* **Objects that report often or lie far apart.** Their boxes are small compared with the region of a page, and the core saves hardly anything: 3 percent of the pages with one report every five minutes and 1 percent with one per minute, where the 95 percent interval (0.94 to 1.04 times the pages) allows for no gain at all. The possible list costs up to 7 percent more pages there. Enclosing rectangles are then the simpler choice.
 * **Only the possible objects are asked for.** The enclosing rectangle alone answers that question. For the state in 15 minutes the core even reads 9 percent more pages for this list.
 * **Aircraft.** With one report every 15 minutes our tree opens 22 percent more pages than the TPR-tree over corner points for the certain list (12 to 32), and 16 percent more for the possible one. Take `method="corner points, best path"` there.
 * **Many updates, few questions.** An update takes 25.1 microseconds in place of 13.5 with the usual insertion into rectangles (112,418 ships in memory).

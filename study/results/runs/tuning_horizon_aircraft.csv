@@ -1,0 +1,81 @@
+source,gap_min,method,pages_per_query,new,H,Q
+aircraft,15.0,rectangle,27.4568,0,0.0,
+aircraft,15.0,rectangle,29.1208,0,28.125,
+aircraft,15.0,rectangle,29.8828,0,112.5,
+aircraft,15.0,rectangle,35.9948,1,450.0,
+aircraft,15.0,rectangle,33.3288,0,225.0,
+aircraft,15.0,rectangle,28.3336,0,56.25,
+aircraft,15.0,rectangle,40.3416,1,900.0,
+aircraft,15.0,rectangle,42.8188,1,1800.0,
+aircraft,15.0,"rectangle, best path",31.5296,0,56.25,
+aircraft,15.0,"rectangle, best path",38.138,0,225.0,
+aircraft,15.0,"rectangle, best path",58.304,1,1800.0,
+aircraft,15.0,"rectangle, best path",54.9908,1,900.0,
+aircraft,15.0,"rectangle, best path",43.9116,1,450.0,
+aircraft,15.0,"rectangle, best path",33.1332,0,112.5,
+aircraft,15.0,"rectangle, best path",31.5404,0,28.125,
+aircraft,15.0,shortest side,22.7374,0,0.0,
+aircraft,15.0,shortest side,23.4586,0,28.125,
+aircraft,15.0,"rectangle, best path",33.5204,0,0.0,
+aircraft,15.0,shortest side,23.2048,0,56.25,
+aircraft,15.0,shortest side,23.805,0,112.5,
+aircraft,15.0,shortest side,27.4,0,225.0,
+aircraft,15.0,shortest side,27.9486,1,450.0,
+aircraft,15.0,shortest side,30.5646,1,900.0,
+aircraft,15.0,shortest side,35.5664,1,1800.0,
+aircraft,15.0,"shortest side, weighted",21.1382,0,0.0,
+aircraft,15.0,"shortest side, weighted",21.8696,0,56.25,
+aircraft,15.0,"shortest side, weighted",21.8348,0,28.125,
+aircraft,15.0,"shortest side, weighted",21.6804,0,112.5,
+aircraft,15.0,"shortest side, weighted",25.4028,0,225.0,
+aircraft,15.0,"shortest side, weighted",25.8604,1,450.0,
+aircraft,15.0,"shortest side, weighted",30.6624,1,900.0,
+aircraft,15.0,"shortest side, weighted",36.0948,1,1800.0,
+aircraft,15.0,core,20.226,0,0.0,
+aircraft,15.0,core,23.2488,0,28.125,
+aircraft,15.0,core,22.8628,0,56.25,
+aircraft,15.0,core,24.0182,0,112.5,
+aircraft,15.0,core,27.7126,0,225.0,
+aircraft,15.0,core,29.183,1,450.0,
+aircraft,15.0,core,31.0288,1,900.0,
+aircraft,15.0,core,33.7596,1,1800.0,
+aircraft,15.0,"core, weighted",17.4162,0,28.125,
+aircraft,15.0,"core, weighted",17.5482,0,0.0,
+aircraft,15.0,"core, weighted",18.0968,0,56.25,
+aircraft,15.0,"core, weighted",19.3058,0,112.5,
+aircraft,15.0,"core, weighted",25.395,0,225.0,
+aircraft,15.0,"core, weighted",28.486,1,450.0,
+aircraft,15.0,"core, weighted",29.0628,1,900.0,
+aircraft,15.0,corner points,16.2174,0,0.0,0.0
+aircraft,15.0,corner points,16.5928,0,0.0,130000.0
+aircraft,15.0,"core, weighted",35.8436,1,1800.0,
+aircraft,15.0,corner points,17.9934,0,28.125,130000.0
+aircraft,15.0,corner points,16.5184,0,28.125,0.0
+aircraft,15.0,corner points,18.0756,0,56.25,0.0
+aircraft,15.0,corner points,17.7414,0,56.25,130000.0
+aircraft,15.0,corner points,19.6708,0,112.5,0.0
+aircraft,15.0,corner points,18.8202,0,112.5,130000.0
+aircraft,15.0,corner points,21.1054,0,225.0,0.0
+aircraft,15.0,corner points,21.2912,0,225.0,130000.0
+aircraft,15.0,corner points,27.0596,1,450.0,0.0
+aircraft,15.0,corner points,27.2144,1,450.0,130000.0
+aircraft,15.0,corner points,33.26,1,900.0,0.0
+aircraft,15.0,corner points,33.923,1,900.0,130000.0
+aircraft,15.0,corner points,36.8862,1,1800.0,0.0
+aircraft,15.0,corner points,36.9508,1,1800.0,130000.0
+aircraft,15.0,"corner points, best path",15.2598,0,0.0,0.0
+aircraft,15.0,"corner points, best path",15.4234,0,0.0,130000.0
+aircraft,15.0,"corner points, best path",15.6626,0,28.125,0.0
+aircraft,15.0,"corner points, best path",15.981,0,28.125,130000.0
+aircraft,15.0,"corner points, best path",15.753,0,56.25,0.0
+aircraft,15.0,"corner points, best path",15.5038,0,56.25,130000.0
+aircraft,15.0,"corner points, best path",16.6136,0,112.5,0.0
+aircraft,15.0,"corner points, best path",16.9098,0,112.5,130000.0
+aircraft,15.0,"corner points, best path",20.5414,0,225.0,0.0
+aircraft,15.0,"corner points, best path",20.4092,0,225.0,130000.0
+aircraft,15.0,"corner points, best path",28.3234,1,450.0,130000.0
+aircraft,15.0,"corner points, best path",28.7728,1,450.0,0.0
+aircraft,15.0,"corner points, best path",38.8684,1,900.0,0.0
+aircraft,15.0,"corner points, best path",38.533,1,900.0,130000.0
+aircraft,15.0,"corner points, best path",50.2492,1,1800.0,0.0
+aircraft,15.0,"corner points, best path",47.7548,1,1800.0,130000.0

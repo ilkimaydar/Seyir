@@ -31,6 +31,18 @@
    "what": "times of all trees in one session (the machine must be alone)",
    "command": "cd code; python3 rival.py time --minutes 9",
    "minutes": 3.4
+  },
+  {
+   "name": "horizon",
+   "what": "longer time horizons for every tree, and the test days again for the trees that chose one",
+   "command": "cd code; python3 horizon.py --part ships --minutes 17",
+   "minutes": 5.0
+  },
+  {
+   "name": "horizon_aircraft",
+   "what": "the same horizons for aircraft on the training day (no tree chose a longer one)",
+   "command": "cd code; python3 horizon.py --part aircraft --minutes 12",
+   "minutes": 1.4
   }
  ]
 }

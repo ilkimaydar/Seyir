@@ -1,0 +1,78 @@
+##### cell 1
+{
+ "job": "CP4-R2_horizon",
+ "archive_sha256": "b982674b5d5b07082a334b70dd1a0009ddba750ca5fead73eead3e9b9c9fabad",
+ "started_utc": "2026-12-24T17:00:08Z",
+ "python": "3.13.18",
+ "versions": {
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "numba": "0.64.0",
+  "torch": "2.14.1+cpu",
+  "pyarrow": "23.0.1"
+ },
+ "machine": {
+  "cpu": "AMD EPYC 7B12",
+  "threads": 8,
+  "ram_GB": 51.0
+ }
+}
+
+##### cell 2
+[   39.5] 17:00:52 tracks {"source": "ships", "day": "2024-03-10", "read": "2024-03-10", "files": [{"file": "ais-2024-03-10.csv.zst", "bytes": 199314067, "sha256": "c8f3f81178e4695f669bf8080300cb78c24d38f0d5da1b6eb19e988f196968ab"}], "seconds": 31.6, "objects": 13755, "reports": 2248575, "keys": 13714, "keys_left_out": 11, "jumps": 702}
+[   43.8] 17:00:56 tracks {"source": "ships", "day": "2024-02-10", "read": "2024-02-10", "files": [{"file": "ais-2024-02-10.csv.zst", "bytes": 232105832, "sha256": "710c92235f9880646cbac8894ac9c4f8c9dbab3ae3c29139d3611ecbc1c8e547"}], "seconds": 35.8, "objects": 14412, "reports": 2533143, "keys": 14352, "keys_left_out": 21, "jumps": 440}
+[   64.2] 17:01:16 tracks {"source": "ships", "day": "2024-01-10", "read": "2024-01-10", "files": [{"file": "ais-2024-01-10.csv.zst", "bytes": 191446577, "sha256": "17561b3cf9259b24e426d5c7d081300e6927ade6b6a6faae493aa0af21526270"}], "seconds": 56.2, "objects": 13595, "reports": 2233294, "keys": 13559, "keys_left_out": 9, "jumps": 451}
+[   82.5] 17:01:35 tracks {"source": "ships", "day": "2024-07-20", "read": "2024-07-20", "files": [{"file": "ais-2024-07-20.csv.zst", "bytes": 306201311, "sha256": "180c3cc0be400100cb8fdc415c3f3d966511b0f286bafeee19a851bdd9642ca9"}], "seconds": 74.5, "objects": 22668, "reports": 4077401, "keys": 22437, "keys_left_out": 217, "jumps": 5077}
+[   85.2] 17:01:37 tracks {"source": "ships", "day": "2024-04-10", "read": "2024-04-10", "files": [{"file": "ais-2024-04-10.csv.zst", "bytes": 223046308, "sha256": "ee62a4391d6defcead77fd68a431ca6cc8959e342bdaa046d4e125630120a739"}], "seconds": 45.6, "objects": 15351, "reports": 2467580, "keys": 15214, "keys_left_out": 23, "jumps": 911}
+[   90.1] 17:01:42 tracks {"source": "ships", "day": "2024-05-10", "read": "2024-05-10", "files": [{"file": "ais-2024-05-10.csv.zst", "bytes": 297800363, "sha256": "c8e016d456b5fd18abb2513f755dad22e33e0fa0b3fbf28f40b500dd7a3c4c2b"}], "seconds": 46.3, "objects": 19212, "reports": 3094433, "keys": 19015, "keys_left_out": 14, "jumps": 843}
+[  104.8] 17:01:57 tracks {"source": "ships", "day": "2024-06-10", "read": "2024-06-10", "files": [{"file": "ais-2024-06-10.csv.zst", "bytes": 288131070, "sha256": "d6f17bfa61f449988aa64fb951d6db7840f6d0c48cbbf6c06896c18a515c5697"}], "seconds": 40.6, "objects": 19310, "reports": 3051064, "keys": 19219, "keys_left_out": 21, "jumps": 1300}
+[  119.0] 17:02:11 tracks {"source": "ships", "day": "2024-07-10", "read": "2024-07-10", "files": [{"file": "ais-2024-07-10.csv.zst", "bytes": 284038076, "sha256": "9d6d491ce28475e5579c66179c8ff2b51ae74e5cbc33729390f9430d0771e527"}], "seconds": 36.5, "objects": 19553, "reports": 2992796, "keys": 19498, "keys_left_out": 161, "jumps": 4476}
+[  123.8] 17:02:16 tracks {"source": "ships", "day": "2024-08-10", "read": "2024-08-10", "files": [{"file": "ais-2024-08-10.csv.zst", "bytes": 303525297, "sha256": "2ea56109eae66a2835562289e72a1a56cf4f98dde1dcdfe9789d10025de4c0b1"}], "seconds": 38.6, "objects": 20433, "reports": 3144411, "keys": 20434, "keys_left_out": 148, "jumps": 4731}
+[  228.5] 17:04:01 changed {"30.0": [], "15.0": [], "60.0": [], "5.0": ["rectangle", "shortest side", "shortest side, weighted", "core, weighted"]} same {"stored": 180, "compared": 180, "equal": 180, "different": []}
+[  266.0] 17:04:38 pages {'source': 'ships', 'part': 'main', 'day': '2024-01-10', 'gap_min': 5.0} live 10486 seconds 37.5
+[  266.5] 17:04:39 pages {'source': 'ships', 'part': 'main', 'day': '2024-03-10', 'gap_min': 5.0} live 11301 seconds 37.9
+[  269.4] 17:04:42 pages {'source': 'ships', 'part': 'main', 'day': '2024-02-10', 'gap_min': 5.0} live 12245 seconds 40.9
+[  271.0] 17:04:43 pages {'source': 'ships', 'part': 'main', 'day': '2024-04-10', 'gap_min': 5.0} live 12310 seconds 42.5
+[  275.5] 17:04:48 pages {'source': 'ships', 'part': 'main', 'day': '2024-07-10', 'gap_min': 5.0} live 15248 seconds 46.9
+[  276.8] 17:04:49 pages {'source': 'ships', 'part': 'main', 'day': '2024-06-10', 'gap_min': 5.0} live 15175 seconds 48.3
+[  276.9] 17:04:49 pages {'source': 'ships', 'part': 'main', 'day': '2024-05-10', 'gap_min': 5.0} live 15011 seconds 48.3
+[  279.4] 17:04:52 pages {'source': 'ships', 'part': 'main', 'day': '2024-08-10', 'gap_min': 5.0} live 16484 seconds 50.8
+[  279.4] 17:04:52 part ships 8 of 8 in 50.9 s, left 741 s
+[  286.9] 17:04:59 pages {'source': 'ships', 'part': 'main', 'day': '2024-03-10', 'gap_min': 1.0} live 11196 seconds 7.5
+[  287.2] 17:04:59 pages {'source': 'ships', 'part': 'main', 'day': '2024-01-10', 'gap_min': 1.0} live 11086 seconds 7.7
+[  288.3] 17:05:01 pages {'source': 'ships', 'part': 'main', 'day': '2024-02-10', 'gap_min': 1.0} live 12048 seconds 8.9
+[  288.3] 17:05:01 pages {'source': 'ships', 'part': 'main', 'day': '2024-01-10', 'gap_min': 1.0} live 11086 seconds 8.9
+[  289.0] 17:05:01 pages {'source': 'ships', 'part': 'main', 'day': '2024-01-10', 'gap_min': 1.0} live 11086 seconds 9.5
+[  289.0] 17:05:01 pages {'source': 'ships', 'part': 'main', 'day': '2024-03-10', 'gap_min': 1.0} live 11196 seconds 9.5
+[  289.4] 17:05:02 pages {'source': 'ships', 'part': 'main', 'day': '2024-02-10', 'gap_min': 1.0} live 12048 seconds 9.9
+[  290.0] 17:05:02 pages {'source': 'ships', 'part': 'main', 'day': '2024-02-10', 'gap_min': 1.0} live 12048 seconds 10.6
+[  293.5] 17:05:06 pages {'source': 'ships', 'part': 'main', 'day': '2024-04-10', 'gap_min': 1.0} live 12231 seconds 6.3
+[  294.8] 17:05:07 pages {'source': 'ships', 'part': 'main', 'day': '2024-03-10', 'gap_min': 1.0} live 11196 seconds 7.9
+[  295.1] 17:05:07 pages {'source': 'ships', 'part': 'main', 'day': '2024-04-10', 'gap_min': 1.0} live 12231 seconds 6.8
+[  296.6] 17:05:09 pages {'source': 'ships', 'part': 'main', 'day': '2024-04-10', 'gap_min': 1.0} live 12231 seconds 8.2
+[  296.6] 17:05:09 part one minute 12 of 12 in 17.2 s, left 724 s
+[  296.6] 17:05:09 done 296.4 s errors 0
+[  297.7] ................................                                         [100%]
+[  297.7] 32 passed in 19.00s
+return code 0 seconds 297.7
+
+##### cell 3
+39528 bytes b1e150117dfd9cbe318a2650d96d830ff459e7300bab4bfe5a81b8b859437ba2
+
+##### cell 4
+===OUT_CHUNK_1_OF_1_BEGIN===
+[52704 characters, kept in the result folder as out.bin]
+===OUT_CHUNK_1_OF_1_END===
+
+##### cell 5
+
+##### cell 6
+
+##### cell 7
+
+##### cell 8
+===RESULT_JSON_BEGIN===
+{"job":"CP4-R2_horizon","archive_sha256":"b982674b5d5b07082a334b70dd1a0009ddba750ca5fead73eead3e9b9c9fabad","started_utc":"2026-12-24T17:00:08Z","python":"3.13.18","versions":{"numpy":"2.4.6","scipy":"1.16.3","pandas":"2.2.3","scikit-learn":"1.6.1","numba":"0.64.0","torch":"2.14.1+cpu","pyarrow":"23.0.1"},"machine":{"cpu":"AMD EPYC 7B12","threads":8,"ram_GB":51.0},"return_code":0,"seconds":297.7,"out_sha256":"b1e150117dfd9cbe318a2650d96d830ff459e7300bab4bfe5a81b8b859437ba2","out_bytes":39528,"files":[["out/tuning_horizon_ships.csv",13494],["out/pages_horizon_ships.csv",838195],["out/result.json",10297],["out/structures_horizon_ships.csv",5910],["out/tests.log",100]],"result":{"command":"--part ships --minutes 17","engine_sha256":"d0a7ccff10df91a0179347a398ba74184bf1e5e4ca5cc788efb8e4c2c93e0233","cpu":"AMD EPYC 7B12","threads":8,"jobs":8,"python":"3.13.18","numpy":"2.4.6","mock":false,"limit_minutes":17.0,"load_at_start":[8.86376953125,8.572265625,8.38037109375],"seconds":296.4,"days":[{"source":"ships","day":"2024-07-20","read":"2024-07-20","files":[{"file":"ais-2024-07-20.csv.zst","bytes":306201311,"sha256":"180c3cc0be400100cb8fdc415c3f3d966511b0f286bafeee19a851bdd9642ca9"}],"seconds":74.5,"objects":22668,"reports":4077401,"keys":22437,"keys_left_out":217,"jumps":5077},{"source":"ships","day":"2024-01-10","read":"2024-01-10","files":[{"file":"ais-2024-01-10.csv.zst","bytes":191446577,"sha256":"17561b3cf9259b24e426d5c7d081300e6927ade6b6a6faae493aa0af21526270"}],"seconds":56.2,"objects":13595,"reports":2233294,"keys":13559,"keys_left_out":9,"jumps":451},{"source":"ships","day":"2024-02-10","read":"2024-02-10","files":[{"file":"ais-2024-02-10.csv.zst","bytes":232105832,"sha256":"710c92235f9880646cbac8894ac9c4f8c9dbab3ae3c29139d3611ecbc1c8e547"}],"seconds":35.8,"objects":14412,"reports":2533143,"keys":14352,"keys_left_out":21,"jumps":440},{"source":"ships","day":"2024-03-10","read":"2024-03-10","files":[{"file":"ais-2024-03-10.csv.zst","bytes":199314067,"sha256":"c8f3f81178e4695f669bf8080300cb78c24d38f0d5da1b6eb19e988f196968ab"}],"seconds":31.6,"objects":13755,"reports":2248575,"keys":13714,"keys_left_out":11,"jumps":702},{"source":"ships","day":"2024-04-10","read":"2024-04-10","files":[{"file":"ais-2024-04-10.csv.zst","bytes":223046308,"sha256":"ee62a4391d6defcead77fd68a431ca6cc8959e342bdaa046d4e125630120a739"}],"seconds":45.6,"objects":15351,"reports":2467580,"keys":15214,"keys_left_out":23,"jumps":911},{"source":"ships","day":"2024-05-10","read":"2024-05-10","files":[{"file":"ais-2024-05-10.csv.zst","bytes":297800363,"sha256":"c8e016d456b5fd18abb2513f755dad22e33e0fa0b3fbf28f40b500dd7a3c4c2b"}],"seconds":46.3,"objects":19212,"reports":3094433,"keys":19015,"keys_left_out":14,"jumps":843},{"source":"ships","day":"2024-06-10","read":"2024-06-10","files":[{"file":"ais-2024-06-10.csv.zst","bytes":288131070,"sha256":"d6f17bfa61f449988aa64fb951d6db7840f6d0c48cbbf6c06896c18a515c5697"}],"seconds":40.6,"objects":19310,"reports":3051064,"keys":19219,"keys_left_out":21,"jumps":1300},{"source":"ships","day":"2024-07-10","read":"2024-07-10","files":[{"file":"ais-2024-07-10.csv.zst","bytes":284038076,"sha256":"9d6d491ce28475e5579c66179c8ff2b51ae74e5cbc33729390f9430d0771e527"}],"seconds":36.5,"objects":19553,"reports":2992796,"keys":19498,"keys_left_out":161,"jumps":4476},{"source":"ships","day":"2024-08-10","read":"2024-08-10","files":[{"file":"ais-2024-08-10.csv.zst","bytes":303525297,"sha256":"2ea56109eae66a2835562289e72a1a56cf4f98dde1dcdfe9789d10025de4c0b1"}],"seconds":38.6,"objects":20433,"reports":3144411,"keys":20434,"keys_left_out":148,"jumps":4731}],"same_as_stored":{"stored":180,"compared":180,"equal":180,"different":[]},"old":{"5|rectangle":[4.959,{"H":75.0}],"5|rectangle, best path":[4.9983,{"H":37.5}],"5|shortest side":[4.9367,{"H":0.0}],"5|shortest side, weighted":[5.0237,{"H":18.75}],"5|core":[4.885,{"H":9.375}],"5|core, weighted":[4.7468,{"H":75.0}],"15|rectangle":[6.2027,{"H":112.5}],"15|rectangle, best path":[6.3353,{"H":56.25}],"15|shortest side":[6.2033,{"H":225.0}],"15|shortest side, weighted":[6.0007,{"H":225.0}],"15|core":[5.8318,{"H":56.25}],"15|core, weighted":[5.1612,{"H":0.0}],"15|corner points":[5.7002,{"H":0.0,"Q":6500.0}],"15|corner points, best path":[5.8132,{"H":0.0,"Q":6500.0}],"30|rectangle":[8.25,{"H":112.5}],"30|rectangle, best path":[8.4407,{"H":112.5}],"30|shortest side":[7.7138,{"H":112.5}],"30|shortest side, weighted":[7.5155,{"H":450.0}],"30|core":[7.3275,{"H":0.0}],"30|core, weighted":[6.0487,{"H":112.5}],"30|corner points":[7.4378,{"H":225.0,"Q":6500.0}],"30|corner points, best path":[6.372,{"H":0.0,"Q":6500.0}],"60|rectangle":[12.1763,{"H":225.0}],"60|rectangle, best path":[12.6263,{"H":450.0}],"60|shortest side":[10.2902,{"H":450.0}],"60|shortest side, weighted":[9.7775,{"H":450.0}],"60|core":[9.6903,{"H":450.0}],"60|core, weighted":[7.7388,{"H":112.5}],"60|corner points":[8.9193,{"H":0.0,"Q":6500.0}],"60|corner points, best path":[8.2695,{"H":0.0,"Q":6500.0}]},"best":{"5|rectangle":[4.867,{"H":150.0}],"5|rectangle, best path":[4.9983,{"H":37.5}],"5|shortest side":[4.781,{"H":150.0}],"5|shortest side, weighted":[4.7902,{"H":300.0}],"5|core":[4.885,{"H":9.375}],"5|core, weighted":[4.704,{"H":600.0}],"15|rectangle":[6.2027,{"H":112.5}],"15|rectangle, best path":[6.3353,{"H":56.25}],"15|shortest side":[6.2033,{"H":225.0}],"15|shortest side, weighted":[6.0007,{"H":225.0}],"15|core":[5.8318,{"H":56.25}],"15|core, weighted":[5.1612,{"H":0.0}],"15|corner points":[5.7002,{"H":0.0,"Q":6500.0}],"15|corner points, best path":[5.8132,{"H":0.0,"Q":6500.0}],"30|rectangle":[8.25,{"H":112.5}],"30|rectangle, best path":[8.4407,{"H":112.5}],"30|shortest side":[7.7138,{"H":112.5}],"30|shortest side, weighted":[7.5155,{"H":450.0}],"30|core":[7.3275,{"H":0.0}],"30|core, weighted":[6.0487,{"H":112.5}],"30|corner points":[7.4378,{"H":225.0,"Q":6500.0}],"30|corner points, best path":[6.372,{"H":0.0,"Q":6500.0}],"60|rectangle":[12.1763,{"H":225.0}],"60|rectangle, best path":[12.6263,{"H":450.0}],"60|shortest side":[10.2902,{"H":450.0}],"60|shortest side, weighted":[9.7775,{"H":450.0}],"60|core":[9.6903,{"H":450.0}],"60|core, weighted":[7.7388,{"H":112.5}],"60|corner points":[8.9193,{"H":0.0,"Q":6500.0}],"60|corner points, best path":[8.2695,{"H":0.0,"Q":6500.0}]},"changed":{"30.0":[],"15.0":[],"60.0":[],"5.0":["rectangle","shortest side","shortest side, weighted","core, weighted"]},"tuned_ships":{"30.0":{"rectangle":{"H":112.5},"rectangle, best path":{"H":112.5},"shortest side":{"H":112.5},"core":{"H":0.0},"shortest side, weighted":{"H":450.0},"core, weighted":{"H":112.5},"time buckets":{"dt":900.0,"cell":1300.0},"corner points":{"H":225.0,"Q":6500.0},"corner points, best path":{"H":0.0,"Q":6500.0}},"60.0":{"rectangle":{"H":225.0},"rectangle, best path":{"H":450.0},"shortest side":{"H":450.0},"core":{"H":450.0},"shortest side, weighted":{"H":450.0},"core, weighted":{"H":112.5},"time buckets":{"dt":1800.0,"cell":1300.0},"corner points":{"H":0.0,"Q":6500.0},"corner points, best path":{"H":0.0,"Q":6500.0}},"15.0":{"rectangle":{"H":112.5},"rectangle, best path":{"H":56.25},"shortest side":{"H":225.0},"core":{"H":56.25},"shortest side, weighted":{"H":225.0},"core, weighted":{"H":0.0},"time buckets":{"dt":450.0,"cell":1300.0},"corner points":{"H":0.0,"Q":6500.0},"corner points, best path":{"H":0.0,"Q":6500.0}},"5.0":{"rectangle":{"H":150.0},"rectangle, best path":{"H":37.5},"shortest side":{"H":150.0},"core":{"H":9.375},"shortest side, weighted":{"H":300.0},"core, weighted":{"H":600.0},"time buckets":{"dt":150.0,"cell":1300.0}},"1.0":{"rectangle":{"H":30.0},"rectangle, best path":{"H":7.5},"core":{"H":1.875},"core, weighted":{"H":120.0}}},"parts":{"ships":[8,8,50.9],"one minute":[12,12,17.2]},"finished":true}}
+===RESULT_JSON_END===

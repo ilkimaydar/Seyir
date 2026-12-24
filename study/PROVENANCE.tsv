@@ -1,16 +1,17 @@
 file	sha256 of the file as it was used	difference
 DATA_SOURCES.md	8d772c811ac2fb274e822a9d45806ace8f9035262bc39167b3f30d18a3a0cbec	changed: place in this repository; words
-README.md	1d2b28b61068b7fdc349819d1913b04742361a36013bbcf97677f39f0dbf08c4	front page of the experiments, written for the public repository
-code/analyse.py	0f34bf954c7ea5c8d0fc1efa66372aea665240f26049bf23ccbb1bc4d79ba033	words replaced in comments and texts, the program is the same
+README.md	1450687e8d8923f0057c8959a55197a7b21ffef95692087c1017104fdf7d07dc	front page of the experiments, written for the public repository
+code/analyse.py	24cea8ab49c952c2dfc2c62879af328be082b0b6f07200350996018ff7f816fd	words replaced in comments and texts, the program is the same
 code/derive.py	4bbbbd8a73293e428667a74d54c276effc6161d5b0c4a31b772670f69d6e9293	words replaced in comments and texts, the program is the same
 code/experiment.py	ad5a88ce4d98fa8c0df5dd2633284266cee6aaaee4bc64cc35e689c68597f827	words replaced in comments and texts, the program is the same
-code/recount.py	6c6a158bff104b0ab015e6eee453f304e1b2303f8ea9178db02300fddfa52682	words replaced in comments and texts, the program is the same
+code/recount.py	fe7b93e745ceb43101f8553983d6218aafa4bb3a30cc2fd2fc3aca01303b79a4	words replaced in comments and texts, the program is the same
 code/short.py	6d24fa606bd8b5b69d86cf9af933b5c113672a92b5ba19511af1c6ccc896ff40	words replaced in comments and texts, the program is the same
 code/theory/check_moving.py	0b4c007eba96836e7aac3ca3e1035dc164407256b3aab431b0d1b0c4b0a4f74e	words replaced in comments and texts, the program is the same
 code/theory/check_theory.py	5a6e181f19448b21b7824a221ecc4cda41dfba3e4974babdc994ed836e29e375	words replaced in comments and texts, the program is the same
 code/verify_theory.py	a0e416f8cbdb64bab10a9e6136dc3d485cf919ab888a1f85e8c8202db0555544	words replaced in comments and texts, the program is the same
 plan/PLAN.md	4bb5b51cf3649e8bc0a7f4c77c4cc76a893ea8e3835133ce94ee57f7562fb662	words replaced in comments and texts, the program is the same
 plan/PLAN_ADDENDUM_S.md	604369614515d9688f30e6a856e0a69e0476cd50cf1c502fe9e96bad55dad74d	words replaced in comments and texts, the program is the same
-plan/PLAN_HASH.txt	a22c68c71574c6b1624ab9ea38ac63ff5c0339cb4c6d7385db723ad5829d935f	words replaced in comments and texts, the program is the same
+plan/PLAN_HASH.txt	187ae8d9ad28b4f9c2c9312a04bdd97b29954b5f9fdc4da1522e67a06ea0b4a2	words replaced in comments and texts, the program is the same
 plan/PLAN_R1.md	80a7fb8e764cfedbdd8548d9248ad2b629478cd3befec750f0189be24e1a36dc	words replaced in comments and texts, the program is the same
+plan/PLAN_R2.md	3779373f0f5ef43fd6cb82acb11ed836d88c7be7693baf050cb1abe7b7e540fa	words replaced in comments and texts, the program is the same
 plan/README.md	ecdc135540baa0ab514dd94648975d2170bf1b5dee213c5e935d23c2121092de	words replaced in comments and texts, the program is the same

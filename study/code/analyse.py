@@ -9,6 +9,7 @@ numbers of the third version stay as they are. Fifth version, after the timing r
 time_corner_ships.csv, structures_time_corner_ships.csv; keys trees.*), in which all trees were measured again together with the new rival. H5 is still
 judged by the session of the short set. Sixth version, after CP4-R1 was back: its aircraft are a second draw of the random phases (the parallel reader had
 numbered the objects in the order in which its processes delivered them), so its rows stay apart (keys aircraft.again.*) and are only compared with one another.
+Seventh version, for PLAN_R2.md and before CP4-R2 was back: a tree that took a longer time horizon has new rows (*_horizon_ships.csv); they replace its old ones.
 
   python3 analyse.py RUNS OUT [LEAST]
                                    RUNS holds pages_*.csv, structures_*.csv, tuning_*.csv, truth_*.csv, coverage_*.csv, time_*.csv,
@@ -56,6 +57,25 @@ def joined(P, Q, name):
     bad = [key(r) for r in twice if old.get(key(r)) != (r["zones"], r["answers"], r["pages"], r["live"])]; ask = {key(dict(r, method=OURS)): r["answers"] for r in P if r["method"] == OURS}; bad += [key(r) for r in Q if ask.get(key(dict(r, method=OURS))) != r["answers"]]
     if bad or not twice: raise SystemExit("%s: %d rows differ from the stored run, for example %s" % (name, len(bad), bad[:2]))
     print(name, len(twice), "rows of the old methods are equal to the stored ones,", len(Q) - len(twice), "rows are new"); return P + [r for r in Q if r["method"] not in EIGHT]
+
+
+TREES = RIVALS + (PLAIN, OURS) + CORNER
+def moved(runs):
+    """PLAN_R2.md: the trees that chose a longer horizon on the training day, by report interval. At one minute every tree has the share of five minutes."""
+    p = os.path.join(runs, "result_horizon.json"); c = {float(k): list(v) for k, v in json.load(open(p))["changed"].items()} if os.path.exists(p) else {}
+    if 5.0 in c: c[1.0] = [m for m in c[5.0] if m in RECT + (PLAIN, OURS)]
+    return c
+
+
+def renewed(P, H, change, name, count=("zones", "answers", "pages", "live")):
+    """The rows of a tree with a longer horizon take the place of its old ones; variants of our tree follow our tree. The unchanged trees of the run must
+    repeat the stored rows, every tree must give the stored answers, and no old row of a changed tree may stay."""
+    if not H: return P
+    key = lambda r: tuple(r.get(k, "") for k in ("part", "copies", "day", "gap_min", "cp", "side", "look", "query", "method")); val = lambda r: tuple(r[k] for k in count if k in r); old = {key(r): val(r) for r in P}
+    is_new = lambda r: r["method"] in change.get(r["gap_min"], ()) or (r["method"] not in TREES and OURS in change.get(r["gap_min"], ())); N = [r for r in H if is_new(r)]; ask = {key(r)[:-1]: r["answers"] for r in P if "answers" in r}
+    bad = [key(r) for r in H if key(r) not in old or (not is_new(r) and old[key(r)] != val(r)) or ("answers" in r and ask[key(r)[:-1]] != r["answers"])]; put = {key(r) for r in N}; group = {(k[0], k[1], k[3], k[-1]) for k in put}; miss = [k for k in old if (k[0], k[1], k[3], k[-1]) in group and k not in put]
+    if bad or miss: raise SystemExit("%s: %d rows differ from the stored run, %d old rows without a new one, for example %s" % (name, len(bad), len(miss), (bad + miss)[:2]))
+    print(name, len(H) - len(N), "rows of unchanged trees are equal to the stored ones,", len(N), "rows are new:", sorted({(r["gap_min"], r["method"]) for r in N})); return [r for r in P if key(r) not in put] + N
 
 
 def grid(rows, sides, **want):
@@ -123,6 +143,7 @@ def main(runs, out, least=None):
         Q = read(os.path.join(runs, "pages_corner_%s.csv" % src)); new = {r["method"] for r in Q} - set(EIGHT)
         if src == "aircraft" and Q: again(bk, Q, read(os.path.join(runs, "structures_corner_%s.csv" % src)), SIDES[src], src, "pages_corner_%s.csv" % src, out); Q = []
         if Q: P = joined(P, Q, "pages_corner_%s.csv" % src); st = st + [r for r in read(os.path.join(runs, "structures_corner_%s.csv" % src)) if r["method"] in new]; tun = tun + read(os.path.join(runs, "tuning_corner_%s.csv" % src))
+        if src == "ships": P = renewed(P, read(os.path.join(runs, "pages_horizon_ships.csv")), moved(runs), "pages_horizon_ships.csv"); st = renewed(st, read(os.path.join(runs, "structures_horizon_ships.csv")), moved(runs), "structures_horizon_ships.csv", ("updates", "reads", "writes", "objects", "pages", "leaves")); tun = tun + read(os.path.join(runs, "tuning_horizon_ships.csv"))
         P = whole_days(P, least); st = [r for r in st if (r["part"], r["gap_min"], r["day"]) in {(q["part"], q["gap_min"], q["day"]) for q in P}]
         S, gaps = SIDES[src], sorted({r["gap_min"] for r in P if r["part"] == "main"}); R = {}
         # rule R1: does the weighted insertion stay? decided on the training day
@@ -190,7 +211,7 @@ def main(runs, out, least=None):
                     for k, y in v.items(): bk.ci("%s.truth.g%g.s%g.%s" % (src, g, sd, k), y, f, "pct1", "share")
             table(os.path.join(out, "answers_%s.csv" % src), rows); w = lambda k: max(r[k] for r in rows); d = [r["dead"] for r in rows if r["gap_min"] >= (30 if src == "ships" else 15) and r["side"] in S[:3]]
             test("H4 %s" % src, ok and w("certain_wrong") <= 0.005 and w("possible_missed") <= 0.005 and min(d) >= 0.05, "boxes hold the truth in at least 99.5 percent: %s; most wrong certain answers %.4f, most missed %.4f (limit 0.005); dead reckoning wrong or missing at least %.3f (limit 0.05)" % (ok, w("certain_wrong"), w("possible_missed"), min(d)))
-    T = read(os.path.join(runs, "time_ships.csv")); f = "time_ships.csv"; many = joined(T, read(os.path.join(runs, "large_corner_ships.csv")), "large_corner_ships.csv") if os.path.exists(os.path.join(runs, "large_corner_ships.csv")) else T
+    T = read(os.path.join(runs, "time_ships.csv")); f = "time_ships.csv"; many = joined(T, read(os.path.join(runs, "large_corner_ships.csv")), "large_corner_ships.csv") if os.path.exists(os.path.join(runs, "large_corner_ships.csv")) else T; far = read(os.path.join(runs, "large_horizon_ships.csv")); many = [r for r in many if r["copies"] != 8 or not far] + renewed([r for r in many if r["copies"] == 8], far, moved(runs), "large_horizon_ships.csv") if far else many
     for c, g, k, m in sorted({(r["copies"], r["gap_min"], r["query"], r["method"]) for r in many}): bk.put("time.c%d.g%g.pages.%s.%s" % (c, g, k, m), float(np.mean([r["pages"] / r["zones"] for r in many if (r["copies"], r["gap_min"], r["query"], r["method"]) == (c, g, k, m) and r["side"] in SIDES["ships"]])), f if m in EIGHT else "large_corner_ships.csv", ".1f", "pages")
     if T:
         rows, lim = [], True
@@ -210,6 +231,8 @@ def main(runs, out, least=None):
             for k in ("certain", "possible"):
                 for m in sorted({r["method"] for r in q}):
                     z = [r for r in q if r["query"] == k and r["method"] == m]; us, pg = float(np.mean([r["us"] for r in z])), float(np.mean([r["pages"] / r["zones"] for r in z])); rows.append(dict(copies=c, gap_min=g, live=live, query=k, method=m, us=us, pages=pg)); bk.put("trees.c%d.g%g.%s.%s" % (c, g, k, m), us, f, ".1f", "us"); bk.put("trees.c%d.g%g.pages.%s.%s" % (c, g, k, m), pg, f, ".1f", "pages")
+        for r in {(r["copies"], r["gap_min"], r["query"], r["method"]) for r in far if r["method"] in moved(runs).get(r["gap_min"], ())}:      # pages with the longer horizon; the microseconds of these trees belong to the horizon that they had before
+            bk.put("trees.c%d.g%g.pages.%s.%s" % r, bk.n["time.c%d.g%g.pages.%s.%s" % r]["value"], "large_horizon_ships.csv", ".1f", "pages")
         table(os.path.join(out, "time_trees.csv"), rows)
         for r in read(os.path.join(runs, "structures_time_corner_ships.csv")): bk.put("trees.c%d.g%g.update.%s" % (r["copies"], r["gap_min"], r["method"]), r["us_per_update"], "structures_time_corner_ships.csv", ".1f", "us")
     table(os.path.join(out, "curves.csv"), curves); table(os.path.join(out, "main.csv"), main_t); table(os.path.join(out, "by_side.csv"), parts); table(os.path.join(out, "hypotheses.csv"), hyp); table(os.path.join(out, "by_day.csv"), days)

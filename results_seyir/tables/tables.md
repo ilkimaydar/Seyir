@@ -16,8 +16,8 @@ Written by `export_seyir_tables.py` from the files in this folder. "open": this 
 
 | stream | minutes between two reports | best tree without cores | certain list, to the best tree without cores | certain list, to the enclosing rectangle | possible list, to the enclosing rectangle |
 |---|---|---|---|---|---|
-| ships | 1 | rectangle, best path | 0.95 [0.94, 0.97] | 0.95 [0.94, 0.97] | 1.02 [1.00, 1.04] |
-| ships | 5 | rectangle, best path | 0.88 [0.86, 0.90] | 0.88 [0.86, 0.90] | 1.01 [0.99, 1.03] |
+| ships | 1 | rectangle, best path | 0.99 [0.94, 1.04] | 0.99 [0.94, 1.04] | 1.05 [1.00, 1.10] |
+| ships | 5 | rectangle, best path | 0.97 [0.94, 0.99] | 0.97 [0.94, 0.99] | 1.07 [1.05, 1.10] |
 | ships | 15 | shortest side, weighted | 0.71 [0.69, 0.74] | 0.63 [0.61, 0.66] | 0.97 [0.95, 0.98] |
 | ships | 30 | shortest side, weighted | 0.69 [0.67, 0.72] | 0.51 [0.49, 0.53] | 0.96 [0.93, 1.00] |
 | ships | 60 | shortest side, weighted | 0.61 [0.59, 0.64] | 0.34 [0.32, 0.37] | 0.95 [0.93, 0.98] |
@@ -110,8 +110,8 @@ Written by `export_seyir_tables.py` from the files in this folder. "open": this 
 | H1 ships 60 min | yes | pages for certain queries, the core / best tree without cores 0.611 [0.587, 0.636], limit 0.75 |
 | H1r ships 30 min | yes | the core / rectangle 0.508 [0.488, 0.528], limit 0.60 |
 | H1r ships 60 min | yes | the core / rectangle 0.343 [0.323, 0.365], limit 0.60 |
-| H3 ships | yes | the core / rectangle at 1, 5, 15, 30, 60 min: 0.952, 0.879, 0.633, 0.508, 0.343 |
-| H2 ships | yes | possible queries, the core / rectangle at 1, 5, 15, 30, 60 min: 1.018, 1.011, 0.969, 0.965, 0.954; pages per update: 0.995, 0.987, 0.920, 0.943, 0.941; limit 1.10 |
+| H3 ships | yes | the core / rectangle at 1, 5, 15, 30, 60 min: 0.986, 0.967, 0.633, 0.508, 0.343 |
+| H2 ships | yes | possible queries, the core / rectangle at 1, 5, 15, 30, 60 min: 1.046, 1.074, 0.969, 0.965, 0.954; pages per update: 1.003, 1.065, 0.920, 0.943, 0.941; limit 1.10 |
 | H4 ships | no | boxes hold the truth in at least 99.5 percent: True; most wrong certain answers 0.0001, most missed 0.0001 (limit 0.005); extrapolation wrong or missing at least 0.046 (limit 0.05) |
 | H6 aircraft 15 min | no | certain 0.503, possible 1.110, limits 0.75 and 1.10 |
 | H2 aircraft | no | possible queries, the core / rectangle at 5, 15 min: 0.957, 1.110; pages per update: 0.878, 0.968; limit 1.10 |

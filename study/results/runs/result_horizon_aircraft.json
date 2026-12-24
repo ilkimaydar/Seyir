@@ -1,0 +1,150 @@
+{
+ "command": "--part aircraft --minutes 12",
+ "engine_sha256": "d0a7ccff10df91a0179347a398ba74184bf1e5e4ca5cc788efb8e4c2c93e0233",
+ "cpu": "AMD EPYC 7B12",
+ "threads": 8,
+ "jobs": 8,
+ "python": "3.13.18",
+ "numpy": "2.4.6",
+ "mock": false,
+ "limit_minutes": 12.0,
+ "load_at_start": [
+  6.76123046875,
+  8.3759765625,
+  8.43408203125
+ ],
+ "seconds": 82.2,
+ "days_aircraft": [
+  {
+   "source": "aircraft",
+   "day": "2024-07-20",
+   "read": "2024-07-20",
+   "files": [
+    {
+     "file": "v2024.07.20-planes-readsb-prod-0.tar.aa",
+     "bytes": 2000000000,
+     "sha256": "dad88acab799c99ea05555d061c85c3a1db5ae517ea0352f89adc5af13ff15ce"
+    },
+    {
+     "file": "v2024.07.20-planes-readsb-prod-0.tar.ab",
+     "bytes": 304194560,
+     "sha256": "08e9fe947f877b4eb99300952a13a9f05c2c659319985cc3fd90eeb12bd01051"
+    }
+   ],
+   "seconds": 49.7,
+   "objects": 38616,
+   "reports": 6603381,
+   "keys": 38114,
+   "keys_left_out": 20,
+   "jumps": 730,
+   "traces": 65125,
+   "errors": {}
+  }
+ ],
+ "old_aircraft": {
+  "rectangle": [
+   27.4568,
+   {
+    "H": 0.0
+   }
+  ],
+  "rectangle, best path": [
+   31.5296,
+   {
+    "H": 56.25
+   }
+  ],
+  "shortest side": [
+   22.7374,
+   {
+    "H": 0.0
+   }
+  ],
+  "shortest side, weighted": [
+   21.1382,
+   {
+    "H": 0.0
+   }
+  ],
+  "core": [
+   20.226,
+   {
+    "H": 0.0
+   }
+  ],
+  "core, weighted": [
+   17.4162,
+   {
+    "H": 28.125
+   }
+  ],
+  "corner points": [
+   16.2174,
+   {
+    "H": 0.0,
+    "Q": 0.0
+   }
+  ],
+  "corner points, best path": [
+   15.2598,
+   {
+    "H": 0.0,
+    "Q": 0.0
+   }
+  ]
+ },
+ "best_aircraft": {
+  "rectangle": [
+   27.4568,
+   {
+    "H": 0.0
+   }
+  ],
+  "rectangle, best path": [
+   31.5296,
+   {
+    "H": 56.25
+   }
+  ],
+  "shortest side": [
+   22.7374,
+   {
+    "H": 0.0
+   }
+  ],
+  "shortest side, weighted": [
+   21.1382,
+   {
+    "H": 0.0
+   }
+  ],
+  "core": [
+   20.226,
+   {
+    "H": 0.0
+   }
+  ],
+  "core, weighted": [
+   17.4162,
+   {
+    "H": 28.125
+   }
+  ],
+  "corner points": [
+   16.2174,
+   {
+    "H": 0.0,
+    "Q": 0.0
+   }
+  ],
+  "corner points, best path": [
+   15.2598,
+   {
+    "H": 0.0,
+    "Q": 0.0
+   }
+  ]
+ },
+ "changed_aircraft": [],
+ "finished": true
+}

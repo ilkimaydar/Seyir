@@ -60,7 +60,7 @@ def plane():
     D = rows("example_page.csv"); a, b = 0.0, 3.0; fig, ax = fs.new(WIDE, 1.32, 1, 2, sharey=True); x0, x1, y0, y1 = -1.4, 4.2, 1.5, 6.6
     for x, d, l, t in zip(ax, (0.0, 120.0), "ab", ("At the query", "Two minutes later")):
         P = np.array([[r["lo_x"] / 1000, r["hi_x"] / 1000] for r in D if r["later_s"] == d]); c0, c1 = P.min(0), P.max(0)
-        x.add_patch(mp.Polygon([(x0, a), (b, a), (b, b), (max(b, y1), y1), (x0, y1)], closed=True, fc=fs.TINT[1], ec="none", alpha=.55)); x.add_patch(mp.Polygon([(a, max(a, y0)), (max(a, y0), max(a, y0)), (b, b), (a, b)], closed=True, fc="#b9c4f7", ec=BLUE, lw=1.0))
+        x.add_patch(mp.Polygon([(x0, a), (b, a), (b, y1), (x0, y1)], closed=True, fc=fs.TINT[1], ec="none", alpha=.55)); x.add_patch(mp.Polygon([(a, max(a, y0)), (max(a, y0), max(a, y0)), (b, b), (a, b)], closed=True, fc="#b9c4f7", ec=BLUE, lw=1.0))
         x.fill([y0, x1, x1], [y0, y0, x1], fc="white", ec="none", zorder=2); x.plot([y0, x1], [y0, x1], color=fs.SOFT, lw=.7, zorder=3)
         x.add_patch(mp.Rectangle(c0, *(c1 - c0), fc="none", ec=fs.INK, lw=1.2, zorder=4)); x.plot(P[:, 0], P[:, 1], "o", color=AMBER, ms=4, zorder=5); x.plot(c0[0], c1[1], "s", color=fs.INK, ms=5.5, zorder=6); x.plot(c1[0], c0[1], "s", color=RED, ms=5.5, zorder=6)
         say(x, "outer box", (c0[0] - .12, c1[1] + .16), ha="center", va="bottom"); say(x, "core", (c1[0] + .16, c0[1] - .02), ha="left", va="center", color=RED, zorder=7); say(x, "certain", (1.02, 2.62), color=BLUE); say(x, "possible", (-.62, 3.6), color=AMBER)
