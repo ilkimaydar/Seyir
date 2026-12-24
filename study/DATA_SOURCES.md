@@ -1,0 +1,12 @@
+# Data sources, checksums and licences
+
+The programs print size and SHA-256 of every file that they fetch. A list with the values of our runs, `data_files.csv`, comes with the results.
+
+| Data in the manuscript | Source | What is fetched | Licence | Where the licence stands |
+|---|---|---|---|---|
+| Ships | NOAA Office for Coastal Management, Marine Cadastre, Nationwide Automatic Identification System 2024, `https://noaaocm.blob.core.windows.net/ais/csv2/csv2024/ais-2024-MM-DD.csv.zst` | one file per day, 220 to 310 MB: 20 February and 20 July 2024 (growth curves, tuning), the 10th of January to August 2024 (test) | CC0 1.0 | NOAA's own repository of the vessel data says: "All content is licensed under the CC0 1.0 Universal public domain dedication." (https://github.com/ocm-marinecadastre/ais-vessel-traffic, section License, read on 24 December 2026). The catalogue entry of the 2025 data gives the same licence as a link (https://catalog.data.gov/dataset/nationwide-automatic-identification-system-2025). The entry of 2024 names no access constraints (https://catalog.data.gov/dataset/nationwide-automatic-identification-system-20241); the metadata of 2024 are at https://www.fisheries.noaa.gov/inport/item/73064 |
+| Aircraft | adsb.lol, globe_history, daily archives of 2024 as releases on GitHub, `https://github.com/adsblol/globe_history_2024` | two parts per day, about 2.3 GB: 20 July 2024 (growth curve, tuning) and four test days, chosen by the rule in `plan/PLAN.md` | Open Database License 1.0 (ODbL), contains information from adsb.lol | https://www.adsb.lol/docs/open-data/historical/ |
+| Example of the first two figures | Danish Maritime Authority, historical AIS data, 5 July 2017 near Gothenburg, in the sample of the MovingPandas examples | the places of 40 ships at one moment and the track of one ship, stored in `results_seyir/tables/` at the top of the repository | conditions of use for Danish public data (source must be named) | https://www.dma.dk/safety-at-sea/navigational-information/ais-data |
+| Speed zones | 50 CFR 224.105 (speed restrictions to protect North Atlantic right whales) | ten rectangles, typed into `code/experiment.py` from the regulation | law, public domain | https://www.law.cornell.edu/cfr/text/50/224.105 |
+
+NOAA thins the ship reports to one per minute and states an accuracy of 10 m (95 percent). The files hold ship numbers and names; our programs use the numbers to join the reports of one ship, replace them by a running number and store neither.

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use Seyir, please cite the software. A manuscript that describes the method is in preparation."
+title: "Seyir: which moving objects are certainly in a zone and which ones may be there"
+type: software
+version: "0.1.0"
+license: MIT
+authors:
+  - family-names: "Aydar"
+    given-names: "Ilkim"
+    affiliation: "University of the District of Columbia"
+repository-code: "https://github.com/ilkimaydar/Seyir"

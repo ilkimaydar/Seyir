@@ -1,0 +1,52 @@
+{
+ "name": "Seyir",
+ "package": "seyir",
+ "summary": "which moving objects are certainly in a zone and which ones may be there",
+ "version": "0.1.0",
+ "year": 2026,
+ "license": "MIT",
+ "license_texts": "CC-BY-4.0",
+ "authors": [
+  {
+   "family": "Aydar",
+   "given": "Ilkim",
+   "affiliation": "University of the District of Columbia"
+  }
+ ],
+ "keywords": [
+  "moving objects",
+  "spatial index",
+  "uncertainty",
+  "range query",
+  "spatio-temporal data"
+ ],
+ "python": ">=3.10",
+ "needs": [
+  "numpy>=1.24"
+ ],
+ "dev": [
+  "matplotlib>=3.7",
+  "pytest>=7",
+  "hypothesis>=6"
+ ],
+ "packages": [
+  "seyir"
+ ],
+ "package_data": {
+  "seyir": [
+   "engine/*.cpp",
+   "data/*"
+  ]
+ },
+ "notebooks": [
+  "Quickstart"
+ ],
+ "addresses": {
+  "github": "https://github.com/ilkimaydar/Seyir",
+  "pypi": "",
+  "arxiv": "",
+  "doi_preprint": "",
+  "doi_software": "",
+  "space": "https://huggingface.co/spaces/ilkimaydar/Seyir-demo"
+ }
+}

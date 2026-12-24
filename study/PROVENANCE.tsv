@@ -1,0 +1,14 @@
+file	sha256 of the file as it was used	difference
+DATA_SOURCES.md	0470510b225141bb01471fdbfc253faf98e3c70fa4fc9d54a64d49af6dfaa421	changed: the list comes with the results; the list comes with the results; place in this repository
+README.md	0c0ad1738f46c85c4d26ca99ce319cce47a6b4690a4d35cc11cf57e709222a33	front page of the experiments, written for the public repository
+code/analyse.py	e383a67db66e2554e4d01499e31f997d7eea4d6f74167c1781eae8c6ef462a71	words replaced in comments and texts, the program is the same
+code/experiment.py	75c123c911f37e043616c7689439caa8d0e55483074ec61a131330c8908aa366	words replaced in comments and texts, the program is the same
+code/recount.py	80172498d60ed8b3f8243ec4cf87301617386125005dd46cec9d49195ecfb1b8	words replaced in comments and texts, the program is the same
+code/short.py	6d24fa606bd8b5b69d86cf9af933b5c113672a92b5ba19511af1c6ccc896ff40	words replaced in comments and texts, the program is the same
+code/theory/check_moving.py	0b4c007eba96836e7aac3ca3e1035dc164407256b3aab431b0d1b0c4b0a4f74e	words replaced in comments and texts, the program is the same
+code/theory/check_theory.py	5a6e181f19448b21b7824a221ecc4cda41dfba3e4974babdc994ed836e29e375	words replaced in comments and texts, the program is the same
+code/verify_theory.py	a0e416f8cbdb64bab10a9e6136dc3d485cf919ab888a1f85e8c8202db0555544	words replaced in comments and texts, the program is the same
+plan/PLAN.md	4bb5b51cf3649e8bc0a7f4c77c4cc76a893ea8e3835133ce94ee57f7562fb662	words replaced in comments and texts, the program is the same
+plan/PLAN_ADDENDUM_S.md	604369614515d9688f30e6a856e0a69e0476cd50cf1c502fe9e96bad55dad74d	words replaced in comments and texts, the program is the same
+plan/PLAN_HASH.txt	64ac70be5076822c10fb9a7cbae357523ce11495c46cbdd8962f1b47387787e7	words replaced in comments and texts, the program is the same
+plan/README.md	3c05b96034c33bb3c56b24a7a47649123a7fc7045739d58f37f932ae896d7400	words replaced in comments and texts, the program is the same

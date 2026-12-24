@@ -1,0 +1,7 @@
+# versions of the tests on this machine (2026-12-24); the runs on Colab print their own
+numpy==2.5.3
+pytest==9.1.1
+hypothesis==6.170.17
+Rtree==1.4.1
+# only for reading the ship files; not installed here, the version comes from the Colab logs
+pyarrow

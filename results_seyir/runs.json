@@ -1,0 +1,24 @@
+{
+ "machine": "Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13, g++ 13.3",
+ "made-up data if set": [],
+ "runs": [
+  {
+   "name": "ships",
+   "what": "eight test days of ships, five report gaps, all methods",
+   "command": "cd code; python3 short.py ships --minutes 26",
+   "minutes": "follows"
+  },
+  {
+   "name": "aircraft",
+   "what": "four test days of aircraft",
+   "command": "cd code; python3 short.py aircraft --minutes 26",
+   "minutes": "follows"
+  },
+  {
+   "name": "time",
+   "what": "times in memory, up to 32 days laid over one another (the machine must be alone)",
+   "command": "cd code; python3 short.py time --minutes 26",
+   "minutes": 4.0
+  }
+ ]
+}

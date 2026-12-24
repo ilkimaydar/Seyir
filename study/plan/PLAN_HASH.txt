@@ -1,0 +1,41 @@
+Plan and code of the CP4 runs, fixed at 2026-12-24T03:40:33Z, before the first request was placed. (An earlier list of the same minute differs only in the names of the requests.)
+4bb5b51cf3649e8bc0a7f4c77c4cc76a893ea8e3835133ce94ee57f7562fb662  PLAN.md
+b16e10e683e687a654d64918e143f09d774b00f13abae2f20fbb0a048bd0e58b  DESIGN.md
+4bb5b51cf3649e8bc0a7f4c77c4cc76a893ea8e3835133ce94ee57f7562fb662  ./PLAN.md
+eff199cf1a2437cbd65c68831438cfce13527ead19c1046acb9ab56bc0278f06  ./README.md
+7484e2385852c0f100dfd9dc553a839e360e9b5a5354191f94f92354deb8e894  ./analyse.py
+08bb8b17817aff9ea02251f7111075223eccd299f83b896bfeaa38f2b89bff6a  ./engine/boxes.cpp
+07b71399cf01ff4a5e3ef52394aba2e493ec94738eda11ad3299ba5192f8cb32  ./engine/boxes.py
+7d0381cd47f7acd3c8240e9178abac03c6d4d83a87d2720ef8b41a3171a4e8e5  ./experiment.py
+b9fd2cb1cbf040c1c62a5cdd15040bab7e24b2f861b1e359da46f98e16d74eb9  ./public_tree.py
+3b58594aff9c138b75632fc3886e6dfa893129efccb9b2cf8ee8f9aaa5d2fb91  ./read_ais.py
+f4408b2a9f98f0167b6073928aa2211333eaee4cba8d3401cc994691d4a8b47e  ./streams.py
+8f8019297f5dbebdea85f399ca063b15867c4909f59d7509ddbfbab52ef0a13f  ./tests/test_engine.py
+15d1f0885633eb3020c0c974765ed256da214f65e39f62c9b24e6c8d9ad4b879  ./tests/test_streams.py
+5a6e181f19448b21b7824a221ecc4cda41dfba3e4974babdc994ed836e29e375  ./theory/check_theory.py
+
+Addendum S (short set) and its code, fixed at 2026-12-24T08:30:38Z, before CP4-S1, CP4-S2 and CP4-S3 were placed. PLAN.md unchanged.
+4bb5b51cf3649e8bc0a7f4c77c4cc76a893ea8e3835133ce94ee57f7562fb662  PLAN.md
+604369614515d9688f30e6a856e0a69e0476cd50cf1c502fe9e96bad55dad74d  PLAN_ADDENDUM_S.md
+53fa627c8dd4fc03e9a6cb66c669959998323133bdbfe3c62611d628e063fd62  a file of ours
+08bb8b17817aff9ea02251f7111075223eccd299f83b896bfeaa38f2b89bff6a  a file of ours
+07b71399cf01ff4a5e3ef52394aba2e493ec94738eda11ad3299ba5192f8cb32  a file of ours
+75c123c911f37e043616c7689439caa8d0e55483074ec61a131330c8908aa366  a file of ours
+b9fd2cb1cbf040c1c62a5cdd15040bab7e24b2f861b1e359da46f98e16d74eb9  a file of ours
+3b58594aff9c138b75632fc3886e6dfa893129efccb9b2cf8ee8f9aaa5d2fb91  a file of ours
+6d24fa606bd8b5b69d86cf9af933b5c113672a92b5ba19511af1c6ccc896ff40  a file of ours
+231ff8c1e2c9359ee543768ba41b95958d96d0ea5528bd96a9b67e353e004809  a file of ours
+8f8019297f5dbebdea85f399ca063b15867c4909f59d7509ddbfbab52ef0a13f  a file of ours
+17618cde54be9ff491714b06f54591aa92839682c2040211255cb99db8ee44e4  a file of ours
+15d1f0885633eb3020c0c974765ed256da214f65e39f62c9b24e6c8d9ad4b879  a file of ours
+0b4c007eba96836e7aac3ca3e1035dc164407256b3aab431b0d1b0c4b0a4f74e  a file of ours
+5a6e181f19448b21b7824a221ecc4cda41dfba3e4974babdc994ed836e29e375  a file of ours
+
+Analysis program, third version, fixed at 2026-12-24T09:08:40Z, before any run of the short set was back (a file of ours held no CP4-S1, CP4-S2, CP4-S3). Changed: a day that lacks only one of the three variants stays (the variants run last and must not remove a day of the main table); the variants are compared with our tree on their own days; a part with fewer than four ship days or two aircraft days is dropped by the program, as section 3 of the addendum says; draws are kept in memory (same numbers). On invented rows all 1,333 numbers of the version before are unchanged.
+5b517bef4d3ab0f49f9e4e8fa331ff854b2ed9c3bccf1d374d519f81c98acca9  code/analyse.py
+
+Correction at 2026-12-24T09:14:44Z, still before any run of the short set was back: the variants are all methods beside the eight of the main test (ten, not three: also five weights and two zone sizes of the core), and the ratios for the ten official speed zones are written, with the rivals chosen in the main test.
+e383a67db66e2554e4d01499e31f997d7eea4d6f74167c1781eae8c6ef462a71  code/analyse.py
+
+Added at 2026-12-24T09:52:00Z, before any run of the short set was back: a second program for the same numbers, code/recount.py (other code, no numpy); on invented rows it agrees with analyse.py in 1,108 of 1,108 numbers and finds a planted change of one page.
+80172498d60ed8b3f8243ec4cf87301617386125005dd46cec9d49195ecfb1b8  code/recount.py
