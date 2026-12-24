@@ -16,9 +16,21 @@
   },
   {
    "name": "time",
-   "what": "times in memory, up to 32 days laid over one another (the machine must be alone)",
+   "what": "times in memory, up to 8 days laid over one another (the machine must be alone)",
    "command": "cd code; python3 short.py time --minutes 26",
    "minutes": 4.0
+  },
+  {
+   "name": "corner",
+   "what": "the TPR-tree over corner points on the same days of ships, and on aircraft",
+   "command": "cd code; python3 rival.py pages --minutes 19",
+   "minutes": 9.4
+  },
+  {
+   "name": "corner_time",
+   "what": "times of all trees in one session (the machine must be alone)",
+   "command": "cd code; python3 rival.py time --minutes 9",
+   "minutes": 3.4
   }
  ]
 }

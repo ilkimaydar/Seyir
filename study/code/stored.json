@@ -1,0 +1,375 @@
+{
+ "note": "growth curves, tuned settings and checksums of the runs CP4-S1, CP4-S2b and CP4-S3, copied from their result.json",
+ "ships": {
+  "growth": {
+   "0": {
+    "acc": 0.04099110321283386,
+    "sat": 169.65982640389595,
+    "dv": 6.9545434551935745,
+    "bins": 7,
+    "pairs": 1327372
+   },
+   "1": {
+    "acc": 0.15909755083080648,
+    "sat": 70.47273501425524,
+    "dv": 11.212039541116429,
+    "bins": 7,
+    "pairs": 268933
+   },
+   "2": {
+    "acc": 0.2682970640451337,
+    "sat": 78.99932148476618,
+    "dv": 21.19528601592042,
+    "bins": 7,
+    "pairs": 323830
+   },
+   "3": {
+    "acc": 0.2682970640451337,
+    "sat": 78.99932148476618,
+    "dv": 21.19528601592042,
+    "bins": 7,
+    "pairs": 323830,
+    "borrowed": true
+   }
+  },
+  "tuned": {
+   "30.0": {
+    "rectangle": {
+     "H": 112.5
+    },
+    "rectangle, best path": {
+     "H": 112.5
+    },
+    "shortest side": {
+     "H": 112.5
+    },
+    "core": {
+     "H": 0.0
+    },
+    "shortest side, weighted": {
+     "H": 450.0
+    },
+    "core, weighted": {
+     "H": 112.5
+    },
+    "time buckets": {
+     "dt": 900.0,
+     "cell": 1300.0
+    }
+   },
+   "60.0": {
+    "rectangle": {
+     "H": 225.0
+    },
+    "rectangle, best path": {
+     "H": 450.0
+    },
+    "shortest side": {
+     "H": 450.0
+    },
+    "core": {
+     "H": 450.0
+    },
+    "shortest side, weighted": {
+     "H": 450.0
+    },
+    "core, weighted": {
+     "H": 112.5
+    },
+    "time buckets": {
+     "dt": 1800.0,
+     "cell": 1300.0
+    }
+   },
+   "15.0": {
+    "rectangle": {
+     "H": 112.5
+    },
+    "rectangle, best path": {
+     "H": 56.25
+    },
+    "shortest side": {
+     "H": 225.0
+    },
+    "core": {
+     "H": 56.25
+    },
+    "shortest side, weighted": {
+     "H": 225.0
+    },
+    "core, weighted": {
+     "H": 0.0
+    },
+    "time buckets": {
+     "dt": 450.0,
+     "cell": 1300.0
+    }
+   },
+   "5.0": {
+    "rectangle": {
+     "H": 75.0
+    },
+    "rectangle, best path": {
+     "H": 37.5
+    },
+    "shortest side": {
+     "H": 0.0
+    },
+    "core": {
+     "H": 9.375
+    },
+    "shortest side, weighted": {
+     "H": 18.75
+    },
+    "core, weighted": {
+     "H": 75.0
+    },
+    "time buckets": {
+     "dt": 150.0,
+     "cell": 1300.0
+    }
+   },
+   "1.0": {
+    "rectangle": {
+     "H": 15.0
+    },
+    "rectangle, best path": {
+     "H": 7.5
+    },
+    "core": {
+     "H": 1.875
+    },
+    "core, weighted": {
+     "H": 15.0
+    }
+   }
+  },
+  "files": {
+   "2024-02-20": [
+    [
+     "ais-2024-02-20.csv.zst",
+     213232302,
+     "e96f131406c0a23434a0b253f07a5b7d047541adc2af56ca1bd14baf93c0ff97"
+    ]
+   ],
+   "2024-07-20": [
+    [
+     "ais-2024-07-20.csv.zst",
+     306201311,
+     "180c3cc0be400100cb8fdc415c3f3d966511b0f286bafeee19a851bdd9642ca9"
+    ]
+   ],
+   "2024-01-10": [
+    [
+     "ais-2024-01-10.csv.zst",
+     191446577,
+     "17561b3cf9259b24e426d5c7d081300e6927ade6b6a6faae493aa0af21526270"
+    ]
+   ],
+   "2024-02-10": [
+    [
+     "ais-2024-02-10.csv.zst",
+     232105832,
+     "710c92235f9880646cbac8894ac9c4f8c9dbab3ae3c29139d3611ecbc1c8e547"
+    ]
+   ],
+   "2024-03-10": [
+    [
+     "ais-2024-03-10.csv.zst",
+     199314067,
+     "c8f3f81178e4695f669bf8080300cb78c24d38f0d5da1b6eb19e988f196968ab"
+    ]
+   ],
+   "2024-04-10": [
+    [
+     "ais-2024-04-10.csv.zst",
+     223046308,
+     "ee62a4391d6defcead77fd68a431ca6cc8959e342bdaa046d4e125630120a739"
+    ]
+   ],
+   "2024-05-10": [
+    [
+     "ais-2024-05-10.csv.zst",
+     297800363,
+     "c8e016d456b5fd18abb2513f755dad22e33e0fa0b3fbf28f40b500dd7a3c4c2b"
+    ]
+   ],
+   "2024-06-10": [
+    [
+     "ais-2024-06-10.csv.zst",
+     288131070,
+     "d6f17bfa61f449988aa64fb951d6db7840f6d0c48cbbf6c06896c18a515c5697"
+    ]
+   ],
+   "2024-07-10": [
+    [
+     "ais-2024-07-10.csv.zst",
+     284038076,
+     "9d6d491ce28475e5579c66179c8ff2b51ae74e5cbc33729390f9430d0771e527"
+    ]
+   ],
+   "2024-08-10": [
+    [
+     "ais-2024-08-10.csv.zst",
+     303525297,
+     "2ea56109eae66a2835562289e72a1a56cf4f98dde1dcdfe9789d10025de4c0b1"
+    ]
+   ]
+  }
+ },
+ "aircraft": {
+  "growth": {
+   "0": {
+    "acc": 2.8666402005912466,
+    "sat": 110.71931817851748,
+    "dv": 317.3924484725914,
+    "bins": 8,
+    "pairs": 441751
+   },
+   "1": {
+    "acc": 6.795719786793291,
+    "sat": 54.76458384949338,
+    "dv": 372.1647660815024,
+    "bins": 8,
+    "pairs": 555861
+   },
+   "2": {
+    "acc": 56.587763729829966,
+    "sat": 5.6088530020012,
+    "dv": 317.3924484725914,
+    "bins": 5,
+    "pairs": 15589
+   }
+  },
+  "tuned": {
+   "15.0": {
+    "rectangle": {
+     "H": 0.0
+    },
+    "rectangle, best path": {
+     "H": 56.25
+    },
+    "shortest side": {
+     "H": 0.0
+    },
+    "shortest side, weighted": {
+     "H": 56.25
+    },
+    "core": {
+     "H": 0.0
+    },
+    "core, weighted": {
+     "H": 28.125
+    },
+    "time buckets": {
+     "dt": 450.0,
+     "cell": 26000.0
+    }
+   },
+   "5.0": {
+    "rectangle": {
+     "H": 0.0
+    },
+    "rectangle, best path": {
+     "H": 0.0
+    },
+    "shortest side": {
+     "H": 0.0
+    },
+    "shortest side, weighted": {
+     "H": 9.375
+    },
+    "core": {
+     "H": 0.0
+    },
+    "core, weighted": {
+     "H": 9.375
+    },
+    "time buckets": {
+     "dt": 150.0,
+     "cell": 26000.0
+    }
+   }
+  },
+  "files": {
+   "2024-07-20": [
+    [
+     "v2024.07.20-planes-readsb-prod-0.tar.aa",
+     2000000000,
+     "dad88acab799c99ea05555d061c85c3a1db5ae517ea0352f89adc5af13ff15ce"
+    ],
+    [
+     "v2024.07.20-planes-readsb-prod-0.tar.ab",
+     304194560,
+     "08e9fe947f877b4eb99300952a13a9f05c2c659319985cc3fd90eeb12bd01051"
+    ]
+   ],
+   "2024-04-10": [
+    [
+     "v2024.04.10-planes-readsb-prod-0.tar",
+     1966120960,
+     "d2badcb9bf0d5abe445d4012f0e169db11294127de587a63c99b859d65f4808c"
+    ]
+   ],
+   "2024-10-10": [
+    [
+     "v2024.10.10-planes-readsb-prod-0.tar.aa",
+     2000000000,
+     "ba38ee16364210bfe228084a3abfe10be5c74d86689aac5a452fff7b2d3536ce"
+    ],
+    [
+     "v2024.10.10-planes-readsb-prod-0.tar.ab",
+     386810880,
+     "8b2023f422ed49503f403de5889f4c946985cb1b5903e15a1ec94af2175e3088"
+    ]
+   ],
+   "2024-01-10": [
+    [
+     "v2024.01.10-planes-readsb-prod-0.tar",
+     1572986880,
+     "21321405b8718749add586a8ee50f38fa7b5568cf902308d2a0306a3888cab77"
+    ]
+   ],
+   "2024-07-10": [
+    [
+     "v2024.07.10-planes-readsb-prod-0.tar.aa",
+     2000000000,
+     "8ef9181f4a6fc4d7a5a44aeb328adc3ece4df0fd6511951badad7b3bab81f040"
+    ],
+    [
+     "v2024.07.10-planes-readsb-prod-0.tar.ab",
+     351953920,
+     "d6de56bfa9d5db0438dc6877a659a410b4885e25e94831b8f89f75fe7f72ab5c"
+    ]
+   ]
+  }
+ },
+ "time": {
+  "tuned": {
+   "15.0": {
+    "rectangle": {
+     "H": 112.5
+    },
+    "rectangle, best path": {
+     "H": 56.25
+    },
+    "shortest side": {
+     "H": 225.0
+    },
+    "shortest side, weighted": {
+     "H": 225.0
+    },
+    "core": {
+     "H": 56.25
+    },
+    "core, weighted": {
+     "H": 0.0
+    },
+    "time buckets": {
+     "dt": 450.0,
+     "cell": 1300.0
+    }
+   }
+  }
+ }
+}

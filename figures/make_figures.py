@@ -32,7 +32,7 @@ def idea():
     """One ship after its report; the zone among the ships; what one page keeps of its four ships."""
     T, S = rows("example_track.csv"), rows("example_ships.csv"); a = np.array([0.0, 3200.0]); b = a + 3000.0
     lo, hi = (np.array([[r[p + "_x"], r[p + "_y"]] for r in S]) for p in ("lo", "hi")); inside = np.all((lo >= a) & (hi <= b), 1); meets = np.all((lo <= b) & (hi >= a), 1) & ~inside; page = [2, 6, 8, 31]
-    fig, ax = fs.new(WIDE, 1.55, 1, 3); w, h = 5500.0, 4700.0
+    fig, ax = fs.new(WIDE, 1.45, 1, 3); w, h = 5500.0, 4700.0
     for x in ax: x.set_xticks([]); x.set_yticks([]); x.set_aspect("equal"); [s.set_visible(False) for s in x.spines.values()]
     # (a) one ship
     x = ax[0]; box = {r["age_s"]: r for r in T if r["kind"] == "box"}; tr = np.array([[r["x"], r["y"]] for r in T if r["kind"] == "track" and r["age_s"] <= 180]); L, H = ([box[180.0][p + "_x"], box[180.0][p + "_y"]] for p in ("lo", "hi")); u = (H[0] - L[0]) / 3400
@@ -57,7 +57,7 @@ def idea():
 
 def plane():
     """The four ships of one page as points (lower side, upper side) of the west-east axis, with the rectangle that their entry allows."""
-    D = rows("example_page.csv"); a, b = 0.0, 3.0; fig, ax = fs.new(WIDE, 1.42, 1, 2, sharey=True); x0, x1, y0, y1 = -1.4, 4.2, 1.5, 6.6
+    D = rows("example_page.csv"); a, b = 0.0, 3.0; fig, ax = fs.new(WIDE, 1.32, 1, 2, sharey=True); x0, x1, y0, y1 = -1.4, 4.2, 1.5, 6.6
     for x, d, l, t in zip(ax, (0.0, 120.0), "ab", ("At the query", "Two minutes later")):
         P = np.array([[r["lo_x"] / 1000, r["hi_x"] / 1000] for r in D if r["later_s"] == d]); c0, c1 = P.min(0), P.max(0)
         x.add_patch(mp.Polygon([(x0, a), (b, a), (b, b), (max(b, y1), y1), (x0, y1)], closed=True, fc=fs.TINT[1], ec="none", alpha=.55)); x.add_patch(mp.Polygon([(a, max(a, y0)), (max(a, y0), max(a, y0)), (b, b), (a, b)], closed=True, fc="#b9c4f7", ec=BLUE, lw=1.0))
@@ -80,11 +80,11 @@ def ours():
     n = json.load(open(os.path.join(ANA, "numbers.json")))["numbers"]; return "core, weighted" if n["ships.rule.gaps_won"]["value"] >= 2 else "core"
 
 
-NAMES = ["enclosing rectangle", "shortest side", "time buckets"]
+NAMES = ["enclosing rectangle", "shortest side", "time buckets", "corner points"]
 def families(R, value):
     """Best member of each family of rivals by the mean of a value; returns {printed name: name in the files}."""
     m = lambda q: np.mean([r[value] for r in R if r["method"] == q]) if any(r["method"] == q for r in R) else np.inf
-    return {"core": ours(), NAMES[0]: min(("rectangle", "rectangle, best path"), key=m), NAMES[1]: min(("shortest side", "shortest side, weighted"), key=m), NAMES[2]: "time buckets", "scan": "scan"}
+    return {"core": ours(), NAMES[0]: min(("rectangle", "rectangle, best path"), key=m), NAMES[1]: min(("shortest side", "shortest side, weighted"), key=m), NAMES[2]: "time buckets", NAMES[3]: min(("corner points", "corner points, best path"), key=m)}
 
 
 def lines(ax, R, x, y, fam, scale, ticks):
@@ -101,22 +101,22 @@ def named(ax, letter):
 
 def cost():
     """Pages against the side of the zone and time against the number of ships, for both kinds of answers."""
-    fs.register(*NAMES); fig, ax = fs.new(WIDE, 1.62, 1, 4); K = ("certain", "possible"); ax[1].sharey(ax[0]); ax[3].sharey(ax[2]); [x.tick_params(labelleft=False) for x in ax[1::2]]
+    fs.register(*NAMES); fig, ax = fs.new(WIDE, 1.52, 1, 4); K = ("certain", "possible"); ax[1].sharey(ax[0]); ax[3].sharey(ax[2]); [x.tick_params(labelleft=False) for x in ax[1::2]]
     for x, l, t in zip(ax, "abcd", ("Pages, certain", "Pages, possible", "Time, certain", "Time, possible")): fs.panel(x, l, t)
     ax[0].set_ylabel("Pages"); ax[2].set_ylabel("Time (µs)"); [x.set_xlabel("Zone side (km)") for x in ax[:2]]; [x.set_xlabel("Ships (1,000)") for x in ax[2:]]
-    if not all(os.path.exists(os.path.join(ANA, f)) for f in ("by_side.csv", "time.csv")): return waiting(fig, ax, "cost")
-    P = [r for r in rows("by_side.csv", ANA) if r["source"] == "ships" and r["part"] == "main" and r["gap_min"] == 30 and r["side"] > 0]; T = [r for r in rows("time.csv", ANA) if r["gap_min"] == 15]; f = {q: families([r for r in P if r["query"] == q and r["side"] <= 20000], "pages") for q in K}; g = {q: families([r for r in T if r["query"] == q], "us") for q in K}; many = sorted({r["live"] / 1000 for r in T})
+    if not all(os.path.exists(os.path.join(ANA, f)) for f in ("by_side.csv", "time_trees.csv")): return waiting(fig, ax, "cost")
+    P = [r for r in rows("by_side.csv", ANA) if r["source"] == "ships" and r["part"] == "main" and r["gap_min"] == 30 and r["side"] > 0]; T = [r for r in rows("time_trees.csv", ANA) if r["gap_min"] == 15]; f = {q: families([r for r in P if r["query"] == q and r["side"] <= 20000], "pages") for q in K}; g = {q: families([r for r in T if r["query"] == q], "us") for q in K}; many = sorted({r["live"] / 1000 for r in T})
     for x, q in zip(ax[:2], K): lines(x, [r for r in P if r["query"] == q], "side", "pages", f[q], 1e-3, (1, 5, 50))
     for x, q in zip(ax[2:], K): lines(x, [r for r in T if r["query"] == q], "live", "us", g[q], 1e-3, many if len(many) < 4 else [many[0], many[(len(many) - 1) // 2], many[-1]])
     for x, l in zip(ax, "abcd"): named(x, l)
-    h, n = ax[0].get_legend_handles_labels(); fig.legend(h, ["core (ours)" if k == "ours" else k for k in n], ncols=5, loc="outside lower center", columnspacing=1.0, handlelength=1.9, handletextpad=.4, fontsize=7.2)
-    fs.save(fig, os.path.join(OUT, "cost"), data=[dict(panel="pages", x=r["side"], query=r["query"], method=r["method"], y=r["pages"]) for r in P if r["method"] in f[r["query"]].values()] + [dict(panel="time", x=r["live"], query=r["query"], method=r["method"], y=r["us"]) for r in T if r["method"] in g[r["query"]].values()], source="by_side.csv and time.csv from analyse.py",
+    h, n = ax[0].get_legend_handles_labels(); fig.legend(h, [{"ours": "core (ours)", "enclosing rectangle": "rectangle"}.get(k, k) for k in n], ncols=5, loc="outside lower center", columnspacing=1.0, handlelength=1.9, handletextpad=.4, fontsize=7.2)
+    fs.save(fig, os.path.join(OUT, "cost"), data=[dict(panel="pages", x=r["side"], query=r["query"], method=r["method"], y=r["pages"]) for r in P if r["method"] in f[r["query"]].values()] + [dict(panel="time", x=r["live"], query=r["query"], method=r["method"], y=r["us"]) for r in T if r["method"] in g[r["query"]].values()], source="by_side.csv and time_trees.csv from analyse.py",
             alt="Four line charts side by side. Left two: pages per query against the side of the zone, for certain and for possible answers. Right two: microseconds per query against the number of ships in thousands. One line per method.")
 
 
 def interval():
     """What the interval between two reports does to the pages of our tree and to the correctness of the answers."""
-    S = ("certain answers", "possible answers", "extrapolated place", "last reported place"); fs.register(*S[1:], ours=S[0]); fig, ax = fs.new(WIDE, 1.65, 1, 3); ax[1].sharey(ax[0]); ax[1].tick_params(labelleft=False)
+    S = ("certain answers", "possible answers", "extrapolated place", "last reported place"); fs.register(*S[1:], ours=S[0]); fig, ax = fs.new(WIDE, 1.52, 1, 3); ax[1].sharey(ax[0]); ax[1].tick_params(labelleft=False)
     for x, l, t in zip(ax, "abc", ("Pages, ships", "Pages, aircraft", "Errors, ships")): fs.panel(x, l, t)
     ax[1].set_xlabel("Minutes between two reports"); ax[0].set_ylabel("Pages, relative"); ax[2].set_ylabel("Wrong or missing (%)")
     if not all(os.path.exists(os.path.join(ANA, f)) for f in ("curves.csv", "answers_ships.csv")): return waiting(fig, ax, "interval")

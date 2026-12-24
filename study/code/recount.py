@@ -2,7 +2,9 @@
 
   python3 recount.py RUNS NUMBERS.json      NUMBERS.json: the printed numbers by key (paper) or the output of analyse.py
 Prints one line per number: PASS if both programs agree to nine digits (whole numbers and shares likewise), FAIL otherwise. Intervals are drawn
-again with another random generator and have to agree within a fifth of their width. Exit code 1 if anything fails."""
+again with another random generator and have to agree within a fifth of their width. Exit code 1 if anything fails.
+Since PLAN_R1.md also the rival over corner points (pages_corner_*.csv, large_corner_ships.csv): the rows of the two old methods in these files are
+compared with the stored ones first."""
 import collections, csv, json, os, random, sys
 
 EIGHT = {"rectangle", "rectangle, best path", "shortest side", "shortest side, weighted", "core", "core, weighted", "time buckets", "scan"}
@@ -23,6 +25,11 @@ class Pages:
             k = (r["part"], float(r["gap_min"]), float(r["look"])); z = float(r["zones"]); q = (r["query"], r["method"], repr(float(r["side"])), r["day"], r["cp"])
             self.v[k + q] = float(r["pages"]) / z; self.a[k + q] = float(r["answers"]) / z; self.live[k + (r["day"], r["cp"], r["method"], q[2], r["query"])] = float(r["live"])
             if r["method"] in EIGHT: seen[k].add((r["method"], r["day"]))
+        old = {(r["part"], r["gap_min"], r["look"], r["query"], r["method"], r["side"], r["day"], r["cp"]): (r["answers"], r["pages"]) for r in rows(folder, "pages_%s.csv" % src)}; extra = rows(folder, "pages_corner_%s.csv" % src) if src == "ships" else []; self.same = [0, 0]      # the later aircraft are another draw, see again()
+        for r in extra:                                                                       # the later run: old methods must repeat the stored pages, new ones are added
+            if r["method"] in EIGHT: self.same[old.get((r["part"], r["gap_min"], r["look"], r["query"], r["method"], r["side"], r["day"], r["cp"])) != (r["answers"], r["pages"])] += 1; continue
+            k = (r["part"], float(r["gap_min"]), float(r["look"])); z = float(r["zones"]); q = (r["query"], r["method"], repr(float(r["side"])), r["day"], r["cp"]); self.v[k + q] = float(r["pages"]) / z; self.a[k + q] = float(r["answers"]) / z
+        if extra: print("pages_corner_%s.csv: %d rows of old methods equal to the stored ones, %d different" % (src, *self.same))
         self.days = {}
         for k, s in seen.items():
             m = {x for x, _ in s}; d = {y for _, y in s if all((x, y) in s for x in m)}; self.days[k] = d if len(d) >= (LEAST[src] if least is None else least) else set()
@@ -51,14 +58,33 @@ def interval(a, b, rnd, n=2000):
     out.sort(); return out[int(0.025 * n)], out[int(0.975 * n) - 1]
 
 
+def again(R, U, got, wide, want):
+    """The aircraft of the later run: another draw of the random phases, so its methods are compared with one another only."""
+    if not R: return
+    S = SIDES["aircraft"]; ours, rect, cp = "core, weighted", "rectangle", ("corner points", "corner points, best path"); tag = "aircraft.again.g15"; t = collections.defaultdict(lambda: collections.defaultdict(list)); given = {}
+    for r in R:
+        assert given.setdefault((r["day"], r["cp"], r["side"], r["query"]), r["answers"]) == r["answers"], "answers differ"
+        for name in ([""] if repr(float(r["side"])) in S else []) + [repr(float(r["side"]))]: t[name, r["query"], r["method"]][r["day"], r["cp"]].append(float(r["pages"]) / float(r["zones"]))
+    A = {k: {i: sum(v) / len(v) for i, v in x.items()} for k, x in t.items()}; M = lambda *k: sum(A[k].values()) / len(A[k])
+    for q in ("certain", "possible"):
+        for m in {k[2] for k in A}: got["%s.%s.%s" % (tag, q, m)] = M("", q, m)
+        b = min(cp, key=lambda m: M("", q, m)); got["%s.%s.corner family" % (tag, q)] = M("", q, b)
+        for n, x, y in (("vs_corner", ours, b), ("vs_rect", ours, rect), ("corner_vs_rect", b, rect), ("sharper", "core, weighted, sharper test", ours)):
+            n = "%s.%s%s" % (tag, "possible_" if q == "possible" else "", n); got[n] = M("", q, x) / M("", q, y)
+            if n + ".lo" in want: wide[n] = (A["", q, x], A["", q, y])
+    for sd in {k[0] for k in A} - {""}: got["%s.s%g.vs_corner_there" % (tag, float(sd))] = M(sd, "certain", ours) / min(M(sd, "certain", m) for m in cp)
+    got[tag + ".days"] = len({r["day"] for r in R}); got[tag + ".live"] = sum(float(r["live"]) for r in R) / len(R); w = lambda m: sum(float(r["reads"]) + float(r["writes"]) for r in U if r["method"] == m)
+    for m in cp: got["%s.update_ratio.%s" % (tag, m)] = w(ours) / w(m)
+
+
 def main(folder, numbers, least=None):
-    want = {k: v["value"] for k, v in json.load(open(numbers, encoding="utf-8"))["numbers"].items() if isinstance(v.get("value"), (int, float))}; got, wide = {}, {}; rnd = random.Random(7)
+    want = {k: v["value"] for k, v in json.load(open(numbers, encoding="utf-8"))["numbers"].items() if isinstance(v.get("value"), (int, float))}; got, wide = {}, {}; rnd = random.Random(7); bad_rows = 0
     for src in SIDES:
         P = Pages(folder, src, least)
         if not P.v: continue
         best = {}
-        for r in rows(folder, "tuning_%s.csv" % src): k = (float(r["gap_min"]), r["method"]); best[k] = min(best.get(k, 1e99), float(r["pages_per_query"]))
-        gaps = sorted(k[1] for k, d in P.days.items() if k[0] == "main" and d); long = [g for g in gaps if g >= 15]; won = [g for g in long if best.get((g, "core, weighted"), 1e99) <= 0.97 * best.get((g, "core"), 0)]; got[src + ".rule.gaps_won"] = len(won); ours = "core, weighted" if len(won) >= min(2, len(long)) else "core"
+        for r in rows(folder, "tuning_%s.csv" % src) + rows(folder, "tuning_corner_%s.csv" % src): k = (float(r["gap_min"]), r["method"]); best[k] = min(best.get(k, 1e99), float(r["pages_per_query"]))
+        gaps = sorted(k[1] for k, d in P.days.items() if k[0] == "main" and d); long = [g for g in gaps if g >= 15]; won = [g for g in long if best.get((g, "core, weighted"), 1e99) <= 0.97 * best.get((g, "core"), 0)]; got[src + ".rule.gaps_won"] = len(won); wrong = P.same[1]; bad_rows = bad_rows + wrong; four4 = ("corner points", "corner points, best path"); cw = [g for g in long if (g, four4[0]) in best and best[g, "core, weighted"] <= 0.97 * min(best[g, m] for m in four4)]; got[src + ".rule.corner_won"] = len(cw); ours = "core, weighted" if len(won) >= min(2, len(long)) else "core"
         up = collections.defaultdict(list); names = {q[4] for q in P.v}
         for r in rows(folder, "structures_%s.csv" % src):
             if r["day"] in P.days.get((r["part"], float(r["gap_min"]), 0.0), ()): up[r["part"], float(r["gap_min"]), r["method"]].append(float(r["reads"]) + float(r["writes"]))
@@ -71,7 +97,15 @@ def main(folder, numbers, least=None):
             for q in ("certain", "possible"):
                 got["%s.%s.rectangle family" % (tag, q)] = min(M(q, m) for m in two)
                 if side: got["%s.%s.side family" % (tag, q)] = min(M(q, m) for m in side)
-            for name, q, a, b, s in (("vs_best", "certain", ours, riv, S), ("vs_rect", "certain", ours, rect, S), ("plain", "certain", "core", rect, S), ("possible", "possible", ours, rect, S), ("possible_plain", "possible", "core", rect, S), ("speed.vs_best", "certain", ours, riv, {"-1.0"}), ("speed.vs_rect", "certain", ours, rect, {"-1.0"}), ("speed.possible", "possible", ours, rect, {"-1.0"})):
+                if part == "main" and four4[0] in here: got["%s.%s.corner family" % (tag, q)] = min(M(q, m) for m in four4)
+            more = []
+            if part == "main":
+                more.append(("plain_vs_best", "certain", "core", riv, S))
+                if four4[0] in here: cc, cp = (min(four4, key=lambda m: M(q, m)) for q in ("certain", "possible")); more += [("vs_corner", "certain", ours, cc, S), ("possible_vs_corner", "possible", ours, cp, S), ("corner_vs_best", "certain", cc, riv, S), ("plain_vs_corner", "certain", "core", cc, S)]
+                for sd in sorted({q[5] for q in P.v if q[:3] == k}):
+                    n = "speed" if sd == "-1.0" else "s%g" % float(sd); w = [v for q, v in P.a.items() if q[:3] == k and q[3:6] == ("certain", ours, sd) and q[6] in P.days[k]]; got["%s.%s.answers" % (tag, n)] = sum(w) / len(w); more.append((n + ".vs_best_there", "certain", ours, min(four, key=lambda m: P.mean(k, "certain", m, {sd})), {sd}))
+                    if four4[0] in here: more.append((n + ".vs_corner_there", "certain", ours, min(four4, key=lambda m: P.mean(k, "certain", m, {sd})), {sd}))
+            for name, q, a, b, s in (("vs_best", "certain", ours, riv, S), ("vs_rect", "certain", ours, rect, S), ("plain", "certain", "core", rect, S), ("possible", "possible", ours, rect, S), ("possible_plain", "possible", "core", rect, S), ("speed.vs_best", "certain", ours, riv, {"-1.0"}), ("speed.vs_rect", "certain", ours, rect, {"-1.0"}), ("speed.possible", "possible", ours, rect, {"-1.0"}), *more):
                 x, y = P.per_step(k, q, a, s), P.per_step(k, q, b, s)
                 if x and y:
                     got["%s.%s" % (tag, name)] = sum(x.values()) / sum(y.values())
@@ -82,6 +116,7 @@ def main(folder, numbers, least=None):
             got[tag + ".days"] = len(P.days[k]) if part != "look" else got.get(tag + ".days", len(P.days[k])); w = [v for i, v in P.live.items() if i[:3] == k and i[3] in P.days[k]]; got[tag + ".live"] = sum(w) / len(w); small = min(S, key=float)
             w = [v for q, v in P.a.items() if q[:3] == k and q[3:6] == ("possible", ours, small) and q[6] in P.days[k]]; got[tag + ".over_a_point"] = sum(w) / len(w)
             if up.get((part, g, ours)) and up.get((part, g, rect)): a, b = up[part, g, ours], up[part, g, rect]; got[tag + ".update_ratio"] = (sum(a) / len(a)) / (sum(b) / len(b))
+        if src == "aircraft": again(rows(folder, "pages_corner_aircraft.csv"), rows(folder, "structures_corner_aircraft.csv"), got, wide, want)
         T = collections.defaultdict(list)
         for r in rows(folder, "truth_%s.csv" % src): T[float(r["gap_min"]), repr(float(r["side"]))].append(r)
         for (g, sd), R in T.items():
@@ -94,9 +129,36 @@ def main(folder, numbers, least=None):
     T = collections.defaultdict(list); L = collections.defaultdict(list)
     for r in rows(folder, "time_ships.csv"):
         if repr(float(r["side"])) in SIDES["ships"]: k = "time.c%d.g%g" % (int(float(r["copies"])), float(r["gap_min"])); T["%s.%s.%s" % (k, r["query"], r["method"])].append(float(r["us"])); L[k + ".live"].append(float(r["live"]))
-    for D in (T, L): got.update({k: sum(v) / len(v) for k, v in D.items()})
+    G = collections.defaultdict(list); stored = {(r["copies"], r["cp"], r["side"], r["query"], r["method"]): (r["answers"], r["pages"]) for r in rows(folder, "time_ships.csv")}
+    for name in ("time_ships.csv", "large_corner_ships.csv"):
+        for r in rows(folder, name):
+            if name != "time_ships.csv" and r["method"] in EIGHT: bad_rows += stored.get((r["copies"], r["cp"], r["side"], r["query"], r["method"])) != (r["answers"], r["pages"]); continue
+            if repr(float(r["side"])) in SIDES["ships"]: G["time.c%d.g%g.pages.%s.%s" % (int(float(r["copies"])), float(r["gap_min"]), r["query"], r["method"])].append(float(r["pages"]) / float(r["zones"]))
+    H = collections.defaultdict(list)
+    for r in rows(folder, "time_corner_ships.csv"):                                          # the timing session with the new rival
+        if r["method"] in EIGHT: bad_rows += stored.get((r["copies"], r["cp"], r["side"], r["query"], r["method"])) != (r["answers"], r["pages"])
+        if repr(float(r["side"])) in SIDES["ships"]: k = "trees.c%d.g%g." % (int(float(r["copies"])), float(r["gap_min"])); H[k + "%s.%s" % (r["query"], r["method"])].append(float(r["us"])); H[k + "pages.%s.%s" % (r["query"], r["method"])].append(float(r["pages"]) / float(r["zones"])); H[k + "live"].append(float(r["live"]))
+    for D in (T, L, G, H): got.update({k: sum(v) / len(v) for k, v in D.items()})
+    for r in rows(folder, "structures_time_corner_ships.csv"): got["trees.c%d.g%g.update.%s" % (int(float(r["copies"])), float(r["gap_min"]), r["method"])] = float(r["us_per_update"])
+    for k in ("update", "certain", "possible", "pages.certain", "pages.possible"):
+        x = [got["trees.c8.g15.%s.%s" % (k, m)] for m in ("corner points", "corner points, best path") if "trees.c8.g15.%s.%s" % (k, m) in got]
+        if x: got["trees.c8.g15.%s.corner family" % k] = min(x)
+    if "trees.c8.g15.update.rectangle" in got: got["trees.c8.g15.update_ratio"] = got["trees.c8.g15.update.core, weighted"] / got["trees.c8.g15.update.rectangle"]
     for r in rows(folder, "structures_time_ships.csv"): got["time.c%d.g%g.update.%s" % (int(float(r["copies"])), float(r["gap_min"]), r["method"])] = float(r["us_per_update"])
-    good = bad = 0; other = []
+    for k, v in list(got.items()): got[k + ".more"], got[k + ".fewer"] = 100 * (v - 1), 100 * (1 - v)            # differences in percent, as the text prints them
+    for name in ("plain", "vs_corner", "possible_vs_corner"):
+        x = [got["ships.main.g%d.%s.fewer" % (g, name)] for g in (15, 30, 60) if "ships.main.g%d.%s.fewer" % (g, name) in got]
+        if len(x) == 3: got["ships.%s.fewer.least" % name], got["ships.%s.fewer.most" % name] = min(x), max(x)
+    x = [got["ships.main.g%d.vs_corner" % g] for g in (15, 30, 60) if "ships.main.g%d.vs_corner" % g in got]
+    if len(x) == 3: got["ships.vs_corner.low"], got["ships.vs_corner.high"] = min(x), max(x)
+    x = [got[k] for k in ("ships.main.g15.certain.scan", "ships.main.g30.certain.scan", "ships.main.g60.certain.scan", "aircraft.main.g15.certain.scan") if k in got]
+    if x: got["both.scan.least"], got["both.scan.most"] = min(x), max(x)
+    u = "time.c8.g15."
+    if u + "live" in got: got[u + "update_ratio"] = got[u + "update.core, weighted"] / got[u + "update.rectangle"]; got[u + "pages.vs_side"] = got[u + "pages.certain.core, weighted"] / got[u + "pages.certain.shortest side, weighted"]
+    if os.path.exists(os.path.join(folder, "public_tree.json")):
+        q = json.load(open(os.path.join(folder, "public_tree.json"))); n = {c: sum(r[c] for r in q) for c in ("public", "own", "own_best_path", "same_answers", "zones")}; got["public.plain_more"] = 100 * (n["own"] - n["public"]) / n["public"]; got["public.best_fewer"] = 100 * (n["public"] - n["own_best_path"]) / n["public"]; got["public.other_answers"] = 100 * (n["zones"] - n["same_answers"]) / n["zones"]
+    good, bad = 0, bad_rows; other = []
+    if bad_rows: print("FAIL", bad_rows, "rows of the later run differ from the stored ones")
     for k, v in sorted(want.items()):
         if k in got: ok = abs(got[k] - v) <= 1e-9 * max(1.0, abs(v)); good += ok; bad += not ok; print("PASS" if ok else "FAIL", k, v, "" if ok else got[k])
         elif not k.endswith((".lo", ".hi")): other.append(k)

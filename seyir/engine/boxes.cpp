@@ -15,6 +15,9 @@
 //   CORE1   CORE in the entries that point to leaf pages, OUTER in all entries above
 //   INNER   OUTER, the core and the shortest side
 //   INNER1  INNER in the entries that point to leaf pages, OUTER in all entries above
+// Corner points (group < 0): the entries of CORE, but the tree takes each box for one moving point in four dimensions, its lower and its
+//   upper side on both axes, and groups these points by the usual cost, split and reinsertion of the TPR-tree in four dimensions.
+// Kind 2 of a query: certain answers with one more test, a page is also skipped if the zone is shorter than the core was when it was drawn.
 // Outer bounds are quadratic, core bounds linear in time; they are drawn tight whenever the page is written.
 // Rivals in the same file: linear scan, and time buckets with speed classes over a hashed grid.
 //
@@ -183,7 +186,7 @@ struct Answer { std::vector<u32>* out; uint64_t pages, leaves; };
 
 // ---------------------------------------------------------------- the tree
 struct Tree {
-    int fmt, minleaf; double H, Q; int path, reins; double group;
+    int fmt, minleaf; double H, Q; int path, reins; double group; bool four;
     std::vector<Page*> pg; std::vector<u32> freep; u32 root;
     std::vector<u32> leaf_of;                                   // object -> leaf page
     std::vector<u32> sr, sw; u32 epoch; uint64_t reads, writes; // pages touched by updates
@@ -195,7 +198,7 @@ struct Tree {
     int minfill(int level) const { return std::max(2, (int)(0.4 * cap(level))); }
     Inner inner(Page& p) const { return Inner(p, fmt_at(p.level)); }
 
-    Tree(int f, double H_, double Q_, int path_, int reins_, double group_) : fmt(f), H(H_), Q(Q_), path(path_), reins(reins_), group(group_), epoch(1), reads(0), writes(0), n_updates(0), n_splits(0), reins_done(0), live(0) { root = alloc(0); }
+    Tree(int f, double H_, double Q_, int path_, int reins_, double group_) : fmt(f), H(H_), Q(Q_), path(path_), reins(reins_), group(std::max(0.0, group_)), four(group_ < 0), epoch(1), reads(0), writes(0), n_updates(0), n_splits(0), reins_done(0), live(0) { root = alloc(0); }
     ~Tree() { for (Page* p : pg) free(p); }
     u32 alloc(int level) {
         u32 k;
@@ -217,7 +220,19 @@ struct Tree {
         }
         return sum;
     }
+    // the same for points in four dimensions: extent of the lower and of the upper sides on both axes, each longer by Q
+    double cost4(const Bound& b) const {
+        static const double g[3] = {0.5 - 0.3872983346207417, 0.5, 0.5 + 0.3872983346207417}, c[3] = {5.0 / 18, 8.0 / 18, 5.0 / 18};
+        double sum = 0;
+        for (int k = 0; k < 3; k++) {
+            double s = g[k] * H, q = 0.5 * b.amax * s * s, p = 1;
+            for (int j = 0; j < 2; j++) p *= ((b.L2[j] - b.lo[j]) + (b.vL2[j] - b.vlo[j]) * s + q + Q) * ((b.hi[j] - b.H2[j]) + (b.vhi[j] - b.vH2[j]) * s + q + Q);
+            sum += c[k] * p;
+        }
+        return sum;
+    }
     double cost(const Bound& b) const {
+        if (four) return cost4(b);
         double c = cost(b.lo, b.hi, b.vlo, b.vhi, b.amax);
         if (group > 0) {                                         // share of the zones that ask for certain answers
             static const double g[3] = {0.5 - 0.3872983346207417, 0.5, 0.5 + 0.3872983346207417}, w[3] = {5.0 / 18, 8.0 / 18, 5.0 / 18};
@@ -250,7 +265,7 @@ struct Tree {
     // costs of all entries of page k with and without the new member
     void increases(u32 k, const Bound& e, double now, double* inc, double* c0) const {
         Page& p = *pg[k]; Inner I = inner(p); int n = p.n;
-        if (group > 0) { for (int i = 0; i < n; i++) { Bound b; I.get(i, now, b); c0[i] = cost(b); b.add(e); inc[i] = cost(b) - c0[i]; } return; }
+        if (group > 0 || four) { for (int i = 0; i < n; i++) { Bound b; I.get(i, now, b); c0[i] = cost(b); b.add(e); inc[i] = cost(b) - c0[i]; } return; }
         alignas(32) double lo[2][MAXCAP], hi[2][MAXCAP], vl[2][MAXCAP], vh[2][MAXCAP], A[MAXCAP];
         if (I.f == RADIUS) { for (int i = 0; i < n; i++) { Bound b; I.get(i, now, b); for (int j = 0; j < 2; j++) { lo[j][i] = b.lo[j]; hi[j][i] = b.hi[j]; vl[j][i] = b.vlo[j]; vh[j][i] = b.vhi[j]; } A[i] = b.amax; } }
         else {
@@ -320,6 +335,10 @@ struct Tree {
             reins_done |= 1u << level; Bound all; all.clear(); for (auto& x : v) all.add(x.b); double s = 0.5 * H, mx[2];
             for (int j = 0; j < 2; j++) mx[j] = 0.5 * (all.lo[j] + all.hi[j] + (all.vlo[j] + all.vhi[j]) * s);
             std::vector<std::pair<double, int>> d(n); std::vector<int> ix(n);
+            if (four) {                                          // distance of the points, or of the middles of their rectangles, in four dimensions
+                double my[2]; for (int j = 0; j < 2; j++) { mx[j] = 0.5 * (all.lo[j] + all.L2[j] + (all.vlo[j] + all.vL2[j]) * s); my[j] = 0.5 * (all.H2[j] + all.hi[j] + (all.vH2[j] + all.vhi[j]) * s); }
+                for (int i = 0; i < n; i++) { const Bound& b = v[i].b; double q = 0; for (int j = 0; j < 2; j++) { double c = 0.5 * (b.lo[j] + b.L2[j] + (b.vlo[j] + b.vL2[j]) * s) - mx[j], e = 0.5 * (b.H2[j] + b.hi[j] + (b.vH2[j] + b.vhi[j]) * s) - my[j]; q += c * c + e * e; } d[i] = {q, i}; }
+            } else
             for (int i = 0; i < n; i++) { double q = 0; for (int j = 0; j < 2; j++) { double c = 0.5 * (v[i].b.lo[j] + v[i].b.hi[j] + (v[i].b.vlo[j] + v[i].b.vhi[j]) * s) - mx[j]; q += c * c; } d[i] = {q, i}; }
             std::sort(d.begin(), d.end()); int m = (int)(0.3 * n), keep = n - m;
             for (int i = 0; i < keep; i++) ix[i] = d[i].second;
@@ -330,9 +349,9 @@ struct Tree {
         n_splits++;
         double s = 0.5 * H; std::vector<double> key(n); std::vector<int> ix(n), best; double bc = INFINITY; int bm = 0, mf = minfill(level);
         std::vector<Bound> pre(n), suf(n);
-        for (int kk = 0; kk < 8; kk++) {
+        for (int kk = 0; kk < (four && level > 0 ? 16 : 8); kk++) {      // in four dimensions also by the largest lower and the smallest upper side; in a leaf page they are the same
             int j = kk & 1;
-            for (int i = 0; i < n; i++) { const Bound& b = v[i].b; key[i] = kk < 2 ? b.lo[j] + b.vlo[j] * s : kk < 4 ? b.hi[j] + b.vhi[j] * s : kk < 6 ? b.vlo[j] : b.vhi[j]; ix[i] = i; }
+            for (int i = 0; i < n; i++) { const Bound& b = v[i].b; key[i] = kk < 2 ? b.lo[j] + b.vlo[j] * s : kk < 4 ? b.hi[j] + b.vhi[j] * s : kk < 6 ? b.vlo[j] : kk < 8 ? b.vhi[j] : kk < 10 ? b.L2[j] + b.vL2[j] * s : kk < 12 ? b.H2[j] + b.vH2[j] * s : kk < 14 ? b.vL2[j] : b.vH2[j]; ix[i] = i; }
             std::sort(ix.begin(), ix.end(), [&](int p, int q) { return key[p] < key[q] || (key[p] == key[q] && v[p].key < v[q].key); });
             pre[0] = v[ix[0]].b; for (int i = 1; i < n; i++) { pre[i] = pre[i - 1]; pre[i].add(v[ix[i]].b); }
             suf[n - 1] = v[ix[n - 1]].b; for (int i = n - 2; i >= 0; i--) { suf[i] = suf[i + 1]; suf[i].add(v[ix[i]].b); }
@@ -392,7 +411,7 @@ struct Tree {
         Item it; it.key = id; it.o = o; obj_bound(o, now, it.b); reins_done = 0; live++; insert_item(0, it, now);
     }
 
-    // ------------------------------------------------------------ search. kind 0: certain answers, 1: possible answers
+    // ------------------------------------------------------------ search. kind 0: certain answers, 1: possible answers, 2: certain answers, sharper test
     void query(int kind, const Zone& z, double t, Answer& A) const {
         std::vector<u32> st; st.reserve(256); st.push_back(root);
         alignas(32) double lo[2][MAXCAP], hi[2][MAXCAP], l2[2][MAXCAP], h2[2][MAXCAP], m[MAXCAP]; int8_t d[MAXCAP];
@@ -437,6 +456,10 @@ struct Tree {
             if (more) for (int i = 0; i < n; i++) d[i] |= ((l2[0][i] >= z.a[0]) & (h2[0][i] <= z.b[0]) & (l2[1][i] >= z.a[1]) & (h2[1][i] <= z.b[1])) << 1;   // 2: some box may lie inside
             else for (int i = 0; i < n; i++) d[i] |= 2;
             if (I.f == SIDE || I.f == RADIUS || I.f == INNER) { double sx = z.b[0] - z.a[0], sy = z.b[1] - z.a[1]; for (int i = 0; i < n; i++) if (2 * m[i] > sx || 2 * m[i] > sy) d[i] &= ~2; }
+            if (kind == 2 && (I.f == CORE || I.f == INNER)) for (int j = 0; j < 2; j++) {      // no box is ever shorter than the core was at the reference time
+                const float *f0 = I.a(12 + j), *f1 = I.a(14 + j); double side = z.b[j] - z.a[j];
+                for (int i = 0; i < n; i++) if ((double)f1[i] - (double)f0[i] > side) d[i] &= ~2;
+            }
             for (int i = 0; i < n; i++) if (d[i] == 3) st.push_back(I.child(i));
         }
     }
@@ -448,7 +471,7 @@ struct Tree {
             pos[i] = (l0 <= z.b[0]) & (h0 >= z.a[0]) & (l1 <= z.b[1]) & (h1 >= z.a[1]);
             cer[i] = (l0 >= z.a[0]) & (h0 <= z.b[0]) & (l1 >= z.a[1]) & (h1 <= z.b[1]);
         }
-        const int8_t* w = kind ? pos : cer;
+        const int8_t* w = kind == 1 ? pos : cer;
         for (int i = 0; i < n; i++) if (w[i]) A.out->push_back(L.id[i]);
     }
     // ------------------------------------------------------------ checks
@@ -539,7 +562,7 @@ struct Buckets {
             const Part& p = *kv.second; double dt = t - p.tl, D1 = std::max(0.0, dt), D2 = dt + DT, a[2], b[2]; bool none = false;     // ages of the reports: between D1 and D2
             double r1 = radius(p.e1, p.b1, p.a1, p.s1, D1), r2 = radius(p.e2, p.b2, p.a2, p.s2, D2);
             for (int j = 0; j < 2; j++) {
-                double u = kind == 0 ? z.a[j] + r1 : z.a[j] - r2, w = kind == 0 ? z.b[j] - r1 : z.b[j] + r2;
+                double u = kind != 1 ? z.a[j] + r1 : z.a[j] - r2, w = kind != 1 ? z.b[j] - r1 : z.b[j] + r2;
                 if (u > w) none = true;
                 double s1 = std::min(p.v1[j] * dt, p.v2[j] * dt), s2 = std::max(p.v1[j] * dt, p.v2[j] * dt); a[j] = u - s2 - SLACK; b[j] = w - s1 + SLACK;
             }
@@ -566,7 +589,7 @@ struct Buckets {
             const Obj& o = ob[id]; double s = t - o.t, r = radius(o.eps, o.beta, o.alpha, o.sat, s), cx = o.x + (double)o.vx * s, cy = o.y + (double)o.vy * s;
             double l0 = cx - r, h0 = cx + r, l1 = cy - r, h1 = cy + r;
             bool pos = l0 <= z.b[0] && h0 >= z.a[0] && l1 <= z.b[1] && h1 >= z.a[1], cer = l0 >= z.a[0] && h0 <= z.b[0] && l1 >= z.a[1] && h1 <= z.b[1];
-            if (kind ? pos : cer) A.out->push_back(id);
+            if (kind == 1 ? pos : cer) A.out->push_back(id);
         }
     }
 };

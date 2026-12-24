@@ -4,7 +4,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FLAGS = "-O3 -march=native -ffp-contract=off -fno-math-errno -fno-trapping-math -shared -fPIC".split()
-FMT = dict(outer=0, side=1, radius=2, core=3, core1=4, inner=5, inner1=6)
+FMT = dict(outer=0, side=1, radius=2, core=3, core1=4, inner=5, inner1=6, corner=3)
 KIND = dict(certain=0, possible=1)
 _lib = None
 
@@ -27,12 +27,14 @@ def build(where=None):
 
 class Index:
     """Index(kind): 'outer', 'side', 'radius', 'core', 'core1', 'inner', 'inner1' (trees), 'scan', 'buckets'.
-    H horizon in s and Q side of the zones in m that the grouping of the tree is made for."""
-    def __init__(self, kind, H=60.0, Q=1000.0, path=1, reinsert=1, group=0.0, dt=60.0, cell=2000.0, edges=(0.26, 3.0)):
-        L = build(); self.kind = kind
+    'corner': the entries of 'core' in a TPR-tree over the moving corner points, which are grouped in four dimensions.
+    H horizon in s and Q side of the zones in m that the grouping of the tree is made for.
+    sharp: certain answers with one more test, a page is also skipped if the zone is shorter than the core was when it was drawn."""
+    def __init__(self, kind, H=60.0, Q=1000.0, path=1, reinsert=1, group=0.0, dt=60.0, cell=2000.0, edges=(0.26, 3.0), sharp=False):
+        L = build(); self.kind = kind; self.code = dict(KIND, certain=2) if sharp else KIND
         if kind == "scan": self.h = L.scan_new()
         elif kind == "buckets": e = np.asarray(edges, float); self.h = L.buckets_new(dt, cell, e.ctypes.data, len(e))
-        else: self.h = L.idx_new(FMT[kind], H, Q, path, reinsert, group)
+        else: self.h = L.idx_new(FMT[kind], H, Q, path, reinsert, -1.0 if kind == "corner" else group)
 
     def update(self, ids, rep, now):
         ids = np.ascontiguousarray(ids, np.uint32); rep = np.ascontiguousarray(rep, np.float32); assert rep.shape == (len(ids), 9)
@@ -44,7 +46,7 @@ class Index:
     def query(self, kind, zones, t):
         """zones (n, 4): x1 y1 x2 y2. Returns (n, 3) answers, pages, leaf pages, and the seconds."""
         z = np.ascontiguousarray(zones, float); t = np.ascontiguousarray(np.broadcast_to(np.asarray(t, float), len(z))); r = np.zeros((len(z), 3), np.uint64)
-        s = _lib.idx_query(self.h, KIND[kind], len(z), z.ctypes.data, t.ctypes.data, r.ctypes.data); return r.astype(np.int64), s
+        s = _lib.idx_query(self.h, self.code[kind], len(z), z.ctypes.data, t.ctypes.data, r.ctypes.data); return r.astype(np.int64), s
 
     def pages(self, kind, zones, t):
         """Pages read per zone; for the time buckets a lower bound for the same index in a B+-tree."""
@@ -53,7 +55,7 @@ class Index:
         _lib.buckets_freeze(self.h); _lib.buckets_pages(self.h, KIND[kind], len(z), z.ctypes.data, t.ctypes.data, r.ctypes.data); return r.astype(np.int64)
 
     def ids(self, kind, zone, t, cap=1 << 20):
-        z = np.ascontiguousarray(zone, float); o = np.empty(cap, np.uint32); n = _lib.idx_ids(self.h, KIND[kind], z.ctypes.data, float(t), o.ctypes.data, cap); return o[:n].copy()
+        z = np.ascontiguousarray(zone, float); o = np.empty(cap, np.uint32); n = _lib.idx_ids(self.h, self.code[kind], z.ctypes.data, float(t), o.ctypes.data, cap); return o[:n].copy()
 
     def leaf_of(self, ids):
         ids = np.ascontiguousarray(ids, np.uint32); o = np.empty(len(ids), np.uint32); _lib.idx_leaf_of(self.h, len(ids), ids.ctypes.data, o.ctypes.data); return o

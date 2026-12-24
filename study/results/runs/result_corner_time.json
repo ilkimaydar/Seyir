@@ -1,0 +1,226 @@
+{
+ "command": "time --minutes 9",
+ "engine_sha256": "d0a7ccff10df91a0179347a398ba74184bf1e5e4ca5cc788efb8e4c2c93e0233",
+ "cpu": "AMD EPYC 7B12",
+ "threads": 8,
+ "jobs": 8,
+ "python": "3.13.18",
+ "numpy": "2.4.6",
+ "mock": false,
+ "limit_minutes": 9.0,
+ "load_at_start": [
+  6.60107421875,
+  7.86962890625,
+  6.62158203125
+ ],
+ "seconds": 202.2,
+ "days": [
+  {
+   "source": "ships",
+   "day": "2024-07-20",
+   "read": "2024-07-20",
+   "files": [
+    {
+     "file": "ais-2024-07-20.csv.zst",
+     "bytes": 306201311,
+     "sha256": "180c3cc0be400100cb8fdc415c3f3d966511b0f286bafeee19a851bdd9642ca9"
+    }
+   ],
+   "seconds": 35.9,
+   "objects": 22668,
+   "reports": 4077401,
+   "keys": 22437,
+   "keys_left_out": 217,
+   "jumps": 5077
+  },
+  {
+   "source": "ships",
+   "day": "2024-01-10",
+   "read": "2024-01-10",
+   "files": [
+    {
+     "file": "ais-2024-01-10.csv.zst",
+     "bytes": 191446577,
+     "sha256": "17561b3cf9259b24e426d5c7d081300e6927ade6b6a6faae493aa0af21526270"
+    }
+   ],
+   "seconds": 24.6,
+   "objects": 12742,
+   "reports": 986502,
+   "keys": 12736,
+   "keys_left_out": 7,
+   "jumps": 195
+  },
+  {
+   "source": "ships",
+   "day": "2024-02-10",
+   "read": "2024-02-10",
+   "files": [
+    {
+     "file": "ais-2024-02-10.csv.zst",
+     "bytes": 232105832,
+     "sha256": "710c92235f9880646cbac8894ac9c4f8c9dbab3ae3c29139d3611ecbc1c8e547"
+    }
+   ],
+   "seconds": 40.2,
+   "objects": 13527,
+   "reports": 1098875,
+   "keys": 13480,
+   "keys_left_out": 6,
+   "jumps": 174
+  },
+  {
+   "source": "ships",
+   "day": "2024-03-10",
+   "read": "2024-03-10",
+   "files": [
+    {
+     "file": "ais-2024-03-10.csv.zst",
+     "bytes": 199314067,
+     "sha256": "c8f3f81178e4695f669bf8080300cb78c24d38f0d5da1b6eb19e988f196968ab"
+    }
+   ],
+   "seconds": 23.6,
+   "objects": 12630,
+   "reports": 971481,
+   "keys": 12623,
+   "keys_left_out": 10,
+   "jumps": 271
+  },
+  {
+   "source": "ships",
+   "day": "2024-04-10",
+   "read": "2024-04-10",
+   "files": [
+    {
+     "file": "ais-2024-04-10.csv.zst",
+     "bytes": 223046308,
+     "sha256": "ee62a4391d6defcead77fd68a431ca6cc8959e342bdaa046d4e125630120a739"
+    }
+   ],
+   "seconds": 25.1,
+   "objects": 14179,
+   "reports": 1092972,
+   "keys": 14111,
+   "keys_left_out": 16,
+   "jumps": 509
+  },
+  {
+   "source": "ships",
+   "day": "2024-05-10",
+   "read": "2024-05-10",
+   "files": [
+    {
+     "file": "ais-2024-05-10.csv.zst",
+     "bytes": 297800363,
+     "sha256": "c8e016d456b5fd18abb2513f755dad22e33e0fa0b3fbf28f40b500dd7a3c4c2b"
+    }
+   ],
+   "seconds": 39.7,
+   "objects": 17551,
+   "reports": 1343004,
+   "keys": 17489,
+   "keys_left_out": 9,
+   "jumps": 376
+  },
+  {
+   "source": "ships",
+   "day": "2024-06-10",
+   "read": "2024-06-10",
+   "files": [
+    {
+     "file": "ais-2024-06-10.csv.zst",
+     "bytes": 288131070,
+     "sha256": "d6f17bfa61f449988aa64fb951d6db7840f6d0c48cbbf6c06896c18a515c5697"
+    }
+   ],
+   "seconds": 32.5,
+   "objects": 17680,
+   "reports": 1341546,
+   "keys": 17643,
+   "keys_left_out": 12,
+   "jumps": 577
+  },
+  {
+   "source": "ships",
+   "day": "2024-07-10",
+   "read": "2024-07-10",
+   "files": [
+    {
+     "file": "ais-2024-07-10.csv.zst",
+     "bytes": 284038076,
+     "sha256": "9d6d491ce28475e5579c66179c8ff2b51ae74e5cbc33729390f9430d0771e527"
+    }
+   ],
+   "seconds": 32.0,
+   "objects": 17846,
+   "reports": 1305224,
+   "keys": 17804,
+   "keys_left_out": 125,
+   "jumps": 2162
+  },
+  {
+   "source": "ships",
+   "day": "2024-08-10",
+   "read": "2024-08-10",
+   "files": [
+    {
+     "file": "ais-2024-08-10.csv.zst",
+     "bytes": 303525297,
+     "sha256": "2ea56109eae66a2835562289e72a1a56cf4f98dde1dcdfe9789d10025de4c0b1"
+    }
+   ],
+   "seconds": 35.7,
+   "objects": 18228,
+   "reports": 1347388,
+   "keys": 18225,
+   "keys_left_out": 114,
+   "jumps": 2336
+  }
+ ],
+ "tuned": {
+  "15.0": {
+   "rectangle": {
+    "H": 112.5
+   },
+   "rectangle, best path": {
+    "H": 56.25
+   },
+   "shortest side": {
+    "H": 225.0
+   },
+   "shortest side, weighted": {
+    "H": 225.0
+   },
+   "core": {
+    "H": 56.25
+   },
+   "core, weighted": {
+    "H": 0.0
+   },
+   "time buckets": {
+    "dt": 450.0,
+    "cell": 1300.0
+   },
+   "corner points": {
+    "H": 0.0,
+    "Q": 6500.0
+   },
+   "corner points, best path": {
+    "H": 0.0,
+    "Q": 6500.0
+   }
+  }
+ },
+ "load_before": [
+  3.669921875,
+  6.439453125,
+  6.2197265625
+ ],
+ "load_after": [
+  1.48583984375,
+  4.78662109375,
+  5.64111328125
+ ],
+ "finished": true
+}

@@ -27,7 +27,8 @@ SHIP_CLASSES, AIR_CLASSES = ("still", "slow", "fast", "speed unknown"), ("level 
 
 # ------------------------------------------------------------------------------------------------ download
 def fetch(url, path, sha256=None, tries=5):
-    """Download with retries; returns dict(file, bytes, sha256) and checks a known checksum."""
+    """Download with retries; returns dict(file, bytes, sha256) and checks a known checksum. A file that is there already is read again."""
+    if os.path.exists(path) and os.path.exists(path + ".json"): return json.load(open(path + ".json"))
     for k in range(tries):
         try:
             h, n = hashlib.sha256(), 0
@@ -39,7 +40,7 @@ def fetch(url, path, sha256=None, tries=5):
                 want = r.headers.get("Content-Length")
             if want and int(want) != n: raise IOError("short download %d of %s" % (n, want))
             if sha256 and h.hexdigest() != sha256: raise IOError("checksum differs")
-            return dict(file=os.path.basename(path), bytes=n, sha256=h.hexdigest())
+            r = dict(file=os.path.basename(path), bytes=n, sha256=h.hexdigest()); json.dump(r, open(path + ".json", "w")); return r
         except Exception as e:
             print("  retry", k + 1, url.split("/")[-1], repr(e)[:120], flush=True); time.sleep(5 * (k + 1))
     raise IOError("download failed: " + url)
@@ -133,7 +134,7 @@ def aircraft_tracks(paths, day, window, pool=None):
         with tarfile.open(fileobj=io.BufferedReader(Joined(paths), 1 << 22), mode="r|") as tar:
             for m in tar:
                 if m.isfile() and "trace_full" in m.name and m.name.endswith(".json"): yield tar.extractfile(m).read(), t_day, window
-    for a in (pool.imap_unordered(_trace_job, members(), 64) if pool else map(_trace_job, members())):
+    for a in (pool.imap(_trace_job, members(), 64) if pool else map(_trace_job, members())):       # in the order of the archive: the number of an aircraft decides about its random phase
         n += 1
         if isinstance(a, str): errors[a] = errors.get(a, 0) + 1
         elif a is not None: parts.append(a)

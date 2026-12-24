@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 import boxes as B
 
 brute_force = B.truth                                       # independent program: every box against the zone in numpy, no index
-KINDS = ["outer", "side", "radius", "core", "core1", "inner", "inner1", "scan", "buckets"]
+KINDS = ["outer", "side", "radius", "core", "core1", "inner", "inner1", "corner", "scan", "buckets"]
 
 
 def draw(rng, n, now, spread, speed, acc, sat, grid):
@@ -35,6 +35,6 @@ def test_every_index_equals_brute_force(seed, n, spread, speed, acc, sat, grid, 
             for name, ix in I.items():
                 assert np.array_equal(ix.ids("certain", z, t), live[c]), name
                 assert np.array_equal(ix.ids("possible", z, t), live[p]), name
-        for name in KINDS[:7]: assert I[name].check(t) == 0, name
+        for name in KINDS[:8]: assert I[name].check(t) == 0, name
         Z = np.array([(*(x := rng.uniform(-spread, spread, 2)), *(x + rng.uniform(0, spread, 2))) for _ in range(20)]); a, b = (I["outer"].query(q, Z, t)[0] for q in ("certain", "possible")); assert np.array_equal(a[:, 1], b[:, 1])
         c, d = (I["core"].query(q, Z, t)[0] for q in ("certain", "possible")); assert np.all(c[:, 1] <= d[:, 1])

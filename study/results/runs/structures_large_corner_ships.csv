@@ -1,0 +1,5 @@
+source,copies,gap_min,method,updates,us_per_update,reads,writes,objects,pages,leaves,height,leaf_cap,cap1,cap2
+ships,8,15.0,rectangle,197604,13.979,4.1661,4.1722,112748,1677,1648,3,100,84,84
+ships,8,15.0,"core, weighted",197604,25.724,4.0983,4.1037,112748,1746,1693,4,100,50,50
+ships,8,15.0,corner points,197604,20.937,4.3985,4.4048,112748,1682,1632,3,100,50,50
+ships,8,15.0,"corner points, best path",197604,28.318,4.6015,4.159,112748,1691,1643,3,100,50,50

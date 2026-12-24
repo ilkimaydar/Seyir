@@ -96,6 +96,8 @@ def methods(src, gap, tuned=None, extra=False):
         m.update({"core and side, weighted": dict(kind="inner", path=0, H=H, group=G), "core above leaves only": dict(kind="core1", path=0, H=H, group=G), "centres and radii": dict(kind="radius", path=0, H=H, group=G)})
         for g in (0.05, 0.1, 0.35, 0.5, 0.8): m["core, weight %.2f" % g] = dict(kind="core", path=0, H=H, group=g)
         for f in (0.2, 5.0): m["core, zones x%g" % f] = dict(kind="core", path=0, H=H, group=G, Q=Q * f)
+    if extra == "corner":                                        # PLAN_R1.md: a TPR-tree over the moving corner points, and our tree with a sharper test
+        m.update({"corner points": dict(kind="corner", path=0, H=H), "corner points, best path": dict(kind="corner", path=1, H=H), "core, weighted, sharper test": dict(kind="core", path=0, H=H, group=G, sharp=True)})
     for k, v in m.items():
         if v["kind"] not in ("scan", "buckets"): v.setdefault("Q", Q)
         if tuned and k in tuned: v.update(tuned[k])
@@ -170,7 +172,7 @@ def cell(a):
 
 # ------------------------------------------------------------------------------------------------ tuning on a training day
 def tune_cell(a):
-    src, gap, growth, name, opt, nq = a; c = CFG[src]; ev = stream(src, [c["train"][1]], gap, growth, 77); m = methods(src, gap); base = dict(m[name], **opt)
+    src, gap, growth, name, opt, nq = a; c = CFG[src]; ev = stream(src, [c["train"][1]], gap, growth, 77); m = methods(src, gap, None, "corner"); base = dict(m[name], **opt)
     rows, _ = simulate(src, ev, gap, {name: base}, c["start"], min(c["start"] + 3600.0, c["end"]), 900.0, nq, 77, c["sides"], check=False); return src, gap, name, opt, float(np.mean([r["pages"] / r["zones"] for r in rows]))
 
 

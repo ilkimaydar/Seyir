@@ -1,7 +1,7 @@
 expectation,held,measured
-H1 ships 15 min,yes,"pages for certain queries, the core / best rival 0.711 [0.686, 0.738], limit 0.75"
-H1 ships 30 min,yes,"pages for certain queries, the core / best rival 0.693 [0.666, 0.716], limit 0.75"
-H1 ships 60 min,yes,"pages for certain queries, the core / best rival 0.611 [0.587, 0.636], limit 0.75"
+H1 ships 15 min,yes,"pages for certain queries, the core / best tree without cores 0.711 [0.686, 0.738], limit 0.75"
+H1 ships 30 min,yes,"pages for certain queries, the core / best tree without cores 0.693 [0.666, 0.716], limit 0.75"
+H1 ships 60 min,yes,"pages for certain queries, the core / best tree without cores 0.611 [0.587, 0.636], limit 0.75"
 H1r ships 30 min,yes,"the core / rectangle 0.508 [0.488, 0.528], limit 0.60"
 H1r ships 60 min,yes,"the core / rectangle 0.343 [0.323, 0.365], limit 0.60"
 H3 ships,yes,"the core / rectangle at 1, 5, 15, 30, 60 min: 0.952, 0.879, 0.633, 0.508, 0.343"

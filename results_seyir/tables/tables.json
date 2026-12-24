@@ -85,13 +85,13 @@
    },
    {
     "field": "best_other",
-    "head": "best other tree",
+    "head": "best tree without cores",
     "format": "text",
     "scale": 1
    },
    {
     "field": "certain_best",
-    "head": "certain list, to the best other tree",
+    "head": "certain list, to the best tree without cores",
     "format": ".2f",
     "scale": 1,
     "interval": [
@@ -122,12 +122,64 @@
   ]
  },
  {
-  "name": "time per query and per update in microseconds, eight days of ships laid over one another",
+  "name": "a TPR-tree over the corner points of the boxes, which stores the same entries, beside our tree: pages per query, ratio with 95 percent interval",
+  "source": "corner_points.csv",
+  "columns": [
+   {
+    "field": "stream",
+    "head": "stream",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "minutes",
+    "head": "minutes between two reports",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "list",
+    "head": "list",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "corner_points",
+    "head": "corner points",
+    "format": ".1f",
+    "scale": 1
+   },
+   {
+    "field": "ours",
+    "head": "core, weighted",
+    "format": ".1f",
+    "scale": 1
+   },
+   {
+    "field": "ratio",
+    "head": "core, weighted to corner points",
+    "format": ".2f",
+    "scale": 1,
+    "interval": [
+     "ratio_lo",
+     "ratio_hi"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "microseconds per query and per update and pages per query, eight days of ships laid over one another",
   "source": "times.csv",
   "columns": [
    {
     "field": "method",
     "head": "method",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "session",
+    "head": "session",
     "format": "text",
     "scale": 1
    },
@@ -154,6 +206,20 @@
    {
     "field": "update",
     "head": "update",
+    "format": ".1f",
+    "scale": 1,
+    "best": "min"
+   },
+   {
+    "field": "pages_certain",
+    "head": "pages, certain list",
+    "format": ".1f",
+    "scale": 1,
+    "best": "min"
+   },
+   {
+    "field": "pages_possible",
+    "head": "pages, possible list",
     "format": ".1f",
     "scale": 1,
     "best": "min"

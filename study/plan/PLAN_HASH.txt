@@ -47,3 +47,32 @@ Rule for the rival in the printed tables, changed AFTER the ship results of the 
 74b4197d3cf1fdcfd09c04896ed45349a679bbcb9554f0d010adc85501f9df8b  paper/make_numbers.py
 
 Correction of the line above (2026-12-24T13:57:35Z): "the best of all four rival trees" is chosen once per interval and kind of zone, as the one with the fewest mean pages for certain answers over all test days (analyse.py, line 104), not day by day.
+
+Plan R1 (the rival over corner points, after the blind reader) and its code, fixed at 2026-12-24T15:20:58Z, before CP4-R1_corner_points and CP4-R1t_corner_time were placed. PLAN.md and PLAN_ADDENDUM_S.md unchanged.
+80a7fb8e764cfedbdd8548d9248ad2b629478cd3befec750f0189be24e1a36dc  PLAN_R1.md
+d0a7ccff10df91a0179347a398ba74184bf1e5e4ca5cc788efb8e4c2c93e0233  a file of ours
+ea6f57c046d24969136e2071a1945bef0193fb9352840c217555c5723bc73762  a file of ours
+ad5a88ce4d98fa8c0df5dd2633284266cee6aaaee4bc64cc35e689c68597f827  a file of ours
+3b58594aff9c138b75632fc3886e6dfa893129efccb9b2cf8ee8f9aaa5d2fb91  a file of ours
+587cdb45db22c5ead8484e7d6349b6746afcf637ae5d4e1dcc176f37cc3bc418  a file of ours
+6d24fa606bd8b5b69d86cf9af933b5c113672a92b5ba19511af1c6ccc896ff40  a file of ours
+1dec389444b20e617889a3f42c4f98948c9d7b0213169a9de7e575f46fe63b4e  a file of ours
+bd51eefea1a821985cd391865e04deadc73cf842c10b9a635ebeb7b455bb8bbf  a file of ours
+c5ddaafa6a43c29ca1170bf3a57a1ed4c382bad9ef88571762fd08ce48aa393f  a file of ours
+caacc290f3eda5d21b5b82fedb3a52a853d437b2e7b33b570d97c970a8513515  a file of ours
+c1e8ef31a2a9ca6139ef9217c2e1b66aa5d49554c18be71c1f64bac0910f5d7a  a file of ours
+
+Analysis programs for plan R1, fixed at 2026-12-24T15:28:13Z, while CP4-R1 was running and before any of its results was seen. New: the rows of *_corner_*.csv (checked against the stored rows of the old methods), ratios against the better corner-point tree, best rival in the speed zones and per zone size (referee, E1 and H3), pages with several days laid over one another (M2). On the stored runs all 1,236 numbers of the version before are unchanged; recount.py agrees in 1,058 of 1,058.
+6be1f8c5cfbb8a41da32849c70c23a7b257d3427d8c8d2bf56a9f92f60631a37  code/analyse.py
+43922b2ab162a99cbdbb3b38c3fbb8ea6a64c38ccf893df436d626ca2a634f31  code/derive.py
+b8bd7d977a5fe41cbc939f0b2cfe2b01af6a64ff6a70809b51a93fb358153e33  code/recount.py
+
+Fifth version of the analysis, fixed at 2026-12-24T15:33:55Z, AFTER the timing run CP4-R1t had been read (all 960 rows of the old methods equal to the stored pages) and before CP4-R1 was back. New: keys trees.* from that session, because only there all trees were measured together with the new rival; the text and Fig. 3 (c, d) print this session instead of CP4-S3. H5 stays judged by CP4-S3, and both sessions are in the package. Time of our tree against the rectangle at 112,418 ships, old and new session: certain 0.42 and 0.44, possible 1.01 and 1.07, updates 1.87 and 1.86.
+be3da5600859bd0d8f50a8b6f5215f24d91b609a5043c26991f14ed8a642d594  code/analyse.py
+c7963e369cfe6c29ae47a34fcd0a495dc8f52f1cf49cdd13a7776f658d2f6061  code/derive.py
+4aae29c48d72e2c5f633ac7cd40af80f2e7d297b66b374f3ab57e380abf53092  code/recount.py
+
+Sixth version of the analysis, fixed at 2026-12-24T15:42:56Z, AFTER CP4-R1 had been read. Ships: all 8,736 rows of the two old methods equal to the stored ones. Aircraft: the later run is a second draw of the random phases (the parallel reader numbers the objects in the order in which its processes deliver them, and the phase of an object follows its number; files, objects and reports are the same), so its rows are compared only with one another (keys aircraft.again.*). No limit, day, zone or statistic changed. All numbers of the versions before are unchanged; recount.py agrees in all.
+0f34bf954c7ea5c8d0fc1efa66372aea665240f26049bf23ccbb1bc4d79ba033  code/analyse.py
+2b351496bc01ea02d5f782a72b83137ddb29eed06a706905414381193b7d5357  code/derive.py
+851d23ce5db5764a109d6a76e85029fbec3a3ff80aba670368668fc1aabb8645  code/recount.py

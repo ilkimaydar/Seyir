@@ -4,7 +4,7 @@ import numpy as np, pytest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "engine"))
 import boxes as B
 
-TREES = ["outer", "side", "radius", "core", "core1", "inner", "inner1"]
+TREES = ["outer", "side", "radius", "core", "core1", "inner", "inner1", "corner"]
 
 
 def reports(rng, n, t, dom=60000.0, origin=0.0):
