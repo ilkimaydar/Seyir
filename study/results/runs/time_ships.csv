@@ -1,0 +1,1345 @@
+source,copies,gap_min,cp,side,look,query,method,zones,answers,pages,live,us
+ships,1,15.0,1,1000.0,0.0,certain,rectangle,200,122,1220,11681,2.279
+ships,1,15.0,1,1000.0,0.0,certain,"rectangle, best path",200,122,1136,11681,2.019
+ships,1,15.0,1,1000.0,0.0,certain,"shortest side, weighted",200,122,932,11681,1.949
+ships,1,15.0,1,1000.0,0.0,certain,core,200,122,944,11681,1.846
+ships,1,15.0,1,1000.0,0.0,certain,"core, weighted",200,122,820,11681,1.393
+ships,1,15.0,1,1000.0,0.0,certain,time buckets,200,122,1024,11681,1.773
+ships,1,15.0,1,1000.0,0.0,certain,scan,200,122,23400,11681,36.205
+ships,1,15.0,1,1000.0,0.0,possible,rectangle,200,9299,1220,11681,2.732
+ships,1,15.0,1,1000.0,0.0,possible,"rectangle, best path",200,9299,1136,11681,2.539
+ships,1,15.0,1,1000.0,0.0,possible,"shortest side, weighted",200,9299,1109,11681,2.368
+ships,1,15.0,1,1000.0,0.0,possible,core,200,9299,1172,11681,2.537
+ships,1,15.0,1,1000.0,0.0,possible,"core, weighted",200,9299,1215,11681,2.325
+ships,1,15.0,1,1000.0,0.0,possible,time buckets,200,9299,3897,11681,90.557
+ships,1,15.0,1,1000.0,0.0,possible,scan,200,9299,23400,11681,39.829
+ships,1,15.0,1,2000.0,0.0,certain,rectangle,200,389,1267,11681,2.592
+ships,1,15.0,1,2000.0,0.0,certain,"rectangle, best path",200,389,1138,11681,2.208
+ships,1,15.0,1,2000.0,0.0,certain,"shortest side, weighted",200,389,979,11681,2.158
+ships,1,15.0,1,2000.0,0.0,certain,core,200,389,942,11681,1.844
+ships,1,15.0,1,2000.0,0.0,certain,"core, weighted",200,389,854,11681,1.548
+ships,1,15.0,1,2000.0,0.0,certain,time buckets,200,389,1121,11681,2.29
+ships,1,15.0,1,2000.0,0.0,certain,scan,200,389,23400,11681,37.007
+ships,1,15.0,1,2000.0,0.0,possible,rectangle,200,11221,1267,11681,2.605
+ships,1,15.0,1,2000.0,0.0,possible,"rectangle, best path",200,11221,1138,11681,2.357
+ships,1,15.0,1,2000.0,0.0,possible,"shortest side, weighted",200,11221,1133,11681,2.33
+ships,1,15.0,1,2000.0,0.0,possible,core,200,11221,1169,11681,2.461
+ships,1,15.0,1,2000.0,0.0,possible,"core, weighted",200,11221,1273,11681,2.329
+ships,1,15.0,1,2000.0,0.0,possible,time buckets,200,11221,3950,11681,79.228
+ships,1,15.0,1,2000.0,0.0,possible,scan,200,11221,23400,11681,37.723
+ships,1,15.0,1,5000.0,0.0,certain,rectangle,200,980,1232,11681,2.648
+ships,1,15.0,1,5000.0,0.0,certain,"rectangle, best path",200,980,1132,11681,2.55
+ships,1,15.0,1,5000.0,0.0,certain,"shortest side, weighted",200,980,1071,11681,2.357
+ships,1,15.0,1,5000.0,0.0,certain,core,200,980,1015,11681,2.298
+ships,1,15.0,1,5000.0,0.0,certain,"core, weighted",200,980,890,11681,1.835
+ships,1,15.0,1,5000.0,0.0,certain,time buckets,200,980,1496,11681,5.651
+ships,1,15.0,1,5000.0,0.0,certain,scan,200,980,23400,11681,37.213
+ships,1,15.0,1,5000.0,0.0,possible,rectangle,200,11884,1232,11681,2.756
+ships,1,15.0,1,5000.0,0.0,possible,"rectangle, best path",200,11884,1132,11681,2.481
+ships,1,15.0,1,5000.0,0.0,possible,"shortest side, weighted",200,11884,1143,11681,2.492
+ships,1,15.0,1,5000.0,0.0,possible,core,200,11884,1177,11681,2.521
+ships,1,15.0,1,5000.0,0.0,possible,"core, weighted",200,11884,1226,11681,2.613
+ships,1,15.0,1,5000.0,0.0,possible,time buckets,200,11884,3775,11681,106.403
+ships,1,15.0,1,5000.0,0.0,possible,scan,200,11884,23400,11681,42.019
+ships,1,15.0,1,10000.0,0.0,certain,rectangle,200,3724,1348,11681,2.529
+ships,1,15.0,1,10000.0,0.0,certain,"rectangle, best path",200,3724,1250,11681,2.613
+ships,1,15.0,1,10000.0,0.0,certain,"shortest side, weighted",200,3724,1232,11681,2.758
+ships,1,15.0,1,10000.0,0.0,certain,core,200,3724,1121,11681,2.266
+ships,1,15.0,1,10000.0,0.0,certain,"core, weighted",200,3724,1031,11681,2.046
+ships,1,15.0,1,10000.0,0.0,certain,time buckets,200,3724,2247,11681,13.38
+ships,1,15.0,1,10000.0,0.0,certain,scan,200,3724,23400,11681,37.881
+ships,1,15.0,1,10000.0,0.0,possible,rectangle,200,18592,1348,11681,2.825
+ships,1,15.0,1,10000.0,0.0,possible,"rectangle, best path",200,18592,1250,11681,2.679
+ships,1,15.0,1,10000.0,0.0,possible,"shortest side, weighted",200,18592,1258,11681,2.68
+ships,1,15.0,1,10000.0,0.0,possible,core,200,18592,1318,11681,2.704
+ships,1,15.0,1,10000.0,0.0,possible,"core, weighted",200,18592,1375,11681,2.615
+ships,1,15.0,1,10000.0,0.0,possible,time buckets,200,18592,3956,11681,79.472
+ships,1,15.0,1,10000.0,0.0,possible,scan,200,18592,23400,11681,38.762
+ships,1,15.0,1,20000.0,0.0,certain,rectangle,200,7935,1392,11681,2.769
+ships,1,15.0,1,20000.0,0.0,certain,"rectangle, best path",200,7935,1229,11681,2.408
+ships,1,15.0,1,20000.0,0.0,certain,"shortest side, weighted",200,7935,1207,11681,2.634
+ships,1,15.0,1,20000.0,0.0,certain,core,200,7935,1132,11681,2.411
+ships,1,15.0,1,20000.0,0.0,certain,"core, weighted",200,7935,1102,11681,2.155
+ships,1,15.0,1,20000.0,0.0,certain,time buckets,200,7935,2690,11681,36.944
+ships,1,15.0,1,20000.0,0.0,certain,scan,200,7935,23400,11681,37.521
+ships,1,15.0,1,20000.0,0.0,possible,rectangle,200,20170,1392,11681,3.043
+ships,1,15.0,1,20000.0,0.0,possible,"rectangle, best path",200,20170,1229,11681,2.628
+ships,1,15.0,1,20000.0,0.0,possible,"shortest side, weighted",200,20170,1226,11681,2.602
+ships,1,15.0,1,20000.0,0.0,possible,core,200,20170,1261,11681,2.702
+ships,1,15.0,1,20000.0,0.0,possible,"core, weighted",200,20170,1355,11681,2.566
+ships,1,15.0,1,20000.0,0.0,possible,time buckets,200,20170,3787,11681,82.528
+ships,1,15.0,1,20000.0,0.0,possible,scan,200,20170,23400,11681,38.612
+ships,1,15.0,1,50000.0,0.0,certain,rectangle,200,20225,1566,11681,3.69
+ships,1,15.0,1,50000.0,0.0,certain,"rectangle, best path",200,20225,1532,11681,3.284
+ships,1,15.0,1,50000.0,0.0,certain,"shortest side, weighted",200,20225,1440,11681,3.423
+ships,1,15.0,1,50000.0,0.0,certain,core,200,20225,1356,11681,3.043
+ships,1,15.0,1,50000.0,0.0,certain,"core, weighted",200,20225,1333,11681,2.702
+ships,1,15.0,1,50000.0,0.0,certain,time buckets,200,20225,3406,11681,82.482
+ships,1,15.0,1,50000.0,0.0,certain,scan,200,20225,23400,11681,38.102
+ships,1,15.0,1,50000.0,0.0,possible,rectangle,200,31584,1566,11681,3.374
+ships,1,15.0,1,50000.0,0.0,possible,"rectangle, best path",200,31584,1532,11681,3.044
+ships,1,15.0,1,50000.0,0.0,possible,"shortest side, weighted",200,31584,1464,11681,3.109
+ships,1,15.0,1,50000.0,0.0,possible,core,200,31584,1531,11681,3.282
+ships,1,15.0,1,50000.0,0.0,possible,"core, weighted",200,31584,1615,11681,3.283
+ships,1,15.0,1,50000.0,0.0,possible,time buckets,200,31584,4221,11681,86.873
+ships,1,15.0,1,50000.0,0.0,possible,scan,200,31584,23400,11681,37.805
+ships,1,15.0,2,1000.0,0.0,certain,rectangle,200,102,1369,11673,2.542
+ships,1,15.0,2,1000.0,0.0,certain,"rectangle, best path",200,102,1081,11673,1.823
+ships,1,15.0,2,1000.0,0.0,certain,"shortest side, weighted",200,102,877,11673,1.683
+ships,1,15.0,2,1000.0,0.0,certain,core,200,102,952,11673,1.794
+ships,1,15.0,2,1000.0,0.0,certain,"core, weighted",200,102,730,11673,1.226
+ships,1,15.0,2,1000.0,0.0,certain,time buckets,200,102,1014,11673,2.421
+ships,1,15.0,2,1000.0,0.0,certain,scan,200,102,23400,11673,36.015
+ships,1,15.0,2,1000.0,0.0,possible,rectangle,200,9167,1369,11673,2.772
+ships,1,15.0,2,1000.0,0.0,possible,"rectangle, best path",200,9167,1081,11673,2.101
+ships,1,15.0,2,1000.0,0.0,possible,"shortest side, weighted",200,9167,1127,11673,2.363
+ships,1,15.0,2,1000.0,0.0,possible,core,200,9167,1209,11673,2.402
+ships,1,15.0,2,1000.0,0.0,possible,"core, weighted",200,9167,1111,11673,2.152
+ships,1,15.0,2,1000.0,0.0,possible,time buckets,200,9167,4084,11673,90.497
+ships,1,15.0,2,1000.0,0.0,possible,scan,200,9167,23400,11673,38.777
+ships,1,15.0,2,2000.0,0.0,certain,rectangle,200,330,1333,11673,2.528
+ships,1,15.0,2,2000.0,0.0,certain,"rectangle, best path",200,330,1106,11673,1.943
+ships,1,15.0,2,2000.0,0.0,certain,"shortest side, weighted",200,330,926,11673,1.786
+ships,1,15.0,2,2000.0,0.0,certain,core,200,330,962,11673,1.751
+ships,1,15.0,2,2000.0,0.0,certain,"core, weighted",200,330,749,11673,1.362
+ships,1,15.0,2,2000.0,0.0,certain,time buckets,200,330,1085,11673,2.634
+ships,1,15.0,2,2000.0,0.0,certain,scan,200,330,23400,11673,35.187
+ships,1,15.0,2,2000.0,0.0,possible,rectangle,200,9991,1333,11673,2.738
+ships,1,15.0,2,2000.0,0.0,possible,"rectangle, best path",200,9991,1106,11673,2.256
+ships,1,15.0,2,2000.0,0.0,possible,"shortest side, weighted",200,9991,1141,11673,2.312
+ships,1,15.0,2,2000.0,0.0,possible,core,200,9991,1182,11673,2.512
+ships,1,15.0,2,2000.0,0.0,possible,"core, weighted",200,9991,1131,11673,2.202
+ships,1,15.0,2,2000.0,0.0,possible,time buckets,200,9991,4186,11673,77.338
+ships,1,15.0,2,2000.0,0.0,possible,scan,200,9991,23400,11673,38.081
+ships,1,15.0,2,5000.0,0.0,certain,rectangle,200,920,1431,11673,2.678
+ships,1,15.0,2,5000.0,0.0,certain,"rectangle, best path",200,920,1149,11673,2.418
+ships,1,15.0,2,5000.0,0.0,certain,"shortest side, weighted",200,920,1071,11673,2.269
+ships,1,15.0,2,5000.0,0.0,certain,core,200,920,1074,11673,2.105
+ships,1,15.0,2,5000.0,0.0,certain,"core, weighted",200,920,815,11673,1.522
+ships,1,15.0,2,5000.0,0.0,certain,time buckets,200,920,1807,11673,7.286
+ships,1,15.0,2,5000.0,0.0,certain,scan,200,920,23400,11673,36.332
+ships,1,15.0,2,5000.0,0.0,possible,rectangle,200,13036,1431,11673,3.018
+ships,1,15.0,2,5000.0,0.0,possible,"rectangle, best path",200,13036,1149,11673,2.371
+ships,1,15.0,2,5000.0,0.0,possible,"shortest side, weighted",200,13036,1223,11673,2.456
+ships,1,15.0,2,5000.0,0.0,possible,core,200,13036,1277,11673,2.425
+ships,1,15.0,2,5000.0,0.0,possible,"core, weighted",200,13036,1193,11673,2.424
+ships,1,15.0,2,5000.0,0.0,possible,time buckets,200,13036,4196,11673,74.657
+ships,1,15.0,2,5000.0,0.0,possible,scan,200,13036,23400,11673,37.268
+ships,1,15.0,2,10000.0,0.0,certain,rectangle,200,3053,1454,11673,2.761
+ships,1,15.0,2,10000.0,0.0,certain,"rectangle, best path",200,3053,1236,11673,2.329
+ships,1,15.0,2,10000.0,0.0,certain,"shortest side, weighted",200,3053,1225,11673,2.771
+ships,1,15.0,2,10000.0,0.0,certain,core,200,3053,1100,11673,2.264
+ships,1,15.0,2,10000.0,0.0,certain,"core, weighted",200,3053,929,11673,1.971
+ships,1,15.0,2,10000.0,0.0,certain,time buckets,200,3053,2251,11673,15.846
+ships,1,15.0,2,10000.0,0.0,certain,scan,200,3053,23400,11673,36.736
+ships,1,15.0,2,10000.0,0.0,possible,rectangle,200,17255,1454,11673,3.062
+ships,1,15.0,2,10000.0,0.0,possible,"rectangle, best path",200,17255,1236,11673,2.556
+ships,1,15.0,2,10000.0,0.0,possible,"shortest side, weighted",200,17255,1284,11673,2.604
+ships,1,15.0,2,10000.0,0.0,possible,core,200,17255,1325,11673,2.7
+ships,1,15.0,2,10000.0,0.0,possible,"core, weighted",200,17255,1313,11673,2.382
+ships,1,15.0,2,10000.0,0.0,possible,time buckets,200,17255,4320,11673,87.219
+ships,1,15.0,2,10000.0,0.0,possible,scan,200,17255,23400,11673,38.214
+ships,1,15.0,2,20000.0,0.0,certain,rectangle,200,8798,1525,11673,3.109
+ships,1,15.0,2,20000.0,0.0,certain,"rectangle, best path",200,8798,1272,11673,2.635
+ships,1,15.0,2,20000.0,0.0,certain,"shortest side, weighted",200,8798,1277,11673,2.692
+ships,1,15.0,2,20000.0,0.0,certain,core,200,8798,1201,11673,2.509
+ships,1,15.0,2,20000.0,0.0,certain,"core, weighted",200,8798,1016,11673,2.118
+ships,1,15.0,2,20000.0,0.0,certain,time buckets,200,8798,2866,11673,40.689
+ships,1,15.0,2,20000.0,0.0,certain,scan,200,8798,23400,11673,37.474
+ships,1,15.0,2,20000.0,0.0,possible,rectangle,200,22675,1525,11673,3.32
+ships,1,15.0,2,20000.0,0.0,possible,"rectangle, best path",200,22675,1272,11673,2.681
+ships,1,15.0,2,20000.0,0.0,possible,"shortest side, weighted",200,22675,1306,11673,2.65
+ships,1,15.0,2,20000.0,0.0,possible,core,200,22675,1360,11673,2.733
+ships,1,15.0,2,20000.0,0.0,possible,"core, weighted",200,22675,1304,11673,2.577
+ships,1,15.0,2,20000.0,0.0,possible,time buckets,200,22675,4298,11673,91.931
+ships,1,15.0,2,20000.0,0.0,possible,scan,200,22675,23400,11673,38.786
+ships,1,15.0,2,50000.0,0.0,certain,rectangle,200,25299,1853,11673,3.835
+ships,1,15.0,2,50000.0,0.0,certain,"rectangle, best path",200,25299,1584,11673,3.293
+ships,1,15.0,2,50000.0,0.0,certain,"shortest side, weighted",200,25299,1573,11673,3.63
+ships,1,15.0,2,50000.0,0.0,certain,core,200,25299,1491,11673,3.337
+ships,1,15.0,2,50000.0,0.0,certain,"core, weighted",200,25299,1341,11673,3.339
+ships,1,15.0,2,50000.0,0.0,certain,time buckets,200,25299,3825,11673,90.162
+ships,1,15.0,2,50000.0,0.0,certain,scan,200,25299,23400,11673,38.136
+ships,1,15.0,2,50000.0,0.0,possible,rectangle,200,39885,1853,11673,3.806
+ships,1,15.0,2,50000.0,0.0,possible,"rectangle, best path",200,39885,1584,11673,3.194
+ships,1,15.0,2,50000.0,0.0,possible,"shortest side, weighted",200,39885,1605,11673,3.177
+ships,1,15.0,2,50000.0,0.0,possible,core,200,39885,1680,11673,3.285
+ships,1,15.0,2,50000.0,0.0,possible,"core, weighted",200,39885,1634,11673,3.279
+ships,1,15.0,2,50000.0,0.0,possible,time buckets,200,39885,4663,11673,93.47
+ships,1,15.0,2,50000.0,0.0,possible,scan,200,39885,23400,11673,37.687
+ships,1,15.0,3,1000.0,0.0,certain,rectangle,200,116,1170,11685,2.422
+ships,1,15.0,3,1000.0,0.0,certain,"rectangle, best path",200,116,1068,11685,2.016
+ships,1,15.0,3,1000.0,0.0,certain,"shortest side, weighted",200,116,928,11685,1.962
+ships,1,15.0,3,1000.0,0.0,certain,core,200,116,1063,11685,1.882
+ships,1,15.0,3,1000.0,0.0,certain,"core, weighted",200,116,727,11685,1.358
+ships,1,15.0,3,1000.0,0.0,certain,time buckets,200,116,816,11685,1.855
+ships,1,15.0,3,1000.0,0.0,certain,scan,200,116,23400,11685,37.879
+ships,1,15.0,3,1000.0,0.0,possible,rectangle,200,8899,1170,11685,2.914
+ships,1,15.0,3,1000.0,0.0,possible,"rectangle, best path",200,8899,1068,11685,2.313
+ships,1,15.0,3,1000.0,0.0,possible,"shortest side, weighted",200,8899,1137,11685,2.281
+ships,1,15.0,3,1000.0,0.0,possible,core,200,8899,1299,11685,2.423
+ships,1,15.0,3,1000.0,0.0,possible,"core, weighted",200,8899,1135,11685,2.12
+ships,1,15.0,3,1000.0,0.0,possible,time buckets,200,8899,3717,11685,89.547
+ships,1,15.0,3,1000.0,0.0,possible,scan,200,8899,23400,11685,38.895
+ships,1,15.0,3,2000.0,0.0,certain,rectangle,200,259,1247,11685,2.691
+ships,1,15.0,3,2000.0,0.0,certain,"rectangle, best path",200,259,1143,11685,2.12
+ships,1,15.0,3,2000.0,0.0,certain,"shortest side, weighted",200,259,996,11685,2.198
+ships,1,15.0,3,2000.0,0.0,certain,core,200,259,1161,11685,2.153
+ships,1,15.0,3,2000.0,0.0,certain,"core, weighted",200,259,739,11685,1.385
+ships,1,15.0,3,2000.0,0.0,certain,time buckets,200,259,1040,11685,3.027
+ships,1,15.0,3,2000.0,0.0,certain,scan,200,259,23400,11685,37.284
+ships,1,15.0,3,2000.0,0.0,possible,rectangle,200,9818,1247,11685,2.854
+ships,1,15.0,3,2000.0,0.0,possible,"rectangle, best path",200,9818,1143,11685,2.448
+ships,1,15.0,3,2000.0,0.0,possible,"shortest side, weighted",200,9818,1205,11685,2.567
+ships,1,15.0,3,2000.0,0.0,possible,core,200,9818,1377,11685,2.85
+ships,1,15.0,3,2000.0,0.0,possible,"core, weighted",200,9818,1158,11685,2.609
+ships,1,15.0,3,2000.0,0.0,possible,time buckets,200,9818,3818,11685,87.192
+ships,1,15.0,3,2000.0,0.0,possible,scan,200,9818,23400,11685,40.822
+ships,1,15.0,3,5000.0,0.0,certain,rectangle,200,1184,1309,11685,2.511
+ships,1,15.0,3,5000.0,0.0,certain,"rectangle, best path",200,1184,1221,11685,2.352
+ships,1,15.0,3,5000.0,0.0,certain,"shortest side, weighted",200,1184,1153,11685,2.35
+ships,1,15.0,3,5000.0,0.0,certain,core,200,1184,1218,11685,2.534
+ships,1,15.0,3,5000.0,0.0,certain,"core, weighted",200,1184,815,11685,1.609
+ships,1,15.0,3,5000.0,0.0,certain,time buckets,200,1184,1453,11685,6.514
+ships,1,15.0,3,5000.0,0.0,certain,scan,200,1184,23400,11685,37.361
+ships,1,15.0,3,5000.0,0.0,possible,rectangle,200,15270,1309,11685,2.789
+ships,1,15.0,3,5000.0,0.0,possible,"rectangle, best path",200,15270,1221,11685,2.737
+ships,1,15.0,3,5000.0,0.0,possible,"shortest side, weighted",200,15270,1287,11685,2.85
+ships,1,15.0,3,5000.0,0.0,possible,core,200,15270,1456,11685,2.891
+ships,1,15.0,3,5000.0,0.0,possible,"core, weighted",200,15270,1244,11685,2.582
+ships,1,15.0,3,5000.0,0.0,possible,time buckets,200,15270,3855,11685,90.871
+ships,1,15.0,3,5000.0,0.0,possible,scan,200,15270,23400,11685,38.311
+ships,1,15.0,3,10000.0,0.0,certain,rectangle,200,2675,1261,11685,2.702
+ships,1,15.0,3,10000.0,0.0,certain,"rectangle, best path",200,2675,1189,11685,2.966
+ships,1,15.0,3,10000.0,0.0,certain,"shortest side, weighted",200,2675,1191,11685,2.921
+ships,1,15.0,3,10000.0,0.0,certain,core,200,2675,1228,11685,2.83
+ships,1,15.0,3,10000.0,0.0,certain,"core, weighted",200,2675,854,11685,2.057
+ships,1,15.0,3,10000.0,0.0,certain,time buckets,200,2675,2175,11685,18.365
+ships,1,15.0,3,10000.0,0.0,certain,scan,200,2675,23400,11685,38.44
+ships,1,15.0,3,10000.0,0.0,possible,rectangle,200,14497,1261,11685,2.995
+ships,1,15.0,3,10000.0,0.0,possible,"rectangle, best path",200,14497,1189,11685,2.664
+ships,1,15.0,3,10000.0,0.0,possible,"shortest side, weighted",200,14497,1221,11685,2.677
+ships,1,15.0,3,10000.0,0.0,possible,core,200,14497,1392,11685,2.796
+ships,1,15.0,3,10000.0,0.0,possible,"core, weighted",200,14497,1194,11685,2.566
+ships,1,15.0,3,10000.0,0.0,possible,time buckets,200,14497,3897,11685,92.317
+ships,1,15.0,3,10000.0,0.0,possible,scan,200,14497,23400,11685,38.702
+ships,1,15.0,3,20000.0,0.0,certain,rectangle,200,7271,1340,11685,2.811
+ships,1,15.0,3,20000.0,0.0,certain,"rectangle, best path",200,7271,1252,11685,2.563
+ships,1,15.0,3,20000.0,0.0,certain,"shortest side, weighted",200,7271,1273,11685,2.883
+ships,1,15.0,3,20000.0,0.0,certain,core,200,7271,1286,11685,2.748
+ships,1,15.0,3,20000.0,0.0,certain,"core, weighted",200,7271,991,11685,2.093
+ships,1,15.0,3,20000.0,0.0,certain,time buckets,200,7271,2651,11685,40.777
+ships,1,15.0,3,20000.0,0.0,certain,scan,200,7271,23400,11685,37.373
+ships,1,15.0,3,20000.0,0.0,possible,rectangle,200,20103,1340,11685,3.159
+ships,1,15.0,3,20000.0,0.0,possible,"rectangle, best path",200,20103,1252,11685,2.746
+ships,1,15.0,3,20000.0,0.0,possible,"shortest side, weighted",200,20103,1296,11685,2.892
+ships,1,15.0,3,20000.0,0.0,possible,core,200,20103,1452,11685,3.056
+ships,1,15.0,3,20000.0,0.0,possible,"core, weighted",200,20103,1272,11685,2.836
+ships,1,15.0,3,20000.0,0.0,possible,time buckets,200,20103,3894,11685,93.498
+ships,1,15.0,3,20000.0,0.0,possible,scan,200,20103,23400,11685,39.469
+ships,1,15.0,3,50000.0,0.0,certain,rectangle,200,24736,1698,11685,3.702
+ships,1,15.0,3,50000.0,0.0,certain,"rectangle, best path",200,24736,1600,11685,3.667
+ships,1,15.0,3,50000.0,0.0,certain,"shortest side, weighted",200,24736,1627,11685,3.58
+ships,1,15.0,3,50000.0,0.0,certain,core,200,24736,1621,11685,3.474
+ships,1,15.0,3,50000.0,0.0,certain,"core, weighted",200,24736,1371,11685,3.009
+ships,1,15.0,3,50000.0,0.0,certain,time buckets,200,24736,3442,11685,89.347
+ships,1,15.0,3,50000.0,0.0,certain,scan,200,24736,23400,11685,40.269
+ships,1,15.0,3,50000.0,0.0,possible,rectangle,200,39133,1698,11685,3.909
+ships,1,15.0,3,50000.0,0.0,possible,"rectangle, best path",200,39133,1600,11685,3.628
+ships,1,15.0,3,50000.0,0.0,possible,"shortest side, weighted",200,39133,1647,11685,3.643
+ships,1,15.0,3,50000.0,0.0,possible,core,200,39133,1786,11685,3.819
+ships,1,15.0,3,50000.0,0.0,possible,"core, weighted",200,39133,1653,11685,3.43
+ships,1,15.0,3,50000.0,0.0,possible,time buckets,200,39133,4241,11685,97.716
+ships,1,15.0,3,50000.0,0.0,possible,scan,200,39133,23400,11685,39.598
+ships,1,15.0,4,1000.0,0.0,certain,rectangle,200,146,1149,11676,1.966
+ships,1,15.0,4,1000.0,0.0,certain,"rectangle, best path",200,146,1176,11676,2.004
+ships,1,15.0,4,1000.0,0.0,certain,"shortest side, weighted",200,146,913,11676,1.645
+ships,1,15.0,4,1000.0,0.0,certain,core,200,146,1092,11676,1.869
+ships,1,15.0,4,1000.0,0.0,certain,"core, weighted",200,146,725,11676,1.156
+ships,1,15.0,4,1000.0,0.0,certain,time buckets,200,146,1018,11676,1.521
+ships,1,15.0,4,1000.0,0.0,certain,scan,200,146,23400,11676,35.244
+ships,1,15.0,4,1000.0,0.0,possible,rectangle,200,10488,1149,11676,2.355
+ships,1,15.0,4,1000.0,0.0,possible,"rectangle, best path",200,10488,1176,11676,2.543
+ships,1,15.0,4,1000.0,0.0,possible,"shortest side, weighted",200,10488,1226,11676,2.419
+ships,1,15.0,4,1000.0,0.0,possible,core,200,10488,1311,11676,2.418
+ships,1,15.0,4,1000.0,0.0,possible,"core, weighted",200,10488,1165,11676,2.226
+ships,1,15.0,4,1000.0,0.0,possible,time buckets,200,10488,3852,11676,82.755
+ships,1,15.0,4,1000.0,0.0,possible,scan,200,10488,23400,11676,38.014
+ships,1,15.0,4,2000.0,0.0,certain,rectangle,200,299,1145,11676,2.177
+ships,1,15.0,4,2000.0,0.0,certain,"rectangle, best path",200,299,1158,11676,2.1
+ships,1,15.0,4,2000.0,0.0,certain,"shortest side, weighted",200,299,940,11676,1.914
+ships,1,15.0,4,2000.0,0.0,certain,core,200,299,1058,11676,2.03
+ships,1,15.0,4,2000.0,0.0,certain,"core, weighted",200,299,749,11676,1.354
+ships,1,15.0,4,2000.0,0.0,certain,time buckets,200,299,1089,11676,2.314
+ships,1,15.0,4,2000.0,0.0,certain,scan,200,299,23400,11676,36.046
+ships,1,15.0,4,2000.0,0.0,possible,rectangle,200,10894,1145,11676,2.582
+ships,1,15.0,4,2000.0,0.0,possible,"rectangle, best path",200,10894,1158,11676,2.509
+ships,1,15.0,4,2000.0,0.0,possible,"shortest side, weighted",200,10894,1205,11676,2.451
+ships,1,15.0,4,2000.0,0.0,possible,core,200,10894,1298,11676,2.643
+ships,1,15.0,4,2000.0,0.0,possible,"core, weighted",200,10894,1162,11676,2.205
+ships,1,15.0,4,2000.0,0.0,possible,time buckets,200,10894,3885,11676,97.54
+ships,1,15.0,4,2000.0,0.0,possible,scan,200,10894,23400,11676,36.83
+ships,1,15.0,4,5000.0,0.0,certain,rectangle,200,913,1074,11676,2.084
+ships,1,15.0,4,5000.0,0.0,certain,"rectangle, best path",200,913,1113,11676,2.057
+ships,1,15.0,4,5000.0,0.0,certain,"shortest side, weighted",200,913,1004,11676,2.195
+ships,1,15.0,4,5000.0,0.0,certain,core,200,913,1064,11676,2.177
+ships,1,15.0,4,5000.0,0.0,certain,"core, weighted",200,913,790,11676,1.567
+ships,1,15.0,4,5000.0,0.0,certain,time buckets,200,913,1479,11676,5.214
+ships,1,15.0,4,5000.0,0.0,certain,scan,200,913,23400,11676,35.919
+ships,1,15.0,4,5000.0,0.0,possible,rectangle,200,11470,1074,11676,2.385
+ships,1,15.0,4,5000.0,0.0,possible,"rectangle, best path",200,11470,1113,11676,2.231
+ships,1,15.0,4,5000.0,0.0,possible,"shortest side, weighted",200,11470,1158,11676,2.448
+ships,1,15.0,4,5000.0,0.0,possible,core,200,11470,1245,11676,2.479
+ships,1,15.0,4,5000.0,0.0,possible,"core, weighted",200,11470,1125,11676,2.4
+ships,1,15.0,4,5000.0,0.0,possible,time buckets,200,11470,3844,11676,86.796
+ships,1,15.0,4,5000.0,0.0,possible,scan,200,11470,23400,11676,38.221
+ships,1,15.0,4,10000.0,0.0,certain,rectangle,200,3485,1228,11676,2.428
+ships,1,15.0,4,10000.0,0.0,certain,"rectangle, best path",200,3485,1290,11676,2.498
+ships,1,15.0,4,10000.0,0.0,certain,"shortest side, weighted",200,3485,1262,11676,2.755
+ships,1,15.0,4,10000.0,0.0,certain,core,200,3485,1224,11676,2.388
+ships,1,15.0,4,10000.0,0.0,certain,"core, weighted",200,3485,897,11676,1.85
+ships,1,15.0,4,10000.0,0.0,certain,time buckets,200,3485,2234,11676,12.829
+ships,1,15.0,4,10000.0,0.0,certain,scan,200,3485,23400,11676,36.745
+ships,1,15.0,4,10000.0,0.0,possible,rectangle,200,17840,1228,11676,2.775
+ships,1,15.0,4,10000.0,0.0,possible,"rectangle, best path",200,17840,1290,11676,2.558
+ships,1,15.0,4,10000.0,0.0,possible,"shortest side, weighted",200,17840,1303,11676,2.788
+ships,1,15.0,4,10000.0,0.0,possible,core,200,17840,1405,11676,2.799
+ships,1,15.0,4,10000.0,0.0,possible,"core, weighted",200,17840,1280,11676,2.609
+ships,1,15.0,4,10000.0,0.0,possible,time buckets,200,17840,3928,11676,95.262
+ships,1,15.0,4,10000.0,0.0,possible,scan,200,17840,23400,11676,38.406
+ships,1,15.0,4,20000.0,0.0,certain,rectangle,200,6741,1211,11676,2.541
+ships,1,15.0,4,20000.0,0.0,certain,"rectangle, best path",200,6741,1256,11676,2.48
+ships,1,15.0,4,20000.0,0.0,certain,"shortest side, weighted",200,6741,1256,11676,2.88
+ships,1,15.0,4,20000.0,0.0,certain,core,200,6741,1249,11676,2.615
+ships,1,15.0,4,20000.0,0.0,certain,"core, weighted",200,6741,985,11676,2.182
+ships,1,15.0,4,20000.0,0.0,certain,time buckets,200,6741,2724,11676,39.26
+ships,1,15.0,4,20000.0,0.0,certain,scan,200,6741,23400,11676,36.543
+ships,1,15.0,4,20000.0,0.0,possible,rectangle,200,19318,1211,11676,2.561
+ships,1,15.0,4,20000.0,0.0,possible,"rectangle, best path",200,19318,1256,11676,2.6
+ships,1,15.0,4,20000.0,0.0,possible,"shortest side, weighted",200,19318,1304,11676,2.568
+ships,1,15.0,4,20000.0,0.0,possible,core,200,19318,1403,11676,2.695
+ships,1,15.0,4,20000.0,0.0,possible,"core, weighted",200,19318,1288,11676,2.494
+ships,1,15.0,4,20000.0,0.0,possible,time buckets,200,19318,3955,11676,95.746
+ships,1,15.0,4,20000.0,0.0,possible,scan,200,19318,23400,11676,39.303
+ships,1,15.0,4,50000.0,0.0,certain,rectangle,200,22823,1424,11676,3.23
+ships,1,15.0,4,50000.0,0.0,certain,"rectangle, best path",200,22823,1506,11676,3.172
+ships,1,15.0,4,50000.0,0.0,certain,"shortest side, weighted",200,22823,1478,11676,3.178
+ships,1,15.0,4,50000.0,0.0,certain,core,200,22823,1494,11676,2.985
+ships,1,15.0,4,50000.0,0.0,certain,"core, weighted",200,22823,1220,11676,2.774
+ships,1,15.0,4,50000.0,0.0,certain,time buckets,200,22823,3395,11676,96.338
+ships,1,15.0,4,50000.0,0.0,certain,scan,200,22823,23400,11676,38.595
+ships,1,15.0,4,50000.0,0.0,possible,rectangle,200,34428,1424,11676,2.971
+ships,1,15.0,4,50000.0,0.0,possible,"rectangle, best path",200,34428,1506,11676,3.205
+ships,1,15.0,4,50000.0,0.0,possible,"shortest side, weighted",200,34428,1512,11676,3.163
+ships,1,15.0,4,50000.0,0.0,possible,core,200,34428,1678,11676,3.294
+ships,1,15.0,4,50000.0,0.0,possible,"core, weighted",200,34428,1493,11676,2.868
+ships,1,15.0,4,50000.0,0.0,possible,time buckets,200,34428,4196,11676,89.876
+ships,1,15.0,4,50000.0,0.0,possible,scan,200,34428,23400,11676,39.313
+ships,4,15.0,1,1000.0,0.0,certain,rectangle,200,492,2040,48525,5.0
+ships,4,15.0,1,1000.0,0.0,certain,"rectangle, best path",200,492,2079,48525,5.076
+ships,4,15.0,1,1000.0,0.0,certain,"shortest side, weighted",200,492,1136,48525,3.029
+ships,4,15.0,1,1000.0,0.0,certain,core,200,492,1337,48525,3.589
+ships,4,15.0,1,1000.0,0.0,certain,"core, weighted",200,492,749,48525,1.751
+ships,4,15.0,1,1000.0,0.0,certain,time buckets,200,492,1394,48525,2.96
+ships,4,15.0,1,1000.0,0.0,certain,scan,200,492,97200,48525,166.879
+ships,4,15.0,1,1000.0,0.0,possible,rectangle,200,33466,2040,48525,6.333
+ships,4,15.0,1,1000.0,0.0,possible,"rectangle, best path",200,33466,2079,48525,7.659
+ships,4,15.0,1,1000.0,0.0,possible,"shortest side, weighted",200,33466,2086,48525,5.978
+ships,4,15.0,1,1000.0,0.0,possible,core,200,33466,2211,48525,5.992
+ships,4,15.0,1,1000.0,0.0,possible,"core, weighted",200,33466,2070,48525,5.592
+ships,4,15.0,1,1000.0,0.0,possible,time buckets,200,33466,7297,48525,342.958
+ships,4,15.0,1,1000.0,0.0,possible,scan,200,33466,97200,48525,199.364
+ships,4,15.0,1,2000.0,0.0,certain,rectangle,200,1203,2187,48525,6.309
+ships,4,15.0,1,2000.0,0.0,certain,"rectangle, best path",200,1203,2254,48525,5.952
+ships,4,15.0,1,2000.0,0.0,certain,"shortest side, weighted",200,1203,1261,48525,3.707
+ships,4,15.0,1,2000.0,0.0,certain,core,200,1203,1402,48525,3.96
+ships,4,15.0,1,2000.0,0.0,certain,"core, weighted",200,1203,800,48525,2.048
+ships,4,15.0,1,2000.0,0.0,certain,time buckets,200,1203,1604,48525,4.528
+ships,4,15.0,1,2000.0,0.0,certain,scan,200,1203,97200,48525,171.673
+ships,4,15.0,1,2000.0,0.0,possible,rectangle,200,38894,2187,48525,6.283
+ships,4,15.0,1,2000.0,0.0,possible,"rectangle, best path",200,38894,2254,48525,6.817
+ships,4,15.0,1,2000.0,0.0,possible,"shortest side, weighted",200,38894,2230,48525,6.702
+ships,4,15.0,1,2000.0,0.0,possible,core,200,38894,2358,48525,7.388
+ships,4,15.0,1,2000.0,0.0,possible,"core, weighted",200,38894,2207,48525,6.259
+ships,4,15.0,1,2000.0,0.0,possible,time buckets,200,38894,7399,48525,284.053
+ships,4,15.0,1,2000.0,0.0,possible,scan,200,38894,97200,48525,174.422
+ships,4,15.0,1,5000.0,0.0,certain,rectangle,200,5061,2689,48525,6.373
+ships,4,15.0,1,5000.0,0.0,certain,"rectangle, best path",200,5061,2734,48525,6.313
+ships,4,15.0,1,5000.0,0.0,certain,"shortest side, weighted",200,5061,1899,48525,5.465
+ships,4,15.0,1,5000.0,0.0,certain,core,200,5061,1856,48525,5.086
+ships,4,15.0,1,5000.0,0.0,certain,"core, weighted",200,5061,991,48525,2.914
+ships,4,15.0,1,5000.0,0.0,certain,time buckets,200,5061,2420,48525,10.45
+ships,4,15.0,1,5000.0,0.0,certain,scan,200,5061,97200,48525,168.298
+ships,4,15.0,1,5000.0,0.0,possible,rectangle,200,61467,2689,48525,6.808
+ships,4,15.0,1,5000.0,0.0,possible,"rectangle, best path",200,61467,2734,48525,6.689
+ships,4,15.0,1,5000.0,0.0,possible,"shortest side, weighted",200,61467,2695,48525,6.936
+ships,4,15.0,1,5000.0,0.0,possible,core,200,61467,2801,48525,7.077
+ships,4,15.0,1,5000.0,0.0,possible,"core, weighted",200,61467,2642,48525,6.357
+ships,4,15.0,1,5000.0,0.0,possible,time buckets,200,61467,8278,48525,330.788
+ships,4,15.0,1,5000.0,0.0,possible,scan,200,61467,97200,48525,190.862
+ships,4,15.0,1,10000.0,0.0,certain,rectangle,200,12462,2614,48525,7.304
+ships,4,15.0,1,10000.0,0.0,certain,"rectangle, best path",200,12462,2657,48525,6.648
+ships,4,15.0,1,10000.0,0.0,certain,"shortest side, weighted",200,12462,2312,48525,6.599
+ships,4,15.0,1,10000.0,0.0,certain,core,200,12462,1980,48525,5.249
+ships,4,15.0,1,10000.0,0.0,certain,"core, weighted",200,12462,1248,48525,3.506
+ships,4,15.0,1,10000.0,0.0,certain,time buckets,200,12462,3295,48525,20.116
+ships,4,15.0,1,10000.0,0.0,certain,scan,200,12462,97200,48525,168.764
+ships,4,15.0,1,10000.0,0.0,possible,rectangle,200,63926,2614,48525,8.346
+ships,4,15.0,1,10000.0,0.0,possible,"rectangle, best path",200,63926,2657,48525,8.859
+ships,4,15.0,1,10000.0,0.0,possible,"shortest side, weighted",200,63926,2685,48525,7.449
+ships,4,15.0,1,10000.0,0.0,possible,core,200,63926,2807,48525,8.117
+ships,4,15.0,1,10000.0,0.0,possible,"core, weighted",200,63926,2632,48525,6.652
+ships,4,15.0,1,10000.0,0.0,possible,time buckets,200,63926,8154,48525,318.602
+ships,4,15.0,1,10000.0,0.0,possible,scan,200,63926,97200,48525,183.601
+ships,4,15.0,1,20000.0,0.0,certain,rectangle,200,30621,2818,48525,8.01
+ships,4,15.0,1,20000.0,0.0,certain,"rectangle, best path",200,30621,2900,48525,7.165
+ships,4,15.0,1,20000.0,0.0,certain,"shortest side, weighted",200,30621,2645,48525,7.018
+ships,4,15.0,1,20000.0,0.0,certain,core,200,30621,2296,48525,6.239
+ships,4,15.0,1,20000.0,0.0,certain,"core, weighted",200,30621,1635,48525,4.75
+ships,4,15.0,1,20000.0,0.0,certain,time buckets,200,30621,4189,48525,69.749
+ships,4,15.0,1,20000.0,0.0,certain,scan,200,30621,97200,48525,168.89
+ships,4,15.0,1,20000.0,0.0,possible,rectangle,200,80734,2818,48525,7.64
+ships,4,15.0,1,20000.0,0.0,possible,"rectangle, best path",200,80734,2900,48525,8.133
+ships,4,15.0,1,20000.0,0.0,possible,"shortest side, weighted",200,80734,2915,48525,7.423
+ships,4,15.0,1,20000.0,0.0,possible,core,200,80734,2997,48525,7.523
+ships,4,15.0,1,20000.0,0.0,possible,"core, weighted",200,80734,2870,48525,6.967
+ships,4,15.0,1,20000.0,0.0,possible,time buckets,200,80734,8375,48525,352.267
+ships,4,15.0,1,20000.0,0.0,possible,scan,200,80734,97200,48525,185.577
+ships,4,15.0,1,50000.0,0.0,certain,rectangle,200,106793,4015,48525,10.266
+ships,4,15.0,1,50000.0,0.0,certain,"rectangle, best path",200,106793,4201,48525,10.157
+ships,4,15.0,1,50000.0,0.0,certain,"shortest side, weighted",200,106793,3944,48525,10.145
+ships,4,15.0,1,50000.0,0.0,certain,core,200,106793,3544,48525,9.404
+ships,4,15.0,1,50000.0,0.0,certain,"core, weighted",200,106793,2976,48525,7.898
+ships,4,15.0,1,50000.0,0.0,certain,time buckets,200,106793,6671,48525,342.786
+ships,4,15.0,1,50000.0,0.0,certain,scan,200,106793,97200,48525,169.059
+ships,4,15.0,1,50000.0,0.0,possible,rectangle,200,158051,4015,48525,11.452
+ships,4,15.0,1,50000.0,0.0,possible,"rectangle, best path",200,158051,4201,48525,11.587
+ships,4,15.0,1,50000.0,0.0,possible,"shortest side, weighted",200,158051,4150,48525,11.196
+ships,4,15.0,1,50000.0,0.0,possible,core,200,158051,4267,48525,11.388
+ships,4,15.0,1,50000.0,0.0,possible,"core, weighted",200,158051,4122,48525,9.807
+ships,4,15.0,1,50000.0,0.0,possible,time buckets,200,158051,9658,48525,382.482
+ships,4,15.0,1,50000.0,0.0,possible,scan,200,158051,97200,48525,174.595
+ships,4,15.0,2,1000.0,0.0,certain,rectangle,200,492,1882,48557,4.834
+ships,4,15.0,2,1000.0,0.0,certain,"rectangle, best path",200,492,1908,48557,5.431
+ships,4,15.0,2,1000.0,0.0,certain,"shortest side, weighted",200,492,1219,48557,2.97
+ships,4,15.0,2,1000.0,0.0,certain,core,200,492,1280,48557,3.09
+ships,4,15.0,2,1000.0,0.0,certain,"core, weighted",200,492,754,48557,1.682
+ships,4,15.0,2,1000.0,0.0,certain,time buckets,200,492,1442,48557,4.962
+ships,4,15.0,2,1000.0,0.0,certain,scan,200,492,97200,48557,162.932
+ships,4,15.0,2,1000.0,0.0,possible,rectangle,200,29069,1882,48557,5.068
+ships,4,15.0,2,1000.0,0.0,possible,"rectangle, best path",200,29069,1908,48557,4.975
+ships,4,15.0,2,1000.0,0.0,possible,"shortest side, weighted",200,29069,2076,48557,5.26
+ships,4,15.0,2,1000.0,0.0,possible,core,200,29069,1921,48557,4.743
+ships,4,15.0,2,1000.0,0.0,possible,"core, weighted",200,29069,1934,48557,4.722
+ships,4,15.0,2,1000.0,0.0,possible,time buckets,200,29069,7185,48557,283.049
+ships,4,15.0,2,1000.0,0.0,possible,scan,200,29069,97200,48557,163.105
+ships,4,15.0,2,2000.0,0.0,certain,rectangle,200,1168,2232,48557,5.801
+ships,4,15.0,2,2000.0,0.0,certain,"rectangle, best path",200,1168,2264,48557,5.152
+ships,4,15.0,2,2000.0,0.0,certain,"shortest side, weighted",200,1168,1421,48557,3.563
+ships,4,15.0,2,2000.0,0.0,certain,core,200,1168,1443,48557,3.552
+ships,4,15.0,2,2000.0,0.0,certain,"core, weighted",200,1168,811,48557,1.987
+ships,4,15.0,2,2000.0,0.0,certain,time buckets,200,1168,1524,48557,6.868
+ships,4,15.0,2,2000.0,0.0,certain,scan,200,1168,97200,48557,170.058
+ships,4,15.0,2,2000.0,0.0,possible,rectangle,200,40872,2232,48557,6.331
+ships,4,15.0,2,2000.0,0.0,possible,"rectangle, best path",200,40872,2264,48557,5.865
+ships,4,15.0,2,2000.0,0.0,possible,"shortest side, weighted",200,40872,2476,48557,6.133
+ships,4,15.0,2,2000.0,0.0,possible,core,200,40872,2308,48557,5.961
+ships,4,15.0,2,2000.0,0.0,possible,"core, weighted",200,40872,2290,48557,5.623
+ships,4,15.0,2,2000.0,0.0,possible,time buckets,200,40872,7872,48557,303.024
+ships,4,15.0,2,2000.0,0.0,possible,scan,200,40872,97200,48557,191.111
+ships,4,15.0,2,5000.0,0.0,certain,rectangle,200,3626,2158,48557,5.256
+ships,4,15.0,2,5000.0,0.0,certain,"rectangle, best path",200,3626,2146,48557,5.355
+ships,4,15.0,2,5000.0,0.0,certain,"shortest side, weighted",200,3626,1716,48557,4.193
+ships,4,15.0,2,5000.0,0.0,certain,core,200,3626,1553,48557,3.945
+ships,4,15.0,2,5000.0,0.0,certain,"core, weighted",200,3626,928,48557,2.266
+ships,4,15.0,2,5000.0,0.0,certain,time buckets,200,3626,2565,48557,12.829
+ships,4,15.0,2,5000.0,0.0,certain,scan,200,3626,97200,48557,163.234
+ships,4,15.0,2,5000.0,0.0,possible,rectangle,200,43476,2158,48557,6.095
+ships,4,15.0,2,5000.0,0.0,possible,"rectangle, best path",200,43476,2146,48557,6.034
+ships,4,15.0,2,5000.0,0.0,possible,"shortest side, weighted",200,43476,2360,48557,6.245
+ships,4,15.0,2,5000.0,0.0,possible,core,200,43476,2215,48557,6.026
+ships,4,15.0,2,5000.0,0.0,possible,"core, weighted",200,43476,2216,48557,5.564
+ships,4,15.0,2,5000.0,0.0,possible,time buckets,200,43476,7446,48557,306.044
+ships,4,15.0,2,5000.0,0.0,possible,scan,200,43476,97200,48557,174.983
+ships,4,15.0,2,10000.0,0.0,certain,rectangle,200,11533,2481,48557,6.398
+ships,4,15.0,2,10000.0,0.0,certain,"rectangle, best path",200,11533,2547,48557,6.919
+ships,4,15.0,2,10000.0,0.0,certain,"shortest side, weighted",200,11533,2388,48557,6.169
+ships,4,15.0,2,10000.0,0.0,certain,core,200,11533,1845,48557,4.897
+ships,4,15.0,2,10000.0,0.0,certain,"core, weighted",200,11533,1237,48557,3.482
+ships,4,15.0,2,10000.0,0.0,certain,time buckets,200,11533,3461,48557,29.38
+ships,4,15.0,2,10000.0,0.0,certain,scan,200,11533,97200,48557,200.681
+ships,4,15.0,2,10000.0,0.0,possible,rectangle,200,62745,2481,48557,7.453
+ships,4,15.0,2,10000.0,0.0,possible,"rectangle, best path",200,62745,2547,48557,7.517
+ships,4,15.0,2,10000.0,0.0,possible,"shortest side, weighted",200,62745,2747,48557,7.535
+ships,4,15.0,2,10000.0,0.0,possible,core,200,62745,2515,48557,6.573
+ships,4,15.0,2,10000.0,0.0,possible,"core, weighted",200,62745,2560,48557,7.007
+ships,4,15.0,2,10000.0,0.0,possible,time buckets,200,62745,7911,48557,352.963
+ships,4,15.0,2,10000.0,0.0,possible,scan,200,62745,97200,48557,181.308
+ships,4,15.0,2,20000.0,0.0,certain,rectangle,200,36587,2802,48557,8.123
+ships,4,15.0,2,20000.0,0.0,certain,"rectangle, best path",200,36587,2844,48557,7.669
+ships,4,15.0,2,20000.0,0.0,certain,"shortest side, weighted",200,36587,2857,48557,7.469
+ships,4,15.0,2,20000.0,0.0,certain,core,200,36587,2290,48557,6.085
+ships,4,15.0,2,20000.0,0.0,certain,"core, weighted",200,36587,1750,48557,4.943
+ships,4,15.0,2,20000.0,0.0,certain,time buckets,200,36587,4599,48557,126.755
+ships,4,15.0,2,20000.0,0.0,certain,scan,200,36587,97200,48557,246.731
+ships,4,15.0,2,20000.0,0.0,possible,rectangle,200,89802,2802,48557,8.507
+ships,4,15.0,2,20000.0,0.0,possible,"rectangle, best path",200,89802,2844,48557,8.197
+ships,4,15.0,2,20000.0,0.0,possible,"shortest side, weighted",200,89802,3104,48557,9.128
+ships,4,15.0,2,20000.0,0.0,possible,core,200,89802,2871,48557,8.133
+ships,4,15.0,2,20000.0,0.0,possible,"core, weighted",200,89802,2946,48557,8.146
+ships,4,15.0,2,20000.0,0.0,possible,time buckets,200,89802,8168,48557,654.355
+ships,4,15.0,2,20000.0,0.0,possible,scan,200,89802,97200,48557,212.243
+ships,4,15.0,2,50000.0,0.0,certain,rectangle,200,98144,3863,48557,10.12
+ships,4,15.0,2,50000.0,0.0,certain,"rectangle, best path",200,98144,3877,48557,9.867
+ships,4,15.0,2,50000.0,0.0,certain,"shortest side, weighted",200,98144,3943,48557,10.032
+ships,4,15.0,2,50000.0,0.0,certain,core,200,98144,3264,48557,8.857
+ships,4,15.0,2,50000.0,0.0,certain,"core, weighted",200,98144,2846,48557,7.52
+ships,4,15.0,2,50000.0,0.0,certain,time buckets,200,98144,6711,48557,319.437
+ships,4,15.0,2,50000.0,0.0,certain,scan,200,98144,97200,48557,168.923
+ships,4,15.0,2,50000.0,0.0,possible,rectangle,200,149215,3863,48557,10.165
+ships,4,15.0,2,50000.0,0.0,possible,"rectangle, best path",200,149215,3877,48557,10.124
+ships,4,15.0,2,50000.0,0.0,possible,"shortest side, weighted",200,149215,4188,48557,13.366
+ships,4,15.0,2,50000.0,0.0,possible,core,200,149215,3927,48557,15.478
+ships,4,15.0,2,50000.0,0.0,possible,"core, weighted",200,149215,4026,48557,10.4
+ships,4,15.0,2,50000.0,0.0,possible,time buckets,200,149215,9224,48557,973.513
+ships,4,15.0,2,50000.0,0.0,possible,scan,200,149215,97200,48557,173.657
+ships,4,15.0,3,1000.0,0.0,certain,rectangle,200,412,1984,48585,4.693
+ships,4,15.0,3,1000.0,0.0,certain,"rectangle, best path",200,412,2076,48585,4.933
+ships,4,15.0,3,1000.0,0.0,certain,"shortest side, weighted",200,412,1255,48585,3.088
+ships,4,15.0,3,1000.0,0.0,certain,core,200,412,1313,48585,3.386
+ships,4,15.0,3,1000.0,0.0,certain,"core, weighted",200,412,717,48585,1.549
+ships,4,15.0,3,1000.0,0.0,certain,time buckets,200,412,1051,48585,3.429
+ships,4,15.0,3,1000.0,0.0,certain,scan,200,412,97200,48585,172.013
+ships,4,15.0,3,1000.0,0.0,possible,rectangle,200,29461,1984,48585,5.6
+ships,4,15.0,3,1000.0,0.0,possible,"rectangle, best path",200,29461,2076,48585,6.158
+ships,4,15.0,3,1000.0,0.0,possible,"shortest side, weighted",200,29461,2186,48585,5.825
+ships,4,15.0,3,1000.0,0.0,possible,core,200,29461,2122,48585,5.729
+ships,4,15.0,3,1000.0,0.0,possible,"core, weighted",200,29461,1962,48585,5.387
+ships,4,15.0,3,1000.0,0.0,possible,time buckets,200,29461,7484,48585,430.209
+ships,4,15.0,3,1000.0,0.0,possible,scan,200,29461,97200,48585,191.228
+ships,4,15.0,3,2000.0,0.0,certain,rectangle,200,1220,2274,48585,5.836
+ships,4,15.0,3,2000.0,0.0,certain,"rectangle, best path",200,1220,2319,48585,6.046
+ships,4,15.0,3,2000.0,0.0,certain,"shortest side, weighted",200,1220,1480,48585,3.761
+ships,4,15.0,3,2000.0,0.0,certain,core,200,1220,1474,48585,3.448
+ships,4,15.0,3,2000.0,0.0,certain,"core, weighted",200,1220,792,48585,1.886
+ships,4,15.0,3,2000.0,0.0,certain,time buckets,200,1220,1562,48585,5.222
+ships,4,15.0,3,2000.0,0.0,certain,scan,200,1220,97200,48585,191.009
+ships,4,15.0,3,2000.0,0.0,possible,rectangle,200,37716,2274,48585,7.25
+ships,4,15.0,3,2000.0,0.0,possible,"rectangle, best path",200,37716,2319,48585,7.318
+ships,4,15.0,3,2000.0,0.0,possible,"shortest side, weighted",200,37716,2512,48585,7.673
+ships,4,15.0,3,2000.0,0.0,possible,core,200,37716,2390,48585,6.626
+ships,4,15.0,3,2000.0,0.0,possible,"core, weighted",200,37716,2270,48585,6.272
+ships,4,15.0,3,2000.0,0.0,possible,time buckets,200,37716,8094,48585,505.476
+ships,4,15.0,3,2000.0,0.0,possible,scan,200,37716,97200,48585,248.589
+ships,4,15.0,3,5000.0,0.0,certain,rectangle,200,4158,2251,48585,6.491
+ships,4,15.0,3,5000.0,0.0,certain,"rectangle, best path",200,4158,2310,48585,6.278
+ships,4,15.0,3,5000.0,0.0,certain,"shortest side, weighted",200,4158,1731,48585,5.241
+ships,4,15.0,3,5000.0,0.0,certain,core,200,4158,1530,48585,4.444
+ships,4,15.0,3,5000.0,0.0,certain,"core, weighted",200,4158,918,48585,2.675
+ships,4,15.0,3,5000.0,0.0,certain,time buckets,200,4158,2227,48585,11.067
+ships,4,15.0,3,5000.0,0.0,certain,scan,200,4158,97200,48585,170.851
+ships,4,15.0,3,5000.0,0.0,possible,rectangle,200,48947,2251,48585,6.499
+ships,4,15.0,3,5000.0,0.0,possible,"rectangle, best path",200,48947,2310,48585,6.344
+ships,4,15.0,3,5000.0,0.0,possible,"shortest side, weighted",200,48947,2418,48585,7.146
+ships,4,15.0,3,5000.0,0.0,possible,core,200,48947,2349,48585,5.999
+ships,4,15.0,3,5000.0,0.0,possible,"core, weighted",200,48947,2280,48585,6.959
+ships,4,15.0,3,5000.0,0.0,possible,time buckets,200,48947,7593,48585,344.821
+ships,4,15.0,3,5000.0,0.0,possible,scan,200,48947,97200,48585,169.778
+ships,4,15.0,3,10000.0,0.0,certain,rectangle,200,12654,2540,48585,6.126
+ships,4,15.0,3,10000.0,0.0,certain,"rectangle, best path",200,12654,2582,48585,6.683
+ships,4,15.0,3,10000.0,0.0,certain,"shortest side, weighted",200,12654,2430,48585,6.357
+ships,4,15.0,3,10000.0,0.0,certain,core,200,12654,1869,48585,4.987
+ships,4,15.0,3,10000.0,0.0,certain,"core, weighted",200,12654,1227,48585,3.673
+ships,4,15.0,3,10000.0,0.0,certain,time buckets,200,12654,3419,48585,27.813
+ships,4,15.0,3,10000.0,0.0,certain,scan,200,12654,97200,48585,175.779
+ships,4,15.0,3,10000.0,0.0,possible,rectangle,200,63931,2540,48585,6.677
+ships,4,15.0,3,10000.0,0.0,possible,"rectangle, best path",200,63931,2582,48585,6.769
+ships,4,15.0,3,10000.0,0.0,possible,"shortest side, weighted",200,63931,2739,48585,7.729
+ships,4,15.0,3,10000.0,0.0,possible,core,200,63931,2669,48585,6.961
+ships,4,15.0,3,10000.0,0.0,possible,"core, weighted",200,63931,2562,48585,6.802
+ships,4,15.0,3,10000.0,0.0,possible,time buckets,200,63931,7991,48585,378.666
+ships,4,15.0,3,10000.0,0.0,possible,scan,200,63931,97200,48585,169.276
+ships,4,15.0,3,20000.0,0.0,certain,rectangle,200,28863,2764,48585,8.668
+ships,4,15.0,3,20000.0,0.0,certain,"rectangle, best path",200,28863,2775,48585,6.9
+ships,4,15.0,3,20000.0,0.0,certain,"shortest side, weighted",200,28863,2676,48585,7.679
+ships,4,15.0,3,20000.0,0.0,certain,core,200,28863,2183,48585,5.748
+ships,4,15.0,3,20000.0,0.0,certain,"core, weighted",200,28863,1600,48585,4.349
+ships,4,15.0,3,20000.0,0.0,certain,time buckets,200,28863,4335,48585,84.013
+ships,4,15.0,3,20000.0,0.0,certain,scan,200,28863,97200,48585,168.949
+ships,4,15.0,3,20000.0,0.0,possible,rectangle,200,79740,2764,48585,8.604
+ships,4,15.0,3,20000.0,0.0,possible,"rectangle, best path",200,79740,2775,48585,8.829
+ships,4,15.0,3,20000.0,0.0,possible,"shortest side, weighted",200,79740,2919,48585,7.859
+ships,4,15.0,3,20000.0,0.0,possible,core,200,79740,2806,48585,7.889
+ships,4,15.0,3,20000.0,0.0,possible,"core, weighted",200,79740,2780,48585,7.909
+ships,4,15.0,3,20000.0,0.0,possible,time buckets,200,79740,8091,48585,369.294
+ships,4,15.0,3,20000.0,0.0,possible,scan,200,79740,97200,48585,168.479
+ships,4,15.0,3,50000.0,0.0,certain,rectangle,200,99815,4081,48585,10.118
+ships,4,15.0,3,50000.0,0.0,certain,"rectangle, best path",200,99815,4153,48585,10.079
+ships,4,15.0,3,50000.0,0.0,certain,"shortest side, weighted",200,99815,4049,48585,10.428
+ships,4,15.0,3,50000.0,0.0,certain,core,200,99815,3454,48585,8.596
+ships,4,15.0,3,50000.0,0.0,certain,"core, weighted",200,99815,2903,48585,7.688
+ships,4,15.0,3,50000.0,0.0,certain,time buckets,200,99815,6817,48585,315.646
+ships,4,15.0,3,50000.0,0.0,certain,scan,200,99815,97200,48585,170.667
+ships,4,15.0,3,50000.0,0.0,possible,rectangle,200,154753,4081,48585,10.152
+ships,4,15.0,3,50000.0,0.0,possible,"rectangle, best path",200,154753,4153,48585,10.048
+ships,4,15.0,3,50000.0,0.0,possible,"shortest side, weighted",200,154753,4282,48585,10.474
+ships,4,15.0,3,50000.0,0.0,possible,core,200,154753,4176,48585,10.442
+ships,4,15.0,3,50000.0,0.0,possible,"core, weighted",200,154753,4118,48585,9.919
+ships,4,15.0,3,50000.0,0.0,possible,time buckets,200,154753,9751,48585,428.353
+ships,4,15.0,3,50000.0,0.0,possible,scan,200,154753,97200,48585,173.859
+ships,4,15.0,4,1000.0,0.0,certain,rectangle,200,623,2266,48612,6.175
+ships,4,15.0,4,1000.0,0.0,certain,"rectangle, best path",200,623,2294,48612,5.39
+ships,4,15.0,4,1000.0,0.0,certain,"shortest side, weighted",200,623,1230,48612,2.905
+ships,4,15.0,4,1000.0,0.0,certain,core,200,623,1348,48612,3.457
+ships,4,15.0,4,1000.0,0.0,certain,"core, weighted",200,623,702,48612,1.571
+ships,4,15.0,4,1000.0,0.0,certain,time buckets,200,623,1591,48612,2.979
+ships,4,15.0,4,1000.0,0.0,certain,scan,200,623,97400,48612,172.639
+ships,4,15.0,4,1000.0,0.0,possible,rectangle,200,39645,2266,48612,6.579
+ships,4,15.0,4,1000.0,0.0,possible,"rectangle, best path",200,39645,2294,48612,6.604
+ships,4,15.0,4,1000.0,0.0,possible,"shortest side, weighted",200,39645,2402,48612,6.767
+ships,4,15.0,4,1000.0,0.0,possible,core,200,39645,2322,48612,6.24
+ships,4,15.0,4,1000.0,0.0,possible,"core, weighted",200,39645,2246,48612,5.871
+ships,4,15.0,4,1000.0,0.0,possible,time buckets,200,39645,7873,48612,328.898
+ships,4,15.0,4,1000.0,0.0,possible,scan,200,39645,97400,48612,183.131
+ships,4,15.0,4,2000.0,0.0,certain,rectangle,200,901,2052,48612,4.998
+ships,4,15.0,4,2000.0,0.0,certain,"rectangle, best path",200,901,2081,48612,4.92
+ships,4,15.0,4,2000.0,0.0,certain,"shortest side, weighted",200,901,1314,48612,3.076
+ships,4,15.0,4,2000.0,0.0,certain,core,200,901,1394,48612,3.371
+ships,4,15.0,4,2000.0,0.0,certain,"core, weighted",200,901,750,48612,1.716
+ships,4,15.0,4,2000.0,0.0,certain,time buckets,200,901,1746,48612,3.984
+ships,4,15.0,4,2000.0,0.0,certain,scan,200,901,97400,48612,162.532
+ships,4,15.0,4,2000.0,0.0,possible,rectangle,200,33169,2052,48612,6.101
+ships,4,15.0,4,2000.0,0.0,possible,"rectangle, best path",200,33169,2081,48612,5.58
+ships,4,15.0,4,2000.0,0.0,possible,"shortest side, weighted",200,33169,2181,48612,6.282
+ships,4,15.0,4,2000.0,0.0,possible,core,200,33169,2129,48612,6.581
+ships,4,15.0,4,2000.0,0.0,possible,"core, weighted",200,33169,2022,48612,5.809
+ships,4,15.0,4,2000.0,0.0,possible,time buckets,200,33169,7523,48612,295.09
+ships,4,15.0,4,2000.0,0.0,possible,scan,200,33169,97400,48612,168.179
+ships,4,15.0,4,5000.0,0.0,certain,rectangle,200,3386,2408,48612,6.212
+ships,4,15.0,4,5000.0,0.0,certain,"rectangle, best path",200,3386,2355,48612,6.01
+ships,4,15.0,4,5000.0,0.0,certain,"shortest side, weighted",200,3386,1824,48612,4.734
+ships,4,15.0,4,5000.0,0.0,certain,core,200,3386,1626,48612,4.196
+ships,4,15.0,4,5000.0,0.0,certain,"core, weighted",200,3386,900,48612,2.456
+ships,4,15.0,4,5000.0,0.0,certain,time buckets,200,3386,2444,48612,8.744
+ships,4,15.0,4,5000.0,0.0,certain,scan,200,3386,97400,48612,201.694
+ships,4,15.0,4,5000.0,0.0,possible,rectangle,200,49092,2408,48612,6.751
+ships,4,15.0,4,5000.0,0.0,possible,"rectangle, best path",200,49092,2355,48612,6.279
+ships,4,15.0,4,5000.0,0.0,possible,"shortest side, weighted",200,49092,2542,48612,6.957
+ships,4,15.0,4,5000.0,0.0,possible,core,200,49092,2428,48612,6.511
+ships,4,15.0,4,5000.0,0.0,possible,"core, weighted",200,49092,2366,48612,6.286
+ships,4,15.0,4,5000.0,0.0,possible,time buckets,200,49092,7838,48612,538.42
+ships,4,15.0,4,5000.0,0.0,possible,scan,200,49092,97400,48612,231.621
+ships,4,15.0,4,10000.0,0.0,certain,rectangle,200,14037,2789,48612,6.843
+ships,4,15.0,4,10000.0,0.0,certain,"rectangle, best path",200,14037,2783,48612,7.119
+ships,4,15.0,4,10000.0,0.0,certain,"shortest side, weighted",200,14037,2528,48612,6.651
+ships,4,15.0,4,10000.0,0.0,certain,core,200,14037,1960,48612,5.398
+ships,4,15.0,4,10000.0,0.0,certain,"core, weighted",200,14037,1242,48612,3.741
+ships,4,15.0,4,10000.0,0.0,certain,time buckets,200,14037,3682,48612,23.707
+ships,4,15.0,4,10000.0,0.0,certain,scan,200,14037,97400,48612,195.664
+ships,4,15.0,4,10000.0,0.0,possible,rectangle,200,73813,2789,48612,7.263
+ships,4,15.0,4,10000.0,0.0,possible,"rectangle, best path",200,73813,2783,48612,7.561
+ships,4,15.0,4,10000.0,0.0,possible,"shortest side, weighted",200,73813,2890,48612,7.566
+ships,4,15.0,4,10000.0,0.0,possible,core,200,73813,2778,48612,7.237
+ships,4,15.0,4,10000.0,0.0,possible,"core, weighted",200,73813,2773,48612,6.844
+ships,4,15.0,4,10000.0,0.0,possible,time buckets,200,73813,8437,48612,329.897
+ships,4,15.0,4,10000.0,0.0,possible,scan,200,73813,97400,48612,173.938
+ships,4,15.0,4,20000.0,0.0,certain,rectangle,200,30229,2780,48612,7.439
+ships,4,15.0,4,20000.0,0.0,certain,"rectangle, best path",200,30229,2804,48612,7.196
+ships,4,15.0,4,20000.0,0.0,certain,"shortest side, weighted",200,30229,2750,48612,7.319
+ships,4,15.0,4,20000.0,0.0,certain,core,200,30229,2197,48612,6.464
+ships,4,15.0,4,20000.0,0.0,certain,"core, weighted",200,30229,1599,48612,4.852
+ships,4,15.0,4,20000.0,0.0,certain,time buckets,200,30229,4405,48612,81.627
+ships,4,15.0,4,20000.0,0.0,certain,scan,200,30229,97400,48612,169.421
+ships,4,15.0,4,20000.0,0.0,possible,rectangle,200,80555,2780,48612,8.496
+ships,4,15.0,4,20000.0,0.0,possible,"rectangle, best path",200,80555,2804,48612,7.843
+ships,4,15.0,4,20000.0,0.0,possible,"shortest side, weighted",200,80555,2956,48612,7.561
+ships,4,15.0,4,20000.0,0.0,possible,core,200,80555,2833,48612,7.898
+ships,4,15.0,4,20000.0,0.0,possible,"core, weighted",200,80555,2814,48612,7.35
+ships,4,15.0,4,20000.0,0.0,possible,time buckets,200,80555,8138,48612,529.83
+ships,4,15.0,4,20000.0,0.0,possible,scan,200,80555,97400,48612,208.182
+ships,4,15.0,4,50000.0,0.0,certain,rectangle,200,101295,3916,48612,9.963
+ships,4,15.0,4,50000.0,0.0,certain,"rectangle, best path",200,101295,4020,48612,9.92
+ships,4,15.0,4,50000.0,0.0,certain,"shortest side, weighted",200,101295,3894,48612,10.358
+ships,4,15.0,4,50000.0,0.0,certain,core,200,101295,3295,48612,9.363
+ships,4,15.0,4,50000.0,0.0,certain,"core, weighted",200,101295,2848,48612,7.806
+ships,4,15.0,4,50000.0,0.0,certain,time buckets,200,101295,6576,48612,367.013
+ships,4,15.0,4,50000.0,0.0,certain,scan,200,101295,97400,48612,204.888
+ships,4,15.0,4,50000.0,0.0,possible,rectangle,200,152241,3916,48612,10.079
+ships,4,15.0,4,50000.0,0.0,possible,"rectangle, best path",200,152241,4020,48612,10.293
+ships,4,15.0,4,50000.0,0.0,possible,"shortest side, weighted",200,152241,4114,48612,10.258
+ships,4,15.0,4,50000.0,0.0,possible,core,200,152241,3927,48612,9.882
+ships,4,15.0,4,50000.0,0.0,possible,"core, weighted",200,152241,3978,48612,9.932
+ships,4,15.0,4,50000.0,0.0,possible,time buckets,200,152241,9320,48612,575.166
+ships,4,15.0,4,50000.0,0.0,possible,scan,200,152241,97400,48612,193.086
+ships,8,15.0,1,1000.0,0.0,certain,rectangle,200,668,3204,112140,8.419
+ships,8,15.0,1,1000.0,0.0,certain,"rectangle, best path",200,668,3358,112140,10.497
+ships,8,15.0,1,1000.0,0.0,certain,"shortest side, weighted",200,668,1546,112140,4.523
+ships,8,15.0,1,1000.0,0.0,certain,core,200,668,1719,112140,5.033
+ships,8,15.0,1,1000.0,0.0,certain,"core, weighted",200,668,805,112140,2.331
+ships,8,15.0,1,1000.0,0.0,certain,time buckets,200,668,1746,112140,4.811
+ships,8,15.0,1,1000.0,0.0,certain,scan,200,668,224400,112140,420.26
+ships,8,15.0,1,1000.0,0.0,possible,rectangle,200,63732,3204,112140,9.804
+ships,8,15.0,1,1000.0,0.0,possible,"rectangle, best path",200,63732,3358,112140,9.854
+ships,8,15.0,1,1000.0,0.0,possible,"shortest side, weighted",200,63732,3483,112140,10.76
+ships,8,15.0,1,1000.0,0.0,possible,core,200,63732,3307,112140,10.25
+ships,8,15.0,1,1000.0,0.0,possible,"core, weighted",200,63732,3345,112140,10.041
+ships,8,15.0,1,1000.0,0.0,possible,time buckets,200,63732,11521,112140,580.186
+ships,8,15.0,1,1000.0,0.0,possible,scan,200,63732,224400,112140,448.886
+ships,8,15.0,1,2000.0,0.0,certain,rectangle,200,1652,3007,112140,8.473
+ships,8,15.0,1,2000.0,0.0,certain,"rectangle, best path",200,1652,3132,112140,8.623
+ships,8,15.0,1,2000.0,0.0,certain,"shortest side, weighted",200,1652,1592,112140,4.818
+ships,8,15.0,1,2000.0,0.0,certain,core,200,1652,1717,112140,5.369
+ships,8,15.0,1,2000.0,0.0,certain,"core, weighted",200,1652,849,112140,2.568
+ships,8,15.0,1,2000.0,0.0,certain,time buckets,200,1652,1990,112140,6.643
+ships,8,15.0,1,2000.0,0.0,certain,scan,200,1652,224400,112140,415.173
+ships,8,15.0,1,2000.0,0.0,possible,rectangle,200,62123,3007,112140,9.753
+ships,8,15.0,1,2000.0,0.0,possible,"rectangle, best path",200,62123,3132,112140,9.726
+ships,8,15.0,1,2000.0,0.0,possible,"shortest side, weighted",200,62123,3205,112140,9.793
+ships,8,15.0,1,2000.0,0.0,possible,core,200,62123,3075,112140,9.739
+ships,8,15.0,1,2000.0,0.0,possible,"core, weighted",200,62123,3116,112140,10.192
+ships,8,15.0,1,2000.0,0.0,possible,time buckets,200,62123,10657,112140,629.898
+ships,8,15.0,1,2000.0,0.0,possible,scan,200,62123,224400,112140,439.349
+ships,8,15.0,1,5000.0,0.0,certain,rectangle,200,7740,3675,112140,9.992
+ships,8,15.0,1,5000.0,0.0,certain,"rectangle, best path",200,7740,3861,112140,10.433
+ships,8,15.0,1,5000.0,0.0,certain,"shortest side, weighted",200,7740,2392,112140,7.304
+ships,8,15.0,1,5000.0,0.0,certain,core,200,7740,2235,112140,6.527
+ships,8,15.0,1,5000.0,0.0,certain,"core, weighted",200,7740,1120,112140,3.546
+ships,8,15.0,1,5000.0,0.0,certain,time buckets,200,7740,3023,112140,15.066
+ships,8,15.0,1,5000.0,0.0,certain,scan,200,7740,224400,112140,414.315
+ships,8,15.0,1,5000.0,0.0,possible,rectangle,200,96221,3675,112140,10.809
+ships,8,15.0,1,5000.0,0.0,possible,"rectangle, best path",200,96221,3861,112140,11.474
+ships,8,15.0,1,5000.0,0.0,possible,"shortest side, weighted",200,96221,3984,112140,11.587
+ships,8,15.0,1,5000.0,0.0,possible,core,200,96221,3876,112140,11.213
+ships,8,15.0,1,5000.0,0.0,possible,"core, weighted",200,96221,3792,112140,10.922
+ships,8,15.0,1,5000.0,0.0,possible,time buckets,200,96221,11602,112140,611.89
+ships,8,15.0,1,5000.0,0.0,possible,scan,200,96221,224400,112140,421.683
+ships,8,15.0,1,10000.0,0.0,certain,rectangle,200,22785,3856,112140,11.116
+ships,8,15.0,1,10000.0,0.0,certain,"rectangle, best path",200,22785,4060,112140,11.678
+ships,8,15.0,1,10000.0,0.0,certain,"shortest side, weighted",200,22785,3441,112140,10.485
+ships,8,15.0,1,10000.0,0.0,certain,core,200,22785,2520,112140,8.145
+ships,8,15.0,1,10000.0,0.0,certain,"core, weighted",200,22785,1544,112140,5.215
+ships,8,15.0,1,10000.0,0.0,certain,time buckets,200,22785,4475,112140,44.375
+ships,8,15.0,1,10000.0,0.0,certain,scan,200,22785,224400,112140,408.91
+ships,8,15.0,1,10000.0,0.0,possible,rectangle,200,112274,3856,112140,12.661
+ships,8,15.0,1,10000.0,0.0,possible,"rectangle, best path",200,112274,4060,112140,13.742
+ships,8,15.0,1,10000.0,0.0,possible,"shortest side, weighted",200,112274,4187,112140,13.494
+ships,8,15.0,1,10000.0,0.0,possible,core,200,112274,3875,112140,12.642
+ships,8,15.0,1,10000.0,0.0,possible,"core, weighted",200,112274,4004,112140,12.314
+ships,8,15.0,1,10000.0,0.0,possible,time buckets,200,112274,11793,112140,705.929
+ships,8,15.0,1,10000.0,0.0,possible,scan,200,112274,224400,112140,461.503
+ships,8,15.0,1,20000.0,0.0,certain,rectangle,200,60294,4858,112140,14.445
+ships,8,15.0,1,20000.0,0.0,certain,"rectangle, best path",200,60294,5183,112140,14.714
+ships,8,15.0,1,20000.0,0.0,certain,"shortest side, weighted",200,60294,4600,112140,14.377
+ships,8,15.0,1,20000.0,0.0,certain,core,200,60294,3521,112140,12.306
+ships,8,15.0,1,20000.0,0.0,certain,"core, weighted",200,60294,2482,112140,9.107
+ships,8,15.0,1,20000.0,0.0,certain,time buckets,200,60294,5973,112140,116.083
+ships,8,15.0,1,20000.0,0.0,certain,scan,200,60294,224400,112140,557.861
+ships,8,15.0,1,20000.0,0.0,possible,rectangle,200,170935,4858,112140,14.836
+ships,8,15.0,1,20000.0,0.0,possible,"rectangle, best path",200,170935,5183,112140,15.083
+ships,8,15.0,1,20000.0,0.0,possible,"shortest side, weighted",200,170935,5235,112140,15.85
+ships,8,15.0,1,20000.0,0.0,possible,core,200,170935,5023,112140,15.291
+ships,8,15.0,1,20000.0,0.0,possible,"core, weighted",200,170935,5036,112140,15.184
+ships,8,15.0,1,20000.0,0.0,possible,time buckets,200,170935,12874,112140,756.787
+ships,8,15.0,1,20000.0,0.0,possible,scan,200,170935,224400,112140,434.82
+ships,8,15.0,1,50000.0,0.0,certain,rectangle,200,188722,6475,112140,18.898
+ships,8,15.0,1,50000.0,0.0,certain,"rectangle, best path",200,188722,6861,112140,19.128
+ships,8,15.0,1,50000.0,0.0,certain,"shortest side, weighted",200,188722,6321,112140,18.339
+ships,8,15.0,1,50000.0,0.0,certain,core,200,188722,5354,112140,16.629
+ships,8,15.0,1,50000.0,0.0,certain,"core, weighted",200,188722,4598,112140,14.715
+ships,8,15.0,1,50000.0,0.0,certain,time buckets,200,188722,9200,112140,564.423
+ships,8,15.0,1,50000.0,0.0,certain,scan,200,188722,224400,112140,423.724
+ships,8,15.0,1,50000.0,0.0,possible,rectangle,200,281452,6475,112140,17.904
+ships,8,15.0,1,50000.0,0.0,possible,"rectangle, best path",200,281452,6861,112140,19.978
+ships,8,15.0,1,50000.0,0.0,possible,"shortest side, weighted",200,281452,6813,112140,19.147
+ships,8,15.0,1,50000.0,0.0,possible,core,200,281452,6570,112140,20.296
+ships,8,15.0,1,50000.0,0.0,possible,"core, weighted",200,281452,6622,112140,19.894
+ships,8,15.0,1,50000.0,0.0,possible,time buckets,200,281452,14022,112140,966.485
+ships,8,15.0,1,50000.0,0.0,possible,scan,200,281452,224400,112140,463.01
+ships,8,15.0,2,1000.0,0.0,certain,rectangle,200,1039,3558,112275,10.513
+ships,8,15.0,2,1000.0,0.0,certain,"rectangle, best path",200,1039,3664,112275,10.134
+ships,8,15.0,2,1000.0,0.0,certain,"shortest side, weighted",200,1039,1546,112275,4.397
+ships,8,15.0,2,1000.0,0.0,certain,core,200,1039,1727,112275,5.342
+ships,8,15.0,2,1000.0,0.0,certain,"core, weighted",200,1039,825,112275,2.461
+ships,8,15.0,2,1000.0,0.0,certain,time buckets,200,1039,1708,112275,8.644
+ships,8,15.0,2,1000.0,0.0,certain,scan,200,1039,224600,112275,487.773
+ships,8,15.0,2,1000.0,0.0,possible,rectangle,200,75039,3558,112275,11.388
+ships,8,15.0,2,1000.0,0.0,possible,"rectangle, best path",200,75039,3664,112275,13.29
+ships,8,15.0,2,1000.0,0.0,possible,"shortest side, weighted",200,75039,3912,112275,13.017
+ships,8,15.0,2,1000.0,0.0,possible,core,200,75039,3589,112275,12.348
+ships,8,15.0,2,1000.0,0.0,possible,"core, weighted",200,75039,3749,112275,11.093
+ships,8,15.0,2,1000.0,0.0,possible,time buckets,200,75039,12079,112275,712.232
+ships,8,15.0,2,1000.0,0.0,possible,scan,200,75039,224600,112275,468.274
+ships,8,15.0,2,2000.0,0.0,certain,rectangle,200,2351,3211,112275,9.285
+ships,8,15.0,2,2000.0,0.0,certain,"rectangle, best path",200,2351,3272,112275,9.253
+ships,8,15.0,2,2000.0,0.0,certain,"shortest side, weighted",200,2351,1735,112275,5.027
+ships,8,15.0,2,2000.0,0.0,certain,core,200,2351,1794,112275,5.274
+ships,8,15.0,2,2000.0,0.0,certain,"core, weighted",200,2351,876,112275,2.676
+ships,8,15.0,2,2000.0,0.0,certain,time buckets,200,2351,1810,112275,10.552
+ships,8,15.0,2,2000.0,0.0,certain,scan,200,2351,224600,112275,543.419
+ships,8,15.0,2,2000.0,0.0,possible,rectangle,200,68487,3211,112275,10.174
+ships,8,15.0,2,2000.0,0.0,possible,"rectangle, best path",200,68487,3272,112275,10.764
+ships,8,15.0,2,2000.0,0.0,possible,"shortest side, weighted",200,68487,3461,112275,11.759
+ships,8,15.0,2,2000.0,0.0,possible,core,200,68487,3314,112275,10.787
+ships,8,15.0,2,2000.0,0.0,possible,"core, weighted",200,68487,3332,112275,10.034
+ships,8,15.0,2,2000.0,0.0,possible,time buckets,200,68487,11595,112275,955.308
+ships,8,15.0,2,2000.0,0.0,possible,scan,200,68487,224600,112275,534.992
+ships,8,15.0,2,5000.0,0.0,certain,rectangle,200,8176,3458,112275,9.983
+ships,8,15.0,2,5000.0,0.0,certain,"rectangle, best path",200,8176,3605,112275,10.34
+ships,8,15.0,2,5000.0,0.0,certain,"shortest side, weighted",200,8176,2318,112275,7.679
+ships,8,15.0,2,5000.0,0.0,certain,core,200,8176,2123,112275,7.688
+ships,8,15.0,2,5000.0,0.0,certain,"core, weighted",200,8176,1096,112275,3.731
+ships,8,15.0,2,5000.0,0.0,certain,time buckets,200,8176,3257,112275,23.289
+ships,8,15.0,2,5000.0,0.0,certain,scan,200,8176,224600,112275,416.105
+ships,8,15.0,2,5000.0,0.0,possible,rectangle,200,88175,3458,112275,10.646
+ships,8,15.0,2,5000.0,0.0,possible,"rectangle, best path",200,88175,3605,112275,10.711
+ships,8,15.0,2,5000.0,0.0,possible,"shortest side, weighted",200,88175,3770,112275,10.821
+ships,8,15.0,2,5000.0,0.0,possible,core,200,88175,3572,112275,10.269
+ships,8,15.0,2,5000.0,0.0,possible,"core, weighted",200,88175,3584,112275,10.067
+ships,8,15.0,2,5000.0,0.0,possible,time buckets,200,88175,11538,112275,595.052
+ships,8,15.0,2,5000.0,0.0,possible,scan,200,88175,224600,112275,420.121
+ships,8,15.0,2,10000.0,0.0,certain,rectangle,200,24081,4183,112275,11.467
+ships,8,15.0,2,10000.0,0.0,certain,"rectangle, best path",200,24081,4395,112275,12.012
+ships,8,15.0,2,10000.0,0.0,certain,"shortest side, weighted",200,24081,3668,112275,10.189
+ships,8,15.0,2,10000.0,0.0,certain,core,200,24081,2771,112275,8.258
+ships,8,15.0,2,10000.0,0.0,certain,"core, weighted",200,24081,1628,112275,5.125
+ships,8,15.0,2,10000.0,0.0,certain,time buckets,200,24081,4549,112275,48.653
+ships,8,15.0,2,10000.0,0.0,certain,scan,200,24081,224600,112275,434.472
+ships,8,15.0,2,10000.0,0.0,possible,rectangle,200,119907,4183,112275,12.663
+ships,8,15.0,2,10000.0,0.0,possible,"rectangle, best path",200,119907,4395,112275,14.587
+ships,8,15.0,2,10000.0,0.0,possible,"shortest side, weighted",200,119907,4530,112275,12.936
+ships,8,15.0,2,10000.0,0.0,possible,core,200,119907,4293,112275,12.243
+ships,8,15.0,2,10000.0,0.0,possible,"core, weighted",200,119907,4345,112275,12.2
+ships,8,15.0,2,10000.0,0.0,possible,time buckets,200,119907,12859,112275,768.91
+ships,8,15.0,2,10000.0,0.0,possible,scan,200,119907,224600,112275,425.844
+ships,8,15.0,2,20000.0,0.0,certain,rectangle,200,68365,4828,112275,15.983
+ships,8,15.0,2,20000.0,0.0,certain,"rectangle, best path",200,68365,4915,112275,16.023
+ships,8,15.0,2,20000.0,0.0,certain,"shortest side, weighted",200,68365,4451,112275,13.92
+ships,8,15.0,2,20000.0,0.0,certain,core,200,68365,3573,112275,12.101
+ships,8,15.0,2,20000.0,0.0,certain,"core, weighted",200,68365,2591,112275,8.618
+ships,8,15.0,2,20000.0,0.0,certain,time buckets,200,68365,6201,112275,155.829
+ships,8,15.0,2,20000.0,0.0,certain,scan,200,68365,224600,112275,548.574
+ships,8,15.0,2,20000.0,0.0,possible,rectangle,200,165910,4828,112275,14.648
+ships,8,15.0,2,20000.0,0.0,possible,"rectangle, best path",200,165910,4915,112275,15.041
+ships,8,15.0,2,20000.0,0.0,possible,"shortest side, weighted",200,165910,5045,112275,15.168
+ships,8,15.0,2,20000.0,0.0,possible,core,200,165910,4841,112275,15.829
+ships,8,15.0,2,20000.0,0.0,possible,"core, weighted",200,165910,4888,112275,14.922
+ships,8,15.0,2,20000.0,0.0,possible,time buckets,200,165910,13049,112275,885.764
+ships,8,15.0,2,20000.0,0.0,possible,scan,200,165910,224600,112275,519.62
+ships,8,15.0,2,50000.0,0.0,certain,rectangle,200,198013,6890,112275,19.337
+ships,8,15.0,2,50000.0,0.0,certain,"rectangle, best path",200,198013,7066,112275,21.269
+ships,8,15.0,2,50000.0,0.0,certain,"shortest side, weighted",200,198013,6623,112275,20.526
+ships,8,15.0,2,50000.0,0.0,certain,core,200,198013,5665,112275,17.438
+ships,8,15.0,2,50000.0,0.0,certain,"core, weighted",200,198013,4872,112275,15.169
+ships,8,15.0,2,50000.0,0.0,certain,time buckets,200,198013,9877,112275,574.409
+ships,8,15.0,2,50000.0,0.0,certain,scan,200,198013,224600,112275,440.984
+ships,8,15.0,2,50000.0,0.0,possible,rectangle,200,298176,6890,112275,18.891
+ships,8,15.0,2,50000.0,0.0,possible,"rectangle, best path",200,298176,7066,112275,19.793
+ships,8,15.0,2,50000.0,0.0,possible,"shortest side, weighted",200,298176,7212,112275,22.011
+ships,8,15.0,2,50000.0,0.0,possible,core,200,298176,6955,112275,19.91
+ships,8,15.0,2,50000.0,0.0,possible,"core, weighted",200,298176,7047,112275,19.899
+ships,8,15.0,2,50000.0,0.0,possible,time buckets,200,298176,15387,112275,1087.425
+ships,8,15.0,2,50000.0,0.0,possible,scan,200,298176,224600,112275,432.317
+ships,8,15.0,3,1000.0,0.0,certain,rectangle,200,752,3098,112508,8.403
+ships,8,15.0,3,1000.0,0.0,certain,"rectangle, best path",200,752,3204,112508,8.714
+ships,8,15.0,3,1000.0,0.0,certain,"shortest side, weighted",200,752,1434,112508,4.171
+ships,8,15.0,3,1000.0,0.0,certain,core,200,752,1575,112508,4.632
+ships,8,15.0,3,1000.0,0.0,certain,"core, weighted",200,752,778,112508,2.289
+ships,8,15.0,3,1000.0,0.0,certain,time buckets,200,752,1252,112508,5.737
+ships,8,15.0,3,1000.0,0.0,certain,scan,200,752,225200,112508,488.287
+ships,8,15.0,3,1000.0,0.0,possible,rectangle,200,60895,3098,112508,9.153
+ships,8,15.0,3,1000.0,0.0,possible,"rectangle, best path",200,60895,3204,112508,9.89
+ships,8,15.0,3,1000.0,0.0,possible,"shortest side, weighted",200,60895,3438,112508,10.594
+ships,8,15.0,3,1000.0,0.0,possible,core,200,60895,3222,112508,10.59
+ships,8,15.0,3,1000.0,0.0,possible,"core, weighted",200,60895,3177,112508,9.564
+ships,8,15.0,3,1000.0,0.0,possible,time buckets,200,60895,11198,112508,687.913
+ships,8,15.0,3,1000.0,0.0,possible,scan,200,60895,225200,112508,459.161
+ships,8,15.0,3,2000.0,0.0,certain,rectangle,200,2111,3361,112508,9.176
+ships,8,15.0,3,2000.0,0.0,certain,"rectangle, best path",200,2111,3430,112508,9.196
+ships,8,15.0,3,2000.0,0.0,certain,"shortest side, weighted",200,2111,1643,112508,4.727
+ships,8,15.0,3,2000.0,0.0,certain,core,200,2111,1750,112508,5.162
+ships,8,15.0,3,2000.0,0.0,certain,"core, weighted",200,2111,835,112508,2.537
+ships,8,15.0,3,2000.0,0.0,certain,time buckets,200,2111,1826,112508,8.112
+ships,8,15.0,3,2000.0,0.0,certain,scan,200,2111,225200,112508,429.503
+ships,8,15.0,3,2000.0,0.0,possible,rectangle,200,68922,3361,112508,10.027
+ships,8,15.0,3,2000.0,0.0,possible,"rectangle, best path",200,68922,3430,112508,10.271
+ships,8,15.0,3,2000.0,0.0,possible,"shortest side, weighted",200,68922,3697,112508,11.989
+ships,8,15.0,3,2000.0,0.0,possible,core,200,68922,3419,112508,10.262
+ships,8,15.0,3,2000.0,0.0,possible,"core, weighted",200,68922,3470,112508,10.071
+ships,8,15.0,3,2000.0,0.0,possible,time buckets,200,68922,11924,112508,658.207
+ships,8,15.0,3,2000.0,0.0,possible,scan,200,68922,225200,112508,481.091
+ships,8,15.0,3,5000.0,0.0,certain,rectangle,200,8019,3737,112508,10.48
+ships,8,15.0,3,5000.0,0.0,certain,"rectangle, best path",200,8019,3916,112508,11.044
+ships,8,15.0,3,5000.0,0.0,certain,"shortest side, weighted",200,8019,2406,112508,6.979
+ships,8,15.0,3,5000.0,0.0,certain,core,200,8019,2168,112508,6.516
+ships,8,15.0,3,5000.0,0.0,certain,"core, weighted",200,8019,1124,112508,3.567
+ships,8,15.0,3,5000.0,0.0,certain,time buckets,200,8019,2819,112508,16.691
+ships,8,15.0,3,5000.0,0.0,certain,scan,200,8019,225200,112508,443.577
+ships,8,15.0,3,5000.0,0.0,possible,rectangle,200,96295,3737,112508,12.904
+ships,8,15.0,3,5000.0,0.0,possible,"rectangle, best path",200,96295,3916,112508,12.571
+ships,8,15.0,3,5000.0,0.0,possible,"shortest side, weighted",200,96295,4144,112508,13.46
+ships,8,15.0,3,5000.0,0.0,possible,core,200,96295,3873,112508,12.474
+ships,8,15.0,3,5000.0,0.0,possible,"core, weighted",200,96295,3879,112508,12.301
+ships,8,15.0,3,5000.0,0.0,possible,time buckets,200,96295,12019,112508,703.307
+ships,8,15.0,3,5000.0,0.0,possible,scan,200,96295,225200,112508,449.287
+ships,8,15.0,3,10000.0,0.0,certain,rectangle,200,21996,3869,112508,11.497
+ships,8,15.0,3,10000.0,0.0,certain,"rectangle, best path",200,21996,4001,112508,12.561
+ships,8,15.0,3,10000.0,0.0,certain,"shortest side, weighted",200,21996,3388,112508,10.775
+ships,8,15.0,3,10000.0,0.0,certain,core,200,21996,2572,112508,8.313
+ships,8,15.0,3,10000.0,0.0,certain,"core, weighted",200,21996,1558,112508,5.369
+ships,8,15.0,3,10000.0,0.0,certain,time buckets,200,21996,4339,112508,46.217
+ships,8,15.0,3,10000.0,0.0,certain,scan,200,21996,225200,112508,462.133
+ships,8,15.0,3,10000.0,0.0,possible,rectangle,200,111101,3869,112508,12.319
+ships,8,15.0,3,10000.0,0.0,possible,"rectangle, best path",200,111101,4001,112508,13.335
+ships,8,15.0,3,10000.0,0.0,possible,"shortest side, weighted",200,111101,4147,112508,13.569
+ships,8,15.0,3,10000.0,0.0,possible,core,200,111101,3989,112508,14.482
+ships,8,15.0,3,10000.0,0.0,possible,"core, weighted",200,111101,3986,112508,12.453
+ships,8,15.0,3,10000.0,0.0,possible,time buckets,200,111101,12031,112508,804.205
+ships,8,15.0,3,10000.0,0.0,possible,scan,200,111101,225200,112508,507.529
+ships,8,15.0,3,20000.0,0.0,certain,rectangle,200,57302,4425,112508,13.51
+ships,8,15.0,3,20000.0,0.0,certain,"rectangle, best path",200,57302,4538,112508,13.485
+ships,8,15.0,3,20000.0,0.0,certain,"shortest side, weighted",200,57302,4093,112508,12.913
+ships,8,15.0,3,20000.0,0.0,certain,core,200,57302,3276,112508,10.911
+ships,8,15.0,3,20000.0,0.0,certain,"core, weighted",200,57302,2335,112508,7.777
+ships,8,15.0,3,20000.0,0.0,certain,time buckets,200,57302,5881,112508,130.07
+ships,8,15.0,3,20000.0,0.0,certain,scan,200,57302,225200,112508,435.749
+ships,8,15.0,3,20000.0,0.0,possible,rectangle,200,148565,4425,112508,12.993
+ships,8,15.0,3,20000.0,0.0,possible,"rectangle, best path",200,148565,4538,112508,14.017
+ships,8,15.0,3,20000.0,0.0,possible,"shortest side, weighted",200,148565,4712,112508,13.681
+ships,8,15.0,3,20000.0,0.0,possible,core,200,148565,4557,112508,13.317
+ships,8,15.0,3,20000.0,0.0,possible,"core, weighted",200,148565,4528,112508,13.646
+ships,8,15.0,3,20000.0,0.0,possible,time buckets,200,148565,12429,112508,915.259
+ships,8,15.0,3,20000.0,0.0,possible,scan,200,148565,225200,112508,432.508
+ships,8,15.0,3,50000.0,0.0,certain,rectangle,200,181726,6616,112508,17.771
+ships,8,15.0,3,50000.0,0.0,certain,"rectangle, best path",200,181726,6898,112508,18.954
+ships,8,15.0,3,50000.0,0.0,certain,"shortest side, weighted",200,181726,6449,112508,18.385
+ships,8,15.0,3,50000.0,0.0,certain,core,200,181726,5436,112508,15.799
+ships,8,15.0,3,50000.0,0.0,certain,"core, weighted",200,181726,4554,112508,13.783
+ships,8,15.0,3,50000.0,0.0,certain,time buckets,200,181726,9394,112508,553.186
+ships,8,15.0,3,50000.0,0.0,certain,scan,200,181726,225200,112508,429.632
+ships,8,15.0,3,50000.0,0.0,possible,rectangle,200,278504,6616,112508,18.265
+ships,8,15.0,3,50000.0,0.0,possible,"rectangle, best path",200,278504,6898,112508,18.733
+ships,8,15.0,3,50000.0,0.0,possible,"shortest side, weighted",200,278504,7072,112508,19.388
+ships,8,15.0,3,50000.0,0.0,possible,core,200,278504,6840,112508,18.445
+ships,8,15.0,3,50000.0,0.0,possible,"core, weighted",200,278504,6823,112508,18.131
+ships,8,15.0,3,50000.0,0.0,possible,time buckets,200,278504,15181,112508,1221.451
+ships,8,15.0,3,50000.0,0.0,possible,scan,200,278504,225200,112508,442.396
+ships,8,15.0,4,1000.0,0.0,certain,rectangle,200,904,3184,112748,8.386
+ships,8,15.0,4,1000.0,0.0,certain,"rectangle, best path",200,904,3277,112748,8.931
+ships,8,15.0,4,1000.0,0.0,certain,"shortest side, weighted",200,904,1507,112748,4.132
+ships,8,15.0,4,1000.0,0.0,certain,core,200,904,2343,112748,5.46
+ships,8,15.0,4,1000.0,0.0,certain,"core, weighted",200,904,1218,112748,2.589
+ships,8,15.0,4,1000.0,0.0,certain,time buckets,200,904,1716,112748,4.249
+ships,8,15.0,4,1000.0,0.0,certain,scan,200,904,225600,112748,441.232
+ships,8,15.0,4,1000.0,0.0,possible,rectangle,200,62227,3184,112748,9.699
+ships,8,15.0,4,1000.0,0.0,possible,"rectangle, best path",200,62227,3277,112748,9.754
+ships,8,15.0,4,1000.0,0.0,possible,"shortest side, weighted",200,62227,3519,112748,10.708
+ships,8,15.0,4,1000.0,0.0,possible,core,200,62227,4035,112748,11.179
+ships,8,15.0,4,1000.0,0.0,possible,"core, weighted",200,62227,3822,112748,10.763
+ships,8,15.0,4,1000.0,0.0,possible,time buckets,200,62227,10941,112748,681.058
+ships,8,15.0,4,1000.0,0.0,possible,scan,200,62227,225600,112748,476.547
+ships,8,15.0,4,2000.0,0.0,certain,rectangle,200,2055,2901,112748,8.253
+ships,8,15.0,4,2000.0,0.0,certain,"rectangle, best path",200,2055,2990,112748,8.077
+ships,8,15.0,4,2000.0,0.0,certain,"shortest side, weighted",200,2055,1555,112748,4.326
+ships,8,15.0,4,2000.0,0.0,certain,core,200,2055,2325,112748,5.71
+ships,8,15.0,4,2000.0,0.0,certain,"core, weighted",200,2055,1288,112748,2.921
+ships,8,15.0,4,2000.0,0.0,certain,time buckets,200,2055,1985,112748,6.099
+ships,8,15.0,4,2000.0,0.0,certain,scan,200,2055,225600,112748,420.201
+ships,8,15.0,4,2000.0,0.0,possible,rectangle,200,57918,2901,112748,8.937
+ships,8,15.0,4,2000.0,0.0,possible,"rectangle, best path",200,57918,2990,112748,10.315
+ships,8,15.0,4,2000.0,0.0,possible,"shortest side, weighted",200,57918,3204,112748,10.173
+ships,8,15.0,4,2000.0,0.0,possible,core,200,57918,3756,112748,10.224
+ships,8,15.0,4,2000.0,0.0,possible,"core, weighted",200,57918,3597,112748,9.511
+ships,8,15.0,4,2000.0,0.0,possible,time buckets,200,57918,10619,112748,604.697
+ships,8,15.0,4,2000.0,0.0,possible,scan,200,57918,225600,112748,429.246
+ships,8,15.0,4,5000.0,0.0,certain,rectangle,200,7646,3787,112748,10.005
+ships,8,15.0,4,5000.0,0.0,certain,"rectangle, best path",200,7646,3831,112748,11.299
+ships,8,15.0,4,5000.0,0.0,certain,"shortest side, weighted",200,7646,2416,112748,6.833
+ships,8,15.0,4,5000.0,0.0,certain,core,200,7646,3006,112748,7.934
+ships,8,15.0,4,5000.0,0.0,certain,"core, weighted",200,7646,1690,112748,4.445
+ships,8,15.0,4,5000.0,0.0,certain,time buckets,200,7646,3002,112748,15.558
+ships,8,15.0,4,5000.0,0.0,certain,scan,200,7646,225600,112748,459.494
+ships,8,15.0,4,5000.0,0.0,possible,rectangle,200,96331,3787,112748,11.481
+ships,8,15.0,4,5000.0,0.0,possible,"rectangle, best path",200,96331,3831,112748,11.402
+ships,8,15.0,4,5000.0,0.0,possible,"shortest side, weighted",200,96331,4067,112748,12.507
+ships,8,15.0,4,5000.0,0.0,possible,core,200,96331,4654,112748,12.642
+ships,8,15.0,4,5000.0,0.0,possible,"core, weighted",200,96331,4469,112748,11.827
+ships,8,15.0,4,5000.0,0.0,possible,time buckets,200,96331,11721,112748,692.189
+ships,8,15.0,4,5000.0,0.0,possible,scan,200,96331,225600,112748,428.456
+ships,8,15.0,4,10000.0,0.0,certain,rectangle,200,17702,3687,112748,11.832
+ships,8,15.0,4,10000.0,0.0,certain,"rectangle, best path",200,17702,3887,112748,10.617
+ships,8,15.0,4,10000.0,0.0,certain,"shortest side, weighted",200,17702,3241,112748,9.21
+ships,8,15.0,4,10000.0,0.0,certain,core,200,17702,3159,112748,8.187
+ships,8,15.0,4,10000.0,0.0,certain,"core, weighted",200,17702,1914,112748,5.363
+ships,8,15.0,4,10000.0,0.0,certain,time buckets,200,17702,4211,112748,35.205
+ships,8,15.0,4,10000.0,0.0,certain,scan,200,17702,225600,112748,421.515
+ships,8,15.0,4,10000.0,0.0,possible,rectangle,200,101009,3687,112748,11.803
+ships,8,15.0,4,10000.0,0.0,possible,"rectangle, best path",200,101009,3887,112748,11.371
+ships,8,15.0,4,10000.0,0.0,possible,"shortest side, weighted",200,101009,4033,112748,11.725
+ships,8,15.0,4,10000.0,0.0,possible,core,200,101009,4652,112748,12.338
+ships,8,15.0,4,10000.0,0.0,possible,"core, weighted",200,101009,4383,112748,11.831
+ships,8,15.0,4,10000.0,0.0,possible,time buckets,200,101009,11541,112748,676.971
+ships,8,15.0,4,10000.0,0.0,possible,scan,200,101009,225600,112748,443.745
+ships,8,15.0,4,20000.0,0.0,certain,rectangle,200,55008,4607,112748,13.151
+ships,8,15.0,4,20000.0,0.0,certain,"rectangle, best path",200,55008,4781,112748,13.72
+ships,8,15.0,4,20000.0,0.0,certain,"shortest side, weighted",200,55008,4346,112748,12.788
+ships,8,15.0,4,20000.0,0.0,certain,core,200,55008,4030,112748,10.946
+ships,8,15.0,4,20000.0,0.0,certain,"core, weighted",200,55008,2859,112748,8.471
+ships,8,15.0,4,20000.0,0.0,certain,time buckets,200,55008,5676,112748,124.547
+ships,8,15.0,4,20000.0,0.0,certain,scan,200,55008,225600,112748,501.622
+ships,8,15.0,4,20000.0,0.0,possible,rectangle,200,153395,4607,112748,13.685
+ships,8,15.0,4,20000.0,0.0,possible,"rectangle, best path",200,153395,4781,112748,13.468
+ships,8,15.0,4,20000.0,0.0,possible,"shortest side, weighted",200,153395,4979,112748,14.577
+ships,8,15.0,4,20000.0,0.0,possible,core,200,153395,5544,112748,14.711
+ships,8,15.0,4,20000.0,0.0,possible,"core, weighted",200,153395,5429,112748,13.984
+ships,8,15.0,4,20000.0,0.0,possible,time buckets,200,153395,12597,112748,928.318
+ships,8,15.0,4,20000.0,0.0,possible,scan,200,153395,225600,112748,466.226
+ships,8,15.0,4,50000.0,0.0,certain,rectangle,200,158087,6203,112748,16.575
+ships,8,15.0,4,50000.0,0.0,certain,"rectangle, best path",200,158087,6440,112748,17.804
+ships,8,15.0,4,50000.0,0.0,certain,"shortest side, weighted",200,158087,6062,112748,16.294
+ships,8,15.0,4,50000.0,0.0,certain,core,200,158087,5943,112748,16.319
+ships,8,15.0,4,50000.0,0.0,certain,"core, weighted",200,158087,4735,112748,13.332
+ships,8,15.0,4,50000.0,0.0,certain,time buckets,200,158087,8722,112748,487.95
+ships,8,15.0,4,50000.0,0.0,certain,scan,200,158087,225600,112748,476.577
+ships,8,15.0,4,50000.0,0.0,possible,rectangle,200,251693,6203,112748,18.191
+ships,8,15.0,4,50000.0,0.0,possible,"rectangle, best path",200,251693,6440,112748,19.52
+ships,8,15.0,4,50000.0,0.0,possible,"shortest side, weighted",200,251693,6603,112748,18.046
+ships,8,15.0,4,50000.0,0.0,possible,core,200,251693,7353,112748,19.645
+ships,8,15.0,4,50000.0,0.0,possible,"core, weighted",200,251693,6922,112748,17.736
+ships,8,15.0,4,50000.0,0.0,possible,time buckets,200,251693,14445,112748,964.681
+ships,8,15.0,4,50000.0,0.0,possible,scan,200,251693,225600,112748,426.436
+ships,2,15.0,1,1000.0,0.0,certain,rectangle,200,186,1367,24162,2.723
+ships,2,15.0,1,1000.0,0.0,certain,"rectangle, best path",200,186,1312,24162,2.643
+ships,2,15.0,1,1000.0,0.0,certain,"shortest side, weighted",200,186,964,24162,2.041
+ships,2,15.0,1,1000.0,0.0,certain,core,200,186,992,24162,1.995
+ships,2,15.0,1,1000.0,0.0,certain,"core, weighted",200,186,707,24162,1.347
+ships,2,15.0,1,1000.0,0.0,certain,time buckets,200,186,1527,24162,2.291
+ships,2,15.0,1,1000.0,0.0,certain,scan,200,186,48400,24162,76.547
+ships,2,15.0,1,1000.0,0.0,possible,rectangle,200,14617,1367,24162,3.571
+ships,2,15.0,1,1000.0,0.0,possible,"rectangle, best path",200,14617,1312,24162,3.366
+ships,2,15.0,1,1000.0,0.0,possible,"shortest side, weighted",200,14617,1396,24162,3.436
+ships,2,15.0,1,1000.0,0.0,possible,core,200,14617,1383,24162,3.452
+ships,2,15.0,1,1000.0,0.0,possible,"core, weighted",200,14617,1407,24162,3.376
+ships,2,15.0,1,1000.0,0.0,possible,time buckets,200,14617,5426,24162,168.692
+ships,2,15.0,1,1000.0,0.0,possible,scan,200,14617,48400,24162,80.866
+ships,2,15.0,1,2000.0,0.0,certain,rectangle,200,532,1391,24162,3.219
+ships,2,15.0,1,2000.0,0.0,certain,"rectangle, best path",200,532,1361,24162,3.11
+ships,2,15.0,1,2000.0,0.0,certain,"shortest side, weighted",200,532,1107,24162,2.475
+ships,2,15.0,1,2000.0,0.0,certain,core,200,532,1039,24162,2.299
+ships,2,15.0,1,2000.0,0.0,certain,"core, weighted",200,532,719,24162,1.366
+ships,2,15.0,1,2000.0,0.0,certain,time buckets,200,532,1684,24162,3.011
+ships,2,15.0,1,2000.0,0.0,certain,scan,200,532,48400,24162,76.805
+ships,2,15.0,1,2000.0,0.0,possible,rectangle,200,18236,1391,24162,3.496
+ships,2,15.0,1,2000.0,0.0,possible,"rectangle, best path",200,18236,1361,24162,3.565
+ships,2,15.0,1,2000.0,0.0,possible,"shortest side, weighted",200,18236,1450,24162,3.592
+ships,2,15.0,1,2000.0,0.0,possible,core,200,18236,1455,24162,3.518
+ships,2,15.0,1,2000.0,0.0,possible,"core, weighted",200,18236,1429,24162,3.324
+ships,2,15.0,1,2000.0,0.0,possible,time buckets,200,18236,5318,24162,165.035
+ships,2,15.0,1,2000.0,0.0,possible,scan,200,18236,48400,24162,81.178
+ships,2,15.0,1,5000.0,0.0,certain,rectangle,200,2106,1593,24162,3.301
+ships,2,15.0,1,5000.0,0.0,certain,"rectangle, best path",200,2106,1590,24162,3.403
+ships,2,15.0,1,5000.0,0.0,certain,"shortest side, weighted",200,2106,1400,24162,3.186
+ships,2,15.0,1,5000.0,0.0,certain,core,200,2106,1204,24162,2.718
+ships,2,15.0,1,5000.0,0.0,certain,"core, weighted",200,2106,829,24162,1.791
+ships,2,15.0,1,5000.0,0.0,certain,time buckets,200,2106,2222,24162,6.815
+ships,2,15.0,1,5000.0,0.0,certain,scan,200,2106,48400,24162,79.565
+ships,2,15.0,1,5000.0,0.0,possible,rectangle,200,28073,1593,24162,4.106
+ships,2,15.0,1,5000.0,0.0,possible,"rectangle, best path",200,28073,1590,24162,4.014
+ships,2,15.0,1,5000.0,0.0,possible,"shortest side, weighted",200,28073,1722,24162,4.111
+ships,2,15.0,1,5000.0,0.0,possible,core,200,28073,1658,24162,4.214
+ships,2,15.0,1,5000.0,0.0,possible,"core, weighted",200,28073,1704,24162,4.026
+ships,2,15.0,1,5000.0,0.0,possible,time buckets,200,28073,5720,24162,190.642
+ships,2,15.0,1,5000.0,0.0,possible,scan,200,28073,48400,24162,82.006
+ships,2,15.0,1,10000.0,0.0,certain,rectangle,200,6304,1543,24162,3.442
+ships,2,15.0,1,10000.0,0.0,certain,"rectangle, best path",200,6304,1586,24162,3.653
+ships,2,15.0,1,10000.0,0.0,certain,"shortest side, weighted",200,6304,1564,24162,3.855
+ships,2,15.0,1,10000.0,0.0,certain,core,200,6304,1290,24162,3.104
+ships,2,15.0,1,10000.0,0.0,certain,"core, weighted",200,6304,973,24162,2.332
+ships,2,15.0,1,10000.0,0.0,certain,time buckets,200,6304,3043,24162,16.845
+ships,2,15.0,1,10000.0,0.0,certain,scan,200,6304,48400,24162,79.207
+ships,2,15.0,1,10000.0,0.0,possible,rectangle,200,31515,1543,24162,3.866
+ships,2,15.0,1,10000.0,0.0,possible,"rectangle, best path",200,31515,1586,24162,4.1
+ships,2,15.0,1,10000.0,0.0,possible,"shortest side, weighted",200,31515,1665,24162,3.865
+ships,2,15.0,1,10000.0,0.0,possible,core,200,31515,1641,24162,3.863
+ships,2,15.0,1,10000.0,0.0,possible,"core, weighted",200,31515,1664,24162,3.894
+ships,2,15.0,1,10000.0,0.0,possible,time buckets,200,31515,5738,24162,188.919
+ships,2,15.0,1,10000.0,0.0,possible,scan,200,31515,48400,24162,81.539
+ships,2,15.0,1,20000.0,0.0,certain,rectangle,200,14950,1774,24162,4.239
+ships,2,15.0,1,20000.0,0.0,certain,"rectangle, best path",200,14950,1778,24162,4.283
+ships,2,15.0,1,20000.0,0.0,certain,"shortest side, weighted",200,14950,1802,24162,4.404
+ships,2,15.0,1,20000.0,0.0,certain,core,200,14950,1488,24162,3.578
+ships,2,15.0,1,20000.0,0.0,certain,"core, weighted",200,14950,1212,24162,3.048
+ships,2,15.0,1,20000.0,0.0,certain,time buckets,200,14950,3658,24162,50.747
+ships,2,15.0,1,20000.0,0.0,certain,scan,200,14950,48400,24162,80.243
+ships,2,15.0,1,20000.0,0.0,possible,rectangle,200,41450,1774,24162,4.546
+ships,2,15.0,1,20000.0,0.0,possible,"rectangle, best path",200,41450,1778,24162,4.444
+ships,2,15.0,1,20000.0,0.0,possible,"shortest side, weighted",200,41450,1866,24162,4.498
+ships,2,15.0,1,20000.0,0.0,possible,core,200,41450,1824,24162,4.396
+ships,2,15.0,1,20000.0,0.0,possible,"core, weighted",200,41450,1863,24162,4.264
+ships,2,15.0,1,20000.0,0.0,possible,time buckets,200,41450,5884,24162,201.427
+ships,2,15.0,1,20000.0,0.0,possible,scan,200,41450,48400,24162,81.928
+ships,2,15.0,1,50000.0,0.0,certain,rectangle,200,45036,2202,24162,5.43
+ships,2,15.0,1,50000.0,0.0,certain,"rectangle, best path",200,45036,2199,24162,5.811
+ships,2,15.0,1,50000.0,0.0,certain,"shortest side, weighted",200,45036,2256,24162,5.785
+ships,2,15.0,1,50000.0,0.0,certain,core,200,45036,1944,24162,5.019
+ships,2,15.0,1,50000.0,0.0,certain,"core, weighted",200,45036,1721,24162,4.357
+ships,2,15.0,1,50000.0,0.0,certain,time buckets,200,45036,4857,24162,166.835
+ships,2,15.0,1,50000.0,0.0,certain,scan,200,45036,48400,24162,80.468
+ships,2,15.0,1,50000.0,0.0,possible,rectangle,200,69906,2202,24162,5.594
+ships,2,15.0,1,50000.0,0.0,possible,"rectangle, best path",200,69906,2199,24162,5.861
+ships,2,15.0,1,50000.0,0.0,possible,"shortest side, weighted",200,69906,2329,24162,5.836
+ships,2,15.0,1,50000.0,0.0,possible,core,200,69906,2228,24162,5.445
+ships,2,15.0,1,50000.0,0.0,possible,"core, weighted",200,69906,2283,24162,5.572
+ships,2,15.0,1,50000.0,0.0,possible,time buckets,200,69906,6364,24162,205.122
+ships,2,15.0,1,50000.0,0.0,possible,scan,200,69906,48400,24162,82.704
+ships,2,15.0,2,1000.0,0.0,certain,rectangle,200,337,1409,24171,3.396
+ships,2,15.0,2,1000.0,0.0,certain,"rectangle, best path",200,337,1474,24171,4.16
+ships,2,15.0,2,1000.0,0.0,certain,"shortest side, weighted",200,337,992,24171,2.271
+ships,2,15.0,2,1000.0,0.0,certain,core,200,337,976,24171,2.561
+ships,2,15.0,2,1000.0,0.0,certain,"core, weighted",200,337,729,24171,1.895
+ships,2,15.0,2,1000.0,0.0,certain,time buckets,200,337,1418,24171,4.371
+ships,2,15.0,2,1000.0,0.0,certain,scan,200,337,48400,24171,85.814
+ships,2,15.0,2,1000.0,0.0,possible,rectangle,200,19101,1409,24171,3.599
+ships,2,15.0,2,1000.0,0.0,possible,"rectangle, best path",200,19101,1474,24171,4.292
+ships,2,15.0,2,1000.0,0.0,possible,"shortest side, weighted",200,19101,1499,24171,4.199
+ships,2,15.0,2,1000.0,0.0,possible,core,200,19101,1484,24171,4.197
+ships,2,15.0,2,1000.0,0.0,possible,"core, weighted",200,19101,1510,24171,3.824
+ships,2,15.0,2,1000.0,0.0,possible,time buckets,200,19101,5455,24171,191.91
+ships,2,15.0,2,1000.0,0.0,possible,scan,200,19101,48400,24171,82.178
+ships,2,15.0,2,2000.0,0.0,certain,rectangle,200,510,1469,24171,3.519
+ships,2,15.0,2,2000.0,0.0,certain,"rectangle, best path",200,510,1487,24171,3.236
+ships,2,15.0,2,2000.0,0.0,certain,"shortest side, weighted",200,510,1099,24171,2.411
+ships,2,15.0,2,2000.0,0.0,certain,core,200,510,1035,24171,2.449
+ships,2,15.0,2,2000.0,0.0,certain,"core, weighted",200,510,750,24171,1.513
+ships,2,15.0,2,2000.0,0.0,certain,time buckets,200,510,1466,24171,4.56
+ships,2,15.0,2,2000.0,0.0,certain,scan,200,510,48400,24171,78.342
+ships,2,15.0,2,2000.0,0.0,possible,rectangle,200,18386,1469,24171,3.71
+ships,2,15.0,2,2000.0,0.0,possible,"rectangle, best path",200,18386,1487,24171,3.795
+ships,2,15.0,2,2000.0,0.0,possible,"shortest side, weighted",200,18386,1576,24171,4.046
+ships,2,15.0,2,2000.0,0.0,possible,core,200,18386,1510,24171,3.683
+ships,2,15.0,2,2000.0,0.0,possible,"core, weighted",200,18386,1543,24171,3.679
+ships,2,15.0,2,2000.0,0.0,possible,time buckets,200,18386,5571,24171,186.347
+ships,2,15.0,2,2000.0,0.0,possible,scan,200,18386,48400,24171,81.867
+ships,2,15.0,2,5000.0,0.0,certain,rectangle,200,2195,1551,24171,3.956
+ships,2,15.0,2,5000.0,0.0,certain,"rectangle, best path",200,2195,1560,24171,3.866
+ships,2,15.0,2,5000.0,0.0,certain,"shortest side, weighted",200,2195,1271,24171,3.131
+ships,2,15.0,2,5000.0,0.0,certain,core,200,2195,1164,24171,2.811
+ships,2,15.0,2,5000.0,0.0,certain,"core, weighted",200,2195,854,24171,1.886
+ships,2,15.0,2,5000.0,0.0,certain,time buckets,200,2195,2305,24171,11.355
+ships,2,15.0,2,5000.0,0.0,certain,scan,200,2195,48400,24171,80.143
+ships,2,15.0,2,5000.0,0.0,possible,rectangle,200,25521,1551,24171,3.925
+ships,2,15.0,2,5000.0,0.0,possible,"rectangle, best path",200,25521,1560,24171,3.824
+ships,2,15.0,2,5000.0,0.0,possible,"shortest side, weighted",200,25521,1604,24171,4.067
+ships,2,15.0,2,5000.0,0.0,possible,core,200,25521,1595,24171,4.066
+ships,2,15.0,2,5000.0,0.0,possible,"core, weighted",200,25521,1627,24171,3.895
+ships,2,15.0,2,5000.0,0.0,possible,time buckets,200,25521,5557,24171,205.022
+ships,2,15.0,2,5000.0,0.0,possible,scan,200,25521,48400,24171,89.201
+ships,2,15.0,2,10000.0,0.0,certain,rectangle,200,5198,1569,24171,4.192
+ships,2,15.0,2,10000.0,0.0,certain,"rectangle, best path",200,5198,1599,24171,4.162
+ships,2,15.0,2,10000.0,0.0,certain,"shortest side, weighted",200,5198,1508,24171,4.95
+ships,2,15.0,2,10000.0,0.0,certain,core,200,5198,1265,24171,3.645
+ships,2,15.0,2,10000.0,0.0,certain,"core, weighted",200,5198,954,24171,2.532
+ships,2,15.0,2,10000.0,0.0,certain,time buckets,200,5198,2909,24171,21.232
+ships,2,15.0,2,10000.0,0.0,certain,scan,200,5198,48400,24171,88.786
+ships,2,15.0,2,10000.0,0.0,possible,rectangle,200,28131,1569,24171,4.402
+ships,2,15.0,2,10000.0,0.0,possible,"rectangle, best path",200,28131,1599,24171,4.407
+ships,2,15.0,2,10000.0,0.0,possible,"shortest side, weighted",200,28131,1631,24171,4.629
+ships,2,15.0,2,10000.0,0.0,possible,core,200,28131,1621,24171,4.272
+ships,2,15.0,2,10000.0,0.0,possible,"core, weighted",200,28131,1614,24171,4.54
+ships,2,15.0,2,10000.0,0.0,possible,time buckets,200,28131,5646,24171,222.232
+ships,2,15.0,2,10000.0,0.0,possible,scan,200,28131,48400,24171,84.556
+ships,2,15.0,2,20000.0,0.0,certain,rectangle,200,17076,1752,24171,4.688
+ships,2,15.0,2,20000.0,0.0,certain,"rectangle, best path",200,17076,1768,24171,4.389
+ships,2,15.0,2,20000.0,0.0,certain,"shortest side, weighted",200,17076,1782,24171,4.994
+ships,2,15.0,2,20000.0,0.0,certain,core,200,17076,1496,24171,3.888
+ships,2,15.0,2,20000.0,0.0,certain,"core, weighted",200,17076,1231,24171,3.287
+ships,2,15.0,2,20000.0,0.0,certain,time buckets,200,17076,3726,24171,63.968
+ships,2,15.0,2,20000.0,0.0,certain,scan,200,17076,48400,24171,83.72
+ships,2,15.0,2,20000.0,0.0,possible,rectangle,200,41170,1752,24171,4.784
+ships,2,15.0,2,20000.0,0.0,possible,"rectangle, best path",200,41170,1768,24171,4.585
+ships,2,15.0,2,20000.0,0.0,possible,"shortest side, weighted",200,41170,1859,24171,4.975
+ships,2,15.0,2,20000.0,0.0,possible,core,200,41170,1772,24171,4.709
+ships,2,15.0,2,20000.0,0.0,possible,"core, weighted",200,41170,1807,24171,5.178
+ships,2,15.0,2,20000.0,0.0,possible,time buckets,200,41170,5743,24171,207.19
+ships,2,15.0,2,20000.0,0.0,possible,scan,200,41170,48400,24171,85.142
+ships,2,15.0,2,50000.0,0.0,certain,rectangle,200,49934,2330,24171,6.715
+ships,2,15.0,2,50000.0,0.0,certain,"rectangle, best path",200,49934,2396,24171,6.556
+ships,2,15.0,2,50000.0,0.0,certain,"shortest side, weighted",200,49934,2364,24171,6.355
+ships,2,15.0,2,50000.0,0.0,certain,core,200,49934,2059,24171,5.446
+ships,2,15.0,2,50000.0,0.0,certain,"core, weighted",200,49934,1838,24171,4.601
+ships,2,15.0,2,50000.0,0.0,certain,time buckets,200,49934,5012,24171,182.508
+ships,2,15.0,2,50000.0,0.0,certain,scan,200,49934,48400,24171,83.301
+ships,2,15.0,2,50000.0,0.0,possible,rectangle,200,76339,2330,24171,6.112
+ships,2,15.0,2,50000.0,0.0,possible,"rectangle, best path",200,76339,2396,24171,6.255
+ships,2,15.0,2,50000.0,0.0,possible,"shortest side, weighted",200,76339,2454,24171,5.835
+ships,2,15.0,2,50000.0,0.0,possible,core,200,76339,2438,24171,5.666
+ships,2,15.0,2,50000.0,0.0,possible,"core, weighted",200,76339,2482,24171,5.28
+ships,2,15.0,2,50000.0,0.0,possible,time buckets,200,76339,6474,24171,218.213
+ships,2,15.0,2,50000.0,0.0,possible,scan,200,76339,48400,24171,85.591
+ships,2,15.0,3,1000.0,0.0,certain,rectangle,200,217,1434,24182,3.174
+ships,2,15.0,3,1000.0,0.0,certain,"rectangle, best path",200,217,1431,24182,3.12
+ships,2,15.0,3,1000.0,0.0,certain,"shortest side, weighted",200,217,1041,24182,2.285
+ships,2,15.0,3,1000.0,0.0,certain,core,200,217,968,24182,2.059
+ships,2,15.0,3,1000.0,0.0,certain,"core, weighted",200,217,760,24182,1.451
+ships,2,15.0,3,1000.0,0.0,certain,time buckets,200,217,1017,24182,2.308
+ships,2,15.0,3,1000.0,0.0,certain,scan,200,217,48400,24182,84.276
+ships,2,15.0,3,1000.0,0.0,possible,rectangle,200,17847,1434,24182,4.308
+ships,2,15.0,3,1000.0,0.0,possible,"rectangle, best path",200,17847,1431,24182,3.82
+ships,2,15.0,3,1000.0,0.0,possible,"shortest side, weighted",200,17847,1508,24182,3.625
+ships,2,15.0,3,1000.0,0.0,possible,core,200,17847,1458,24182,3.664
+ships,2,15.0,3,1000.0,0.0,possible,"core, weighted",200,17847,1454,24182,3.92
+ships,2,15.0,3,1000.0,0.0,possible,time buckets,200,17847,5447,24182,182.613
+ships,2,15.0,3,1000.0,0.0,possible,scan,200,17847,48400,24182,85.277
+ships,2,15.0,3,2000.0,0.0,certain,rectangle,200,675,1490,24182,3.131
+ships,2,15.0,3,2000.0,0.0,certain,"rectangle, best path",200,675,1494,24182,3.341
+ships,2,15.0,3,2000.0,0.0,certain,"shortest side, weighted",200,675,1102,24182,2.396
+ships,2,15.0,3,2000.0,0.0,certain,core,200,675,1022,24182,2.477
+ships,2,15.0,3,2000.0,0.0,certain,"core, weighted",200,675,773,24182,1.74
+ships,2,15.0,3,2000.0,0.0,certain,time buckets,200,675,1475,24182,4.612
+ships,2,15.0,3,2000.0,0.0,certain,scan,200,675,48400,24182,83.49
+ships,2,15.0,3,2000.0,0.0,possible,rectangle,200,19402,1490,24182,4.069
+ships,2,15.0,3,2000.0,0.0,possible,"rectangle, best path",200,19402,1494,24182,4.073
+ships,2,15.0,3,2000.0,0.0,possible,"shortest side, weighted",200,19402,1578,24182,3.829
+ships,2,15.0,3,2000.0,0.0,possible,core,200,19402,1480,24182,3.725
+ships,2,15.0,3,2000.0,0.0,possible,"core, weighted",200,19402,1523,24182,3.972
+ships,2,15.0,3,2000.0,0.0,possible,time buckets,200,19402,5444,24182,184.235
+ships,2,15.0,3,2000.0,0.0,possible,scan,200,19402,48400,24182,83.787
+ships,2,15.0,3,5000.0,0.0,certain,rectangle,200,1971,1565,24182,3.846
+ships,2,15.0,3,5000.0,0.0,certain,"rectangle, best path",200,1971,1589,24182,3.76
+ships,2,15.0,3,5000.0,0.0,certain,"shortest side, weighted",200,1971,1347,24182,3.352
+ships,2,15.0,3,5000.0,0.0,certain,core,200,1971,1170,24182,3.042
+ships,2,15.0,3,5000.0,0.0,certain,"core, weighted",200,1971,853,24182,2.157
+ships,2,15.0,3,5000.0,0.0,certain,time buckets,200,1971,1893,24182,8.174
+ships,2,15.0,3,5000.0,0.0,certain,scan,200,1971,48400,24182,81.108
+ships,2,15.0,3,5000.0,0.0,possible,rectangle,200,24576,1565,24182,3.793
+ships,2,15.0,3,5000.0,0.0,possible,"rectangle, best path",200,24576,1589,24182,3.977
+ships,2,15.0,3,5000.0,0.0,possible,"shortest side, weighted",200,24576,1712,24182,4.181
+ships,2,15.0,3,5000.0,0.0,possible,core,200,24576,1605,24182,3.719
+ships,2,15.0,3,5000.0,0.0,possible,"core, weighted",200,24576,1635,24182,3.75
+ships,2,15.0,3,5000.0,0.0,possible,time buckets,200,24576,5653,24182,186.096
+ships,2,15.0,3,5000.0,0.0,possible,scan,200,24576,48400,24182,81.481
+ships,2,15.0,3,10000.0,0.0,certain,rectangle,200,6175,1687,24182,3.799
+ships,2,15.0,3,10000.0,0.0,certain,"rectangle, best path",200,6175,1715,24182,3.781
+ships,2,15.0,3,10000.0,0.0,certain,"shortest side, weighted",200,6175,1648,24182,3.887
+ships,2,15.0,3,10000.0,0.0,certain,core,200,6175,1308,24182,3.089
+ships,2,15.0,3,10000.0,0.0,certain,"core, weighted",200,6175,1038,24182,2.461
+ships,2,15.0,3,10000.0,0.0,certain,time buckets,200,6175,2800,24182,20.732
+ships,2,15.0,3,10000.0,0.0,certain,scan,200,6175,48400,24182,83.054
+ships,2,15.0,3,10000.0,0.0,possible,rectangle,200,33169,1687,24182,4.4
+ships,2,15.0,3,10000.0,0.0,possible,"rectangle, best path",200,33169,1715,24182,4.389
+ships,2,15.0,3,10000.0,0.0,possible,"shortest side, weighted",200,33169,1758,24182,4.305
+ships,2,15.0,3,10000.0,0.0,possible,core,200,33169,1730,24182,4.363
+ships,2,15.0,3,10000.0,0.0,possible,"core, weighted",200,33169,1750,24182,4.277
+ships,2,15.0,3,10000.0,0.0,possible,time buckets,200,33169,5660,24182,198.881
+ships,2,15.0,3,10000.0,0.0,possible,scan,200,33169,48400,24182,82.187
+ships,2,15.0,3,20000.0,0.0,certain,rectangle,200,12279,1736,24182,4.281
+ships,2,15.0,3,20000.0,0.0,certain,"rectangle, best path",200,12279,1745,24182,4.26
+ships,2,15.0,3,20000.0,0.0,certain,"shortest side, weighted",200,12279,1730,24182,4.436
+ships,2,15.0,3,20000.0,0.0,certain,core,200,12279,1398,24182,3.744
+ships,2,15.0,3,20000.0,0.0,certain,"core, weighted",200,12279,1163,24182,2.982
+ships,2,15.0,3,20000.0,0.0,certain,time buckets,200,12279,3333,24182,58.418
+ships,2,15.0,3,20000.0,0.0,certain,scan,200,12279,48400,24182,80.967
+ships,2,15.0,3,20000.0,0.0,possible,rectangle,200,36498,1736,24182,4.519
+ships,2,15.0,3,20000.0,0.0,possible,"rectangle, best path",200,36498,1745,24182,4.299
+ships,2,15.0,3,20000.0,0.0,possible,"shortest side, weighted",200,36498,1813,24182,4.234
+ships,2,15.0,3,20000.0,0.0,possible,core,200,36498,1748,24182,4.031
+ships,2,15.0,3,20000.0,0.0,possible,"core, weighted",200,36498,1832,24182,3.921
+ships,2,15.0,3,20000.0,0.0,possible,time buckets,200,36498,5717,24182,199.842
+ships,2,15.0,3,20000.0,0.0,possible,scan,200,36498,48400,24182,84.016
+ships,2,15.0,3,50000.0,0.0,certain,rectangle,200,55866,2465,24182,6.28
+ships,2,15.0,3,50000.0,0.0,certain,"rectangle, best path",200,55866,2569,24182,6.165
+ships,2,15.0,3,50000.0,0.0,certain,"shortest side, weighted",200,55866,2552,24182,6.662
+ships,2,15.0,3,50000.0,0.0,certain,core,200,55866,2125,24182,5.487
+ships,2,15.0,3,50000.0,0.0,certain,"core, weighted",200,55866,2034,24182,5.09
+ships,2,15.0,3,50000.0,0.0,certain,time buckets,200,55866,5038,24182,180.17
+ships,2,15.0,3,50000.0,0.0,certain,scan,200,55866,48400,24182,82.764
+ships,2,15.0,3,50000.0,0.0,possible,rectangle,200,83232,2465,24182,6.019
+ships,2,15.0,3,50000.0,0.0,possible,"rectangle, best path",200,83232,2569,24182,6.242
+ships,2,15.0,3,50000.0,0.0,possible,"shortest side, weighted",200,83232,2633,24182,6.579
+ships,2,15.0,3,50000.0,0.0,possible,core,200,83232,2521,24182,6.502
+ships,2,15.0,3,50000.0,0.0,possible,"core, weighted",200,83232,2624,24182,6.097
+ships,2,15.0,3,50000.0,0.0,possible,time buckets,200,83232,6486,24182,222.403
+ships,2,15.0,3,50000.0,0.0,possible,scan,200,83232,48400,24182,84.26
+ships,2,15.0,4,1000.0,0.0,certain,rectangle,200,267,1453,24166,3.133
+ships,2,15.0,4,1000.0,0.0,certain,"rectangle, best path",200,267,1366,24166,2.804
+ships,2,15.0,4,1000.0,0.0,certain,"shortest side, weighted",200,267,1009,24166,2.144
+ships,2,15.0,4,1000.0,0.0,certain,core,200,267,1023,24166,2.238
+ships,2,15.0,4,1000.0,0.0,certain,"core, weighted",200,267,764,24166,1.405
+ships,2,15.0,4,1000.0,0.0,certain,time buckets,200,267,1532,24166,2.171
+ships,2,15.0,4,1000.0,0.0,certain,scan,200,267,48400,24166,78.511
+ships,2,15.0,4,1000.0,0.0,possible,rectangle,200,17777,1453,24166,3.638
+ships,2,15.0,4,1000.0,0.0,possible,"rectangle, best path",200,17777,1366,24166,3.45
+ships,2,15.0,4,1000.0,0.0,possible,"shortest side, weighted",200,17777,1544,24166,3.727
+ships,2,15.0,4,1000.0,0.0,possible,core,200,17777,1475,24166,3.62
+ships,2,15.0,4,1000.0,0.0,possible,"core, weighted",200,17777,1475,24166,3.56
+ships,2,15.0,4,1000.0,0.0,possible,time buckets,200,17777,5415,24166,168.408
+ships,2,15.0,4,1000.0,0.0,possible,scan,200,17777,48400,24166,80.815
+ships,2,15.0,4,2000.0,0.0,certain,rectangle,200,602,1497,24166,3.409
+ships,2,15.0,4,2000.0,0.0,certain,"rectangle, best path",200,602,1456,24166,3.31
+ships,2,15.0,4,2000.0,0.0,certain,"shortest side, weighted",200,602,1118,24166,2.639
+ships,2,15.0,4,2000.0,0.0,certain,core,200,602,1039,24166,2.472
+ships,2,15.0,4,2000.0,0.0,certain,"core, weighted",200,602,792,24166,1.627
+ships,2,15.0,4,2000.0,0.0,certain,time buckets,200,602,1644,24166,3.069
+ships,2,15.0,4,2000.0,0.0,certain,scan,200,602,48400,24166,77.811
+ships,2,15.0,4,2000.0,0.0,possible,rectangle,200,18310,1497,24166,3.676
+ships,2,15.0,4,2000.0,0.0,possible,"rectangle, best path",200,18310,1456,24166,3.448
+ships,2,15.0,4,2000.0,0.0,possible,"shortest side, weighted",200,18310,1587,24166,3.521
+ships,2,15.0,4,2000.0,0.0,possible,core,200,18310,1485,24166,3.734
+ships,2,15.0,4,2000.0,0.0,possible,"core, weighted",200,18310,1527,24166,3.303
+ships,2,15.0,4,2000.0,0.0,possible,time buckets,200,18310,5480,24166,167.1
+ships,2,15.0,4,2000.0,0.0,possible,scan,200,18310,48400,24166,79.178
+ships,2,15.0,4,5000.0,0.0,certain,rectangle,200,2150,1622,24166,3.546
+ships,2,15.0,4,5000.0,0.0,certain,"rectangle, best path",200,2150,1580,24166,3.521
+ships,2,15.0,4,5000.0,0.0,certain,"shortest side, weighted",200,2150,1398,24166,3.383
+ships,2,15.0,4,5000.0,0.0,certain,core,200,2150,1215,24166,2.734
+ships,2,15.0,4,5000.0,0.0,certain,"core, weighted",200,2150,926,24166,1.939
+ships,2,15.0,4,5000.0,0.0,certain,time buckets,200,2150,2199,24166,6.834
+ships,2,15.0,4,5000.0,0.0,certain,scan,200,2150,48400,24166,76.483
+ships,2,15.0,4,5000.0,0.0,possible,rectangle,200,26161,1622,24166,4.058
+ships,2,15.0,4,5000.0,0.0,possible,"rectangle, best path",200,26161,1580,24166,3.811
+ships,2,15.0,4,5000.0,0.0,possible,"shortest side, weighted",200,26161,1767,24166,4.298
+ships,2,15.0,4,5000.0,0.0,possible,core,200,26161,1679,24166,3.856
+ships,2,15.0,4,5000.0,0.0,possible,"core, weighted",200,26161,1713,24166,3.627
+ships,2,15.0,4,5000.0,0.0,possible,time buckets,200,26161,5706,24166,175.31
+ships,2,15.0,4,5000.0,0.0,possible,scan,200,26161,48400,24166,80.345
+ships,2,15.0,4,10000.0,0.0,certain,rectangle,200,5278,1619,24166,3.701
+ships,2,15.0,4,10000.0,0.0,certain,"rectangle, best path",200,5278,1574,24166,3.785
+ships,2,15.0,4,10000.0,0.0,certain,"shortest side, weighted",200,5278,1609,24166,3.91
+ships,2,15.0,4,10000.0,0.0,certain,core,200,5278,1264,24166,3.161
+ships,2,15.0,4,10000.0,0.0,certain,"core, weighted",200,5278,1018,24166,2.444
+ships,2,15.0,4,10000.0,0.0,certain,time buckets,200,5278,2936,24166,16.13
+ships,2,15.0,4,10000.0,0.0,certain,scan,200,5278,48400,24166,78.843
+ships,2,15.0,4,10000.0,0.0,possible,rectangle,200,28674,1619,24166,4.222
+ships,2,15.0,4,10000.0,0.0,possible,"rectangle, best path",200,28674,1574,24166,4.156
+ships,2,15.0,4,10000.0,0.0,possible,"shortest side, weighted",200,28674,1713,24166,4.223
+ships,2,15.0,4,10000.0,0.0,possible,core,200,28674,1643,24166,4.108
+ships,2,15.0,4,10000.0,0.0,possible,"core, weighted",200,28674,1681,24166,3.984
+ships,2,15.0,4,10000.0,0.0,possible,time buckets,200,28674,5635,24166,193.759
+ships,2,15.0,4,10000.0,0.0,possible,scan,200,28674,48400,24166,82.155
+ships,2,15.0,4,20000.0,0.0,certain,rectangle,200,15990,1799,24166,4.189
+ships,2,15.0,4,20000.0,0.0,certain,"rectangle, best path",200,15990,1806,24166,4.18
+ships,2,15.0,4,20000.0,0.0,certain,"shortest side, weighted",200,15990,1811,24166,4.693
+ships,2,15.0,4,20000.0,0.0,certain,core,200,15990,1504,24166,3.838
+ships,2,15.0,4,20000.0,0.0,certain,"core, weighted",200,15990,1251,24166,3.211
+ships,2,15.0,4,20000.0,0.0,certain,time buckets,200,15990,3696,24166,52.384
+ships,2,15.0,4,20000.0,0.0,certain,scan,200,15990,48400,24166,79.945
+ships,2,15.0,4,20000.0,0.0,possible,rectangle,200,43254,1799,24166,4.817
+ships,2,15.0,4,20000.0,0.0,possible,"rectangle, best path",200,43254,1806,24166,4.614
+ships,2,15.0,4,20000.0,0.0,possible,"shortest side, weighted",200,43254,1907,24166,4.964
+ships,2,15.0,4,20000.0,0.0,possible,core,200,43254,1854,24166,4.918
+ships,2,15.0,4,20000.0,0.0,possible,"core, weighted",200,43254,1866,24166,4.464
+ships,2,15.0,4,20000.0,0.0,possible,time buckets,200,43254,5761,24166,217.721
+ships,2,15.0,4,20000.0,0.0,possible,scan,200,43254,48400,24166,83.413
+ships,2,15.0,4,50000.0,0.0,certain,rectangle,200,53143,2388,24166,6.006
+ships,2,15.0,4,50000.0,0.0,certain,"rectangle, best path",200,53143,2340,24166,5.641
+ships,2,15.0,4,50000.0,0.0,certain,"shortest side, weighted",200,53143,2477,24166,6.045
+ships,2,15.0,4,50000.0,0.0,certain,core,200,53143,2028,24166,5.194
+ships,2,15.0,4,50000.0,0.0,certain,"core, weighted",200,53143,1976,24166,4.876
+ships,2,15.0,4,50000.0,0.0,certain,time buckets,200,53143,4851,24166,172.121
+ships,2,15.0,4,50000.0,0.0,certain,scan,200,53143,48400,24166,80.982
+ships,2,15.0,4,50000.0,0.0,possible,rectangle,200,75997,2388,24166,5.981
+ships,2,15.0,4,50000.0,0.0,possible,"rectangle, best path",200,75997,2340,24166,6.286
+ships,2,15.0,4,50000.0,0.0,possible,"shortest side, weighted",200,75997,2545,24166,6.117
+ships,2,15.0,4,50000.0,0.0,possible,core,200,75997,2360,24166,6.023
+ships,2,15.0,4,50000.0,0.0,possible,"core, weighted",200,75997,2512,24166,5.936
+ships,2,15.0,4,50000.0,0.0,possible,time buckets,200,75997,6425,24166,216.625
+ships,2,15.0,4,50000.0,0.0,possible,scan,200,75997,48400,24166,81.931

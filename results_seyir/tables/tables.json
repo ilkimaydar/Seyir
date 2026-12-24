@@ -1,0 +1,289 @@
+[
+ {
+  "name": "pages per query, means over the test days and zones",
+  "source": "pages.csv",
+  "columns": [
+   {
+    "field": "method",
+    "head": "method",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "ships_certain_15",
+    "head": "ships, certain, 15 min",
+    "format": ".1f",
+    "scale": 1,
+    "best": "min"
+   },
+   {
+    "field": "ships_certain_30",
+    "head": "ships, certain, 30 min",
+    "format": ".1f",
+    "scale": 1,
+    "best": "min"
+   },
+   {
+    "field": "ships_certain_60",
+    "head": "ships, certain, 60 min",
+    "format": ".1f",
+    "scale": 1,
+    "best": "min"
+   },
+   {
+    "field": "ships_possible_15",
+    "head": "ships, possible, 15 min",
+    "format": ".1f",
+    "scale": 1,
+    "best": "min"
+   },
+   {
+    "field": "ships_possible_30",
+    "head": "ships, possible, 30 min",
+    "format": ".1f",
+    "scale": 1,
+    "best": "min"
+   },
+   {
+    "field": "ships_possible_60",
+    "head": "ships, possible, 60 min",
+    "format": ".1f",
+    "scale": 1,
+    "best": "min"
+   },
+   {
+    "field": "aircraft_certain_15",
+    "head": "aircraft, certain, 15 min",
+    "format": ".1f",
+    "scale": 1,
+    "best": "min"
+   },
+   {
+    "field": "aircraft_possible_15",
+    "head": "aircraft, possible, 15 min",
+    "format": ".1f",
+    "scale": 1,
+    "best": "min"
+   }
+  ]
+ },
+ {
+  "name": "pages of our tree relative to the others, 95 percent intervals",
+  "source": "ratios.csv",
+  "columns": [
+   {
+    "field": "stream",
+    "head": "stream",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "minutes",
+    "head": "minutes between two reports",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "best_other",
+    "head": "best other tree",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "certain_best",
+    "head": "certain list, to the best other tree",
+    "format": ".2f",
+    "scale": 1,
+    "interval": [
+     "certain_best_lo",
+     "certain_best_hi"
+    ]
+   },
+   {
+    "field": "certain_rectangle",
+    "head": "certain list, to the enclosing rectangle",
+    "format": ".2f",
+    "scale": 1,
+    "interval": [
+     "certain_rectangle_lo",
+     "certain_rectangle_hi"
+    ]
+   },
+   {
+    "field": "possible_rectangle",
+    "head": "possible list, to the enclosing rectangle",
+    "format": ".2f",
+    "scale": 1,
+    "interval": [
+     "possible_rectangle_lo",
+     "possible_rectangle_hi"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "time per query and per update in microseconds, eight days of ships laid over one another",
+  "source": "times.csv",
+  "columns": [
+   {
+    "field": "method",
+    "head": "method",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "ships",
+    "head": "ships",
+    "format": ",d",
+    "scale": 1
+   },
+   {
+    "field": "certain",
+    "head": "certain list",
+    "format": ".1f",
+    "scale": 1,
+    "best": "min"
+   },
+   {
+    "field": "possible",
+    "head": "possible list",
+    "format": ".1f",
+    "scale": 1,
+    "best": "min"
+   },
+   {
+    "field": "update",
+    "head": "update",
+    "format": ".1f",
+    "scale": 1,
+    "best": "min"
+   }
+  ]
+ },
+ {
+  "name": "the two lists against the true places, percent of the objects inside",
+  "source": "truth.csv",
+  "columns": [
+   {
+    "field": "stream",
+    "head": "stream",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "minutes",
+    "head": "minutes between two reports",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "zone_km",
+    "head": "side of the zone in km",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "certain_wrong",
+    "head": "wrong among the certain ones",
+    "format": ".3f",
+    "scale": 100
+   },
+   {
+    "field": "possible_missed",
+    "head": "missing among the possible ones",
+    "format": ".3f",
+    "scale": 100
+   },
+   {
+    "field": "extrapolated",
+    "head": "one extrapolated place: wrong or missing",
+    "format": ".1f",
+    "scale": 100
+   },
+   {
+    "field": "last_place",
+    "head": "last reported place: wrong or missing",
+    "format": ".1f",
+    "scale": 100
+   },
+   {
+    "field": "certain_found",
+    "head": "named as certain",
+    "format": ".1f",
+    "scale": 100
+   },
+   {
+    "field": "possible_per_true",
+    "head": "possible ones for each object inside",
+    "format": ".1f",
+    "scale": 1
+   }
+  ]
+ },
+ {
+  "name": "the streams of reports, means over the test days",
+  "source": "streams.csv",
+  "columns": [
+   {
+    "field": "stream",
+    "head": "stream",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "minutes",
+    "head": "minutes between two reports",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "objects",
+    "head": "objects",
+    "format": ",d",
+    "scale": 1
+   },
+   {
+    "field": "overlap",
+    "head": "boxes that meet a point",
+    "format": ".1f",
+    "scale": 1
+   },
+   {
+    "field": "half_side_m",
+    "head": "median half side of a box in m",
+    "format": ",d",
+    "scale": 1
+   },
+   {
+    "field": "held",
+    "head": "true places inside the box, percent",
+    "format": ".2f",
+    "scale": 100
+   }
+  ]
+ },
+ {
+  "name": "what we expected before the runs, and what came",
+  "source": "expected.csv",
+  "columns": [
+   {
+    "field": "expectation",
+    "head": "expectation",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "held",
+    "head": "held",
+    "format": "text",
+    "scale": 1
+   },
+   {
+    "field": "measured",
+    "head": "measured",
+    "format": "text",
+    "scale": 1
+   }
+  ]
+ }
+]

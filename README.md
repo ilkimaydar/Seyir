@@ -8,6 +8,7 @@ Kept by Ilkim Aydar, University of the District of Columbia. A manuscript that d
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![verification](https://github.com/ilkimaydar/Seyir/actions/workflows/ci.yml/badge.svg)](https://github.com/ilkimaydar/Seyir/actions/workflows/ci.yml)
 [![Quickstart in Colab](https://img.shields.io/badge/Colab-Quickstart-F9AB00)](https://colab.research.google.com/github/ilkimaydar/Seyir/blob/main/Seyir_Quickstart.ipynb)
+[![Benchmarks in Colab](https://img.shields.io/badge/Colab-Benchmarks-F9AB00)](https://colab.research.google.com/github/ilkimaydar/Seyir/blob/main/Seyir_Benchmarks.ipynb)
 [![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Seyir-demo)
 <!-- end -->
 
@@ -60,7 +61,7 @@ for method in ("core, weighted", "rectangle", "shortest side", "time buckets", "
 
 ## Notebooks for Google Colab
 
-`Seyir_Quickstart.ipynb` shows how both lists change while the reports grow old.
+`Seyir_Quickstart.ipynb` shows how both lists change while the reports grow old. `Seyir_Benchmarks.ipynb` repeats our measurements: it runs the tests, checks the statements in exact arithmetic, computes the printed numbers again from the rows of the runs and repeats one test day of ships from the public file, one line each, PASS or FAIL. A processor is enough, and no sign-in to any service is needed.
 
 ## Repeating the experiments
 
@@ -68,8 +69,8 @@ for method in ("core, weighted", "rectangle", "shortest side", "time buckets", "
 
 | part | machine | time |
 |---|---|---|
-| package, verification, figures | any Linux computer with g++ | minutes |
-| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13, g++ 13.3 | see the table below |
+| package, verification, tables, figures | any Linux computer with g++ | minutes |
+| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13, g++ 13.3 | 32 minutes together |
 
 No graphics processor was used.
 
@@ -79,7 +80,7 @@ No graphics processor was used.
 git clone https://github.com/ilkimaydar/Seyir && cd Seyir
 pip install ".[dev]"
 python verify_seyir_theory.py       # the statements behind the method in exact arithmetic
-python verify_seyir_harness.py      # all methods against a loop over all objects, sources, unit tests, figures
+python verify_seyir_harness.py      # all methods against a loop over all objects, sources, unit tests, our numbers again from the raw rows, tables, figures
 ```
 
 ### 2. The runs
@@ -88,33 +89,45 @@ python verify_seyir_harness.py      # all methods against a loop over all object
 
 | run | what | minutes |
 |---|---|---|
-| ships | eight test days of ships, five report gaps, all methods | follows |
-| aircraft | four test days of aircraft | follows |
+| ships | eight test days of ships, five report gaps, all methods | 17.9 |
+| aircraft | four test days of aircraft | 10.1 |
 | time | times in memory, up to 32 days laid over one another (the machine must be alone) | 4.0 |
 
-### 3. Figures from the stored results
+### 3. Tables and figures from the stored results
 
 ```bash
+python export_seyir_tables.py       # results_seyir/tables/tables.md
 python plot_seyir_figures.py        # results_seyir/figures/*.pdf and *.png
 ```
 
 ## Results in this repository
 
-* `results_seyir/figures/`: two figures that explain the method on real ships near Gothenburg; `results_seyir/tables/`: the places behind them.
-* **The results of our three runs follow.** What each run measures and what we expect of it was written down before it started (`study/plan/`, with checksums). Its result is added when it has been read, whatever it says.
+* `results_seyir/tables/`: pages, ratios, times, errors against the true places, and what we had expected before the runs, as CSV and in `tables.md`.
+* `results_seyir/figures/`: two figures that explain the method on real ships near Gothenburg, and two with the measurements.
+* `study/results/runs/`: the raw rows of every run (not only means), one row per day, quarter of an hour, zone size and method, with checksums of the public files, tuned settings and versions; `study/results/numbers.json` names the file behind each number.
+
+## What we measured
+
+Ships in United States waters on eight days of 2024 and aircraft on four days, thinned to one report every 1 to 60 minutes. The places in between are the truth. All methods run in one program and count pages of 4 KB.
+
+* **Who is certainly in the zone.** With one report every 15 minutes the core opens 71 percent of the pages of the best other tree (95 percent interval 69 to 74), with one per hour 61 percent (59 to 64), and for aircraft at 15 minutes 50 percent (47 to 53).
+* **Who may be there.** For ships this list takes 0.95 to 1.02 times the pages of the enclosing rectangle.
+* **Right or wrong.** On days that were not used for the settings at most 0.015 percent of the certain answers were wrong and at most 0.009 percent of the objects in a zone were missing from the longer list.
+* **Two expectations failed.** The longer list of aircraft at 15 minutes takes 1.11 times the pages of the rectangle, and we had allowed 1.10. One extrapolated place per ship errs for 4.6 percent of the ships in zones of 5 km at 30 minutes, and we had expected 5 percent or more. `results_seyir/tables/expected.csv` lists all twelve rows of our plan; the aircraft at 15 minutes stand in two of them.
 
 ## Structure
 
 * `seyir/`: the package. `fleet.py` (reports, zones, answers), `boxes.py` and `engine/boxes.cpp` (one tree with seven kinds of entry, time buckets, scan; pages of 4 KB in memory), `data/` (the invented gulf), `selftest.py`.
-* `study/`: programs, plan and tests of the experiments; start with `study/README.md` and `study/DATA_SOURCES.md` (addresses, checksums and licences of all public data).
+* `study/`: programs, plan, tests and results of the experiments; start with `study/README.md` and `study/DATA_SOURCES.md` (addresses, checksums and licences of all public data).
 * `project.json` with name, author, version and addresses; `sync_metadata.py` writes them into all other files.
-* `verify_seyir_theory.py`, `verify_seyir_harness.py`, `run_seyir_benchmarks.py`, `plot_seyir_figures.py`, `figures/`.
+* `verify_seyir_theory.py`, `verify_seyir_harness.py`, `run_seyir_benchmarks.py`, `export_seyir_tables.py`, `plot_seyir_figures.py`, `figures/`.
 
 ## Where it does not help
 
-* **Objects that report often or lie far apart.** Their boxes are small compared with the region of a page, and the core saves hardly anything. Enclosing rectangles are then the better choice.
-* **Only the possible objects are asked for.** The enclosing rectangle alone answers that question.
-* **The word certain is a promise about the errors that you state.** It holds as far as the reported errors, growth and acceleration cover the truth; how often they do on recorded tracks is one of the things that our runs measure.
+* **Objects that report often or lie far apart.** Their boxes are small compared with the region of a page, and the core saves hardly anything: with one report per minute 5 percent of the pages. Enclosing rectangles are then the simpler choice.
+* **Only the possible objects are asked for.** The enclosing rectangle alone answers that question. For the state in 15 minutes the core even reads 9 percent more pages for this list.
+* **Many updates, few questions.** An update takes 29.1 microseconds in place of 15.6 with the usual insertion into rectangles (112,418 ships in memory).
+* **The word certain is a promise about the errors that you state.** It holds as far as the reported errors, growth and acceleration cover the truth. With settings from other days, our boxes held between 99.84 and 99.95 percent of the true places.
 * The index lives in memory. It counts pages of 4 KB as a disk would read them, but it does not write them to a disk.
 
 ## Citation

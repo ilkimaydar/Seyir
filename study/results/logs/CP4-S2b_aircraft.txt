@@ -1,0 +1,67 @@
+##### cell 1
+{
+ "job": "CP4-S2b_aircraft",
+ "archive_sha256": "03a44e64eb3786f2b2cfaf1c5f9a4e6c1a70e08b66864635cac420988e229572",
+ "started_utc": "2026-12-24T13:58:23Z",
+ "python": "3.13.18",
+ "versions": {
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "numba": "0.64.0",
+  "torch": "2.14.1+cpu",
+  "pyarrow": "23.0.1"
+ },
+ "machine": {
+  "cpu": "AMD EPYC 7B12",
+  "threads": 8,
+  "ram_GB": 51.0
+ }
+}
+
+##### cell 2
+[   88.4] 13:59:57 tracks {"source": "aircraft", "day": "2024-07-20", "read": "2024-07-20", "files": [{"file": "v2024.07.20-planes-readsb-prod-0.tar.aa", "bytes": 2000000000, "sha256": "dad88acab799c99ea05555d061c85c3a1db5ae517ea0352f89adc5af13ff15ce"}, {"file": "v2024.07.20-planes-readsb-prod-0.tar.ab", "bytes": 304194560, "sha256": "08e9fe947f877b4eb99300952a13a9f05c2c659319985cc3fd90eeb12bd01051"}], "seconds": 81.3, "ob
+[   93.6] 14:00:02 part curves 1 of 1 in 5.2 s, left 1107 s
+[  234.7] 14:02:23 tracks {"source": "aircraft", "day": "2024-04-10", "read": "2024-04-10", "files": [{"file": "v2024.04.10-planes-readsb-prod-0.tar", "bytes": 1966120960, "sha256": "d2badcb9bf0d5abe445d4012f0e169db11294127de587a63c99b859d65f4808c"}], "seconds": 67.1, "objects": 29974, "reports": 5366172, "keys": 29552, "keys_left_out": 13, "jumps": 536, "traces": 54771, "errors": {}}
+[  344.1] 14:04:12 tracks {"source": "aircraft", "day": "2024-10-10", "read": "2024-10-10", "files": [{"file": "v2024.10.10-planes-readsb-prod-0.tar.aa", "bytes": 2000000000, "sha256": "ba38ee16364210bfe228084a3abfe10be5c74d86689aac5a452fff7b2d3536ce"}, {"file": "v2024.10.10-planes-readsb-prod-0.tar.ab", "bytes": 386810880, "sha256": "8b2023f422ed49503f403de5889f4c946985cb1b5903e15a1ec94af2175e3088"}], "seconds": 109.3, "o
+[  346.0] 14:04:14 part held 1 2 of 2 in 1.9 s, left 854 s
+[  355.5] 14:04:24 part truth 1 4 of 4 in 9.5 s, left 845 s
+[  373.8] 14:04:42 pages {'source': 'aircraft', 'part': 'main', 'day': '2024-04-10', 'gap_min': 15.0} live 11639 seconds 18.3
+[  382.1] 14:04:50 pages {'source': 'aircraft', 'part': 'main', 'day': '2024-10-10', 'gap_min': 15.0} live 13589 seconds 26.6
+[  386.8] 14:04:55 pages {'source': 'aircraft', 'part': 'main', 'day': '2024-04-10', 'gap_min': 5.0} live 9036 seconds 31.2
+[  389.0] 14:04:57 pages {'source': 'aircraft', 'part': 'main', 'day': '2024-10-10', 'gap_min': 5.0} live 10585 seconds 33.5
+[  389.1] 14:04:57 part main 1 4 of 4 in 33.6 s, left 811 s
+[  430.1] 14:05:38 tracks {"source": "aircraft", "day": "2024-01-10", "read": "2024-01-10", "files": [{"file": "v2024.01.10-planes-readsb-prod-0.tar", "bytes": 1572986880, "sha256": "21321405b8718749add586a8ee50f38fa7b5568cf902308d2a0306a3888cab77"}], "seconds": 41.0, "objects": 23967, "reports": 4204924, "keys": 23810, "keys_left_out": 1, "jumps": 169, "traces": 44306, "errors": {}}
+[  431.3] 14:05:40 part held 2 1 of 1 in 1.2 s, left 769 s
+[  437.1] 14:05:45 part truth 2 2 of 2 in 5.8 s, left 763 s
+[  463.9] 14:06:12 pages {'source': 'aircraft', 'part': 'main', 'day': '2024-01-10', 'gap_min': 15.0} live 9435 seconds 26.8
+[  475.8] 14:06:24 pages {'source': 'aircraft', 'part': 'main', 'day': '2024-01-10', 'gap_min': 5.0} live 7302 seconds 38.7
+[  475.9] 14:06:24 part main 2 2 of 2 in 38.9 s, left 724 s
+[  559.4] 14:07:48 tracks {"source": "aircraft", "day": "2024-07-10", "read": "2024-07-10", "files": [{"file": "v2024.07.10-planes-readsb-prod-0.tar.aa", "bytes": 2000000000, "sha256": "8ef9181f4a6fc4d7a5a44aeb328adc3ece4df0fd6511951badad7b3bab81f040"}, {"file": "v2024.07.10-planes-readsb-prod-0.tar.ab", "bytes": 351953920, "sha256": "d6de56bfa9d5db0438dc6877a659a410b4885e25e94831b8f89f75fe7f72ab5c"}], "seconds": 83.5, "ob
+[  560.9] 14:07:49 part held 3 1 of 1 in 1.5 s, left 639 s
+[  569.4] 14:07:58 part truth 3 2 of 2 in 8.5 s, left 631 s
+[  588.2] 14:08:16 pages {'source': 'aircraft', 'part': 'main', 'day': '2024-07-10', 'gap_min': 15.0} live 13364 seconds 18.7
+[  599.3] 14:08:28 pages {'source': 'aircraft', 'part': 'main', 'day': '2024-07-10', 'gap_min': 5.0} live 10405 seconds 29.8
+[  599.4] 14:08:28 part main 3 2 of 2 in 30.0 s, left 601 s
+[  599.4] 14:08:28 done 599.2 s errors 0
+return code 0 seconds 599.5
+
+##### cell 3
+41524 bytes 4461f46deba0b0ab82a8b602f631229fca76f0872ad55bf1122f11c6b754f5d6
+
+##### cell 4
+===OUT_CHUNK_1_OF_1_BEGIN===
+[55368 characters, kept in the result folder as out.bin]
+===OUT_CHUNK_1_OF_1_END===
+
+##### cell 5
+
+##### cell 6
+
+##### cell 7
+
+##### cell 8
+===RESULT_JSON_BEGIN===
+{"job":"CP4-S2b_aircraft","archive_sha256":"03a44e64eb3786f2b2cfaf1c5f9a4e6c1a70e08b66864635cac420988e229572","started_utc":"2026-12-24T13:58:23Z","python":"3.13.18","versions":{"numpy":"2.4.6","scipy":"1.16.3","pandas":"2.2.3","scikit-learn":"1.6.1","numba":"0.64.0","torch":"2.14.1+cpu","pyarrow":"23.0.1"},"machine":{"cpu":"AMD EPYC 7B12","threads":8,"ram_GB":51.0},"return_code":0,"seconds":599.5,"out_sha256":"4461f46deba0b0ab82a8b602f631229fca76f0872ad55bf1122f11c6b754f5d6","out_bytes":41524,"files":[["out/tuning_aircraft.csv",3983],["out/coverage_aircraft.csv",6159],["out/structures_aircraft.csv",6174],["out/truth_aircraft.csv",38899],["out/result.json",4689],["out/pages_aircraft.csv",505953]],"result":{"command":"aircraft --minutes 20","engine_sha256":"08bb8b17817aff9ea02251f7111075223eccd299f83b896bfeaa38f2b89bff6a","cpu":"AMD EPYC 7B12","threads":8,"jobs":6,"python":"3.13.18","numpy":"2.4.6","mock":false,"limit_minutes":20.0,"load_at_start":[26.63037109375,23.83544921875,19.91845703125],"seconds":599.2,"days":[{"source":"aircraft","day":"2024-07-20","read":"2024-07-20","files":[{"file":"v2024.07.20-planes-readsb-prod-0.tar.aa","bytes":2000000000,"sha256":"dad88acab799c99ea05555d061c85c3a1db5ae517ea0352f89adc5af13ff15ce"},{"file":"v2024.07.20-planes-readsb-prod-0.tar.ab","bytes":304194560,"sha256":"08e9fe947f877b4eb99300952a13a9f05c2c659319985cc3fd90eeb12bd01051"}],"seconds":81.3,"objects":38616,"reports":6603381,"keys":38114,"keys_left_out":20,"jumps":730,"traces":65125,"errors":{}},{"source":"aircraft","day":"2024-04-10","read":"2024-04-10","files":[{"file":"v2024.04.10-planes-readsb-prod-0.tar","bytes":1966120960,"sha256":"d2badcb9bf0d5abe445d4012f0e169db11294127de587a63c99b859d65f4808c"}],"seconds":67.1,"objects":29974,"reports":5366172,"keys":29552,"keys_left_out":13,"jumps":536,"traces":54771,"errors":{}},{"source":"aircraft","day":"2024-10-10","read":"2024-10-10","files":[{"file":"v2024.10.10-planes-readsb-prod-0.tar.aa","bytes":2000000000,"sha256":"ba38ee16364210bfe228084a3abfe10be5c74d86689aac5a452fff7b2d3536ce"},{"file":"v2024.10.10-planes-readsb-prod-0.tar.ab","bytes":386810880,"sha256":"8b2023f422ed49503f403de5889f4c946985cb1b5903e15a1ec94af2175e3088"}],"seconds":109.3,"objects":34982,"reports":6445904,"keys":34554,"keys_left_out":7,"jumps":536,"traces":65217,"errors":{}},{"source":"aircraft","day":"2024-01-10","read":"2024-01-10","files":[{"file":"v2024.01.10-planes-readsb-prod-0.tar","bytes":1572986880,"sha256":"21321405b8718749add586a8ee50f38fa7b5568cf902308d2a0306a3888cab77"}],"seconds":41.0,"objects":23967,"reports":4204924,"keys":23810,"keys_left_out":1,"jumps":169,"traces":44306,"errors":{}},{"source":"aircraft","day":"2024-07-10","read":"2024-07-10","files":[{"file":"v2024.07.10-planes-readsb-prod-0.tar.aa","bytes":2000000000,"sha256":"8ef9181f4a6fc4d7a5a44aeb328adc3ece4df0fd6511951badad7b3bab81f040"},{"file":"v2024.07.10-planes-readsb-prod-0.tar.ab","bytes":351953920,"sha256":"d6de56bfa9d5db0438dc6877a659a410b4885e25e94831b8f89f75fe7f72ab5c"}],"seconds":83.5,"objects":34905,"reports":6428806,"keys":34546,"keys_left_out":20,"jumps":634,"traces":62001,"errors":{}}],"classes":["level flight","other flight","speed unknown"],"weight":0.2,"parts":{"curves":[1,1,5.2],"held 1":[2,2,1.9],"truth 1":[4,4,9.5],"main 1":[4,4,33.6],"held 2":[1,1,1.2],"truth 2":[2,2,5.8],"main 2":[2,2,38.9],"held 3":[1,1,1.5],"truth 3":[2,2,8.5],"main 3":[2,2,30.0]},"growth":{"0":{"acc":2.8666402005912466,"sat":110.71931817851748,"dv":317.3924484725914,"bins":8,"pairs":441751},"1":{"acc":6.795719786793291,"sat":54.76458384949338,"dv":372.1647660815024,"bins":8,"pairs":555861},"2":{"acc":56.587763729829966,"sat":5.6088530020012,"dv":317.3924484725914,"bins":5,"pairs":15589}},"tuned":{"15.0":{"rectangle":{"H":0.0},"rectangle, best path":{"H":56.25},"shortest side":{"H":0.0},"shortest side, weighted":{"H":56.25},"core":{"H":0.0},"core, weighted":{"H":28.125},"time buckets":{"dt":450.0,"cell":26000.0}},"5.0":{"rectangle":{"H":0.0},"rectangle, best path":{"H":0.0},"shortest side":{"H":0.0},"shortest side, weighted":{"H":9.375},"core":{"H":0.0},"core, weighted":{"H":9.375},"time buckets":{"dt":150.0,"cell":26000.0}}},"finished":true}}
+===RESULT_JSON_END===

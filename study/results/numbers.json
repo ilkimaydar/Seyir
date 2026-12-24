@@ -1,0 +1,1297 @@
+{
+ "schema": "paper_audit/numbers/1",
+ "status": "final",
+ "paper": "CP4",
+ "code_hash": "e383a67db66e2554",
+ "made_utc": "2026-12-24T14:24:10Z",
+ "numbers": {
+  "aircraft.main.g15.certain.core": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "pages",
+   "value": 8.736944444444445
+  },
+  "aircraft.main.g15.certain.core, weighted": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "pages",
+   "value": 4.148194444444445
+  },
+  "aircraft.main.g15.certain.rectangle family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "pages",
+   "value": 21.83041666666667
+  },
+  "aircraft.main.g15.certain.scan": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "pages",
+   "value": 119.41666666666667
+  },
+  "aircraft.main.g15.certain.side family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "pages",
+   "value": 8.242152777777779
+  },
+  "aircraft.main.g15.certain.time buckets": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "pages",
+   "value": 9.130069444444443
+  },
+  "aircraft.main.g15.days": {
+   "code": "e383a67db66e2554",
+   "round": "d",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "days",
+   "value": 4
+  },
+  "aircraft.main.g15.inner.core, weighted": {
+   "value": 6.0,
+   "round": ".0f",
+   "unit": "pages",
+   "source": "../runs/structures_aircraft.csv",
+   "code": "e383a67db66e2554"
+  },
+  "aircraft.main.g15.inner.rectangle": {
+   "value": 4.0,
+   "round": ".0f",
+   "unit": "pages",
+   "source": "../runs/structures_aircraft.csv",
+   "code": "e383a67db66e2554"
+  },
+  "aircraft.main.g15.live": {
+   "code": "e383a67db66e2554",
+   "round": ",d",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "objects",
+   "value": 11890.916666666666
+  },
+  "aircraft.main.g15.over_a_point": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "objects",
+   "value": 313.9805555555556
+  },
+  "aircraft.main.g15.possible": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "ratio",
+   "value": 1.10975384752416
+  },
+  "aircraft.main.g15.possible.core": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "pages",
+   "value": 23.34375
+  },
+  "aircraft.main.g15.possible.core, weighted": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "pages",
+   "value": 24.226388888888888
+  },
+  "aircraft.main.g15.possible.rectangle family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "pages",
+   "value": 21.83041666666667
+  },
+  "aircraft.main.g15.possible.scan": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "pages",
+   "value": 119.41666666666667
+  },
+  "aircraft.main.g15.possible.side family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "pages",
+   "value": 22.379027777777775
+  },
+  "aircraft.main.g15.possible.time buckets": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "pages",
+   "value": 85.58576388888888
+  },
+  "aircraft.main.g15.vs_best": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "ratio",
+   "value": 0.5032901665725816
+  },
+  "aircraft.main.g15.vs_best.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "ratio",
+   "value": 0.5344421042319176
+  },
+  "aircraft.main.g15.vs_best.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "ratio",
+   "value": 0.4749358920070424
+  },
+  "aircraft.main.g5.possible": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "ratio",
+   "value": 0.9572519083969467
+  },
+  "aircraft.truth.g15.half_width_median": {
+   "code": "e383a67db66e2554",
+   "round": ",d",
+   "source": "../runs/truth_aircraft.csv",
+   "unit": "m",
+   "value": 131209.05461025942
+  },
+  "aircraft.truth.g15.held": {
+   "code": "e383a67db66e2554",
+   "round": "pct2",
+   "source": "../runs/truth_aircraft.csv",
+   "unit": "share",
+   "value": 0.9994496399011071
+  },
+  "aircraft.truth.g15.s100000.certain_found": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_aircraft.csv",
+   "unit": "share",
+   "value": 0.09827858981321873
+  },
+  "aircraft.truth.g15.s100000.dead": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_aircraft.csv",
+   "unit": "share",
+   "value": 0.35188552268058276
+  },
+  "aircraft.truth.g15.s100000.possible_per_true": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_aircraft.csv",
+   "unit": "share",
+   "value": 8.971380670145694
+  },
+  "both.truth.held.least": {
+   "code": "e383a67db66e2554",
+   "round": "pct2",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9984030496600041
+  },
+  "both.truth.held.most": {
+   "code": "e383a67db66e2554",
+   "round": "pct2",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9995020983593432
+  },
+  "both.truth.worst.certain_wrong": {
+   "value": 0.00014570887367040654,
+   "round": "pct2",
+   "unit": "share",
+   "source": "../runs/truth_ships.csv",
+   "code": "e383a67db66e2554"
+  },
+  "both.truth.worst.possible_missed": {
+   "value": 8.730613897632046e-05,
+   "round": "pct2",
+   "unit": "share",
+   "source": "../runs/truth_ships.csv",
+   "code": "e383a67db66e2554"
+  },
+  "example.core_km": {
+   "value": 1.1718000000000002,
+   "round": ".1f",
+   "unit": "km",
+   "source": "results/example_page.csv",
+   "code": "pilot/make_example2.py"
+  },
+  "example.core_later_km": {
+   "value": 2.2070000000000003,
+   "round": ".1f",
+   "unit": "km",
+   "source": "results/example_page.csv",
+   "code": "pilot/make_example2.py"
+  },
+  "example.outer_km": {
+   "value": 3.6711000000000005,
+   "round": ".1f",
+   "unit": "km",
+   "source": "results/example_page.csv",
+   "code": "pilot/make_example2.py"
+  },
+  "public.best_fewer": {
+   "value": 3.5043655065183588,
+   "round": ".0f",
+   "unit": "percent",
+   "source": "../runs/public_tree.json",
+   "code": "e383a67db66e2554"
+  },
+  "public.plain_more": {
+   "value": 4.281784475541195,
+   "round": ".0f",
+   "unit": "percent",
+   "source": "../runs/public_tree.json",
+   "code": "e383a67db66e2554"
+  },
+  "ships.look900.g30.possible.more": {
+   "code": "e383a67db66e2554",
+   "round": ".0f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "percent",
+   "value": 9.153136485700486
+  },
+  "ships.look900.g30.vs_rect": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.29141039761406806
+  },
+  "ships.main.g1.live": {
+   "code": "e383a67db66e2554",
+   "round": ",d",
+   "source": "../runs/pages_ships.csv",
+   "unit": "objects",
+   "value": 11602.285714285714
+  },
+  "ships.main.g1.over_a_point": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "objects",
+   "value": 13.92857142857143
+  },
+  "ships.main.g1.vs_rect": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.9519013687032593
+  },
+  "ships.main.g15.certain.core": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 4.779730769230769
+  },
+  "ships.main.g15.certain.core, weighted": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 3.6134807692307693
+  },
+  "ships.main.g15.certain.rectangle family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 5.712134615384615
+  },
+  "ships.main.g15.certain.scan": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 142.1346153846154
+  },
+  "ships.main.g15.certain.side family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 5.085500000000001
+  },
+  "ships.main.g15.certain.time buckets": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 8.930384615384614
+  },
+  "ships.main.g15.live": {
+   "code": "e383a67db66e2554",
+   "round": ",d",
+   "source": "../runs/pages_ships.csv",
+   "unit": "objects",
+   "value": 14168.163461538461
+  },
+  "ships.main.g15.over_a_point": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "objects",
+   "value": 43.78192307692307
+  },
+  "ships.main.g15.possible": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.9693904003285851
+  },
+  "ships.main.g15.possible.core": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 5.827057692307691
+  },
+  "ships.main.g15.possible.core, weighted": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 5.537288461538461
+  },
+  "ships.main.g15.possible.rectangle family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 5.712134615384615
+  },
+  "ships.main.g15.possible.scan": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 142.1346153846154
+  },
+  "ships.main.g15.possible.side family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 5.777903846153846
+  },
+  "ships.main.g15.possible.time buckets": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 20.69596153846154
+  },
+  "ships.main.g15.update_ratio": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/structures_ships.csv",
+   "unit": "ratio",
+   "value": 0.9196679510328946
+  },
+  "ships.main.g15.vs_best": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.710545820318704
+  },
+  "ships.main.g15.vs_best.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.7380827909058619
+  },
+  "ships.main.g15.vs_best.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.6859060936804822
+  },
+  "ships.main.g30.certain.core": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 5.282
+  },
+  "ships.main.g30.certain.core, weighted": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 3.8087500000000003
+  },
+  "ships.main.g30.certain.rectangle family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 7.495326923076922
+  },
+  "ships.main.g30.certain.scan": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 145.57692307692307
+  },
+  "ships.main.g30.certain.side family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 5.492615384615385
+  },
+  "ships.main.g30.certain.time buckets": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 7.509480769230771
+  },
+  "ships.main.g30.live": {
+   "code": "e383a67db66e2554",
+   "round": ",d",
+   "source": "../runs/pages_ships.csv",
+   "unit": "objects",
+   "value": 14506.567307692309
+  },
+  "ships.main.g30.over_a_point": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "objects",
+   "value": 74.67307692307692
+  },
+  "ships.main.g30.plain": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.7047057525586454
+  },
+  "ships.main.g30.possible.core": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 7.612230769230769
+  },
+  "ships.main.g30.possible.core, weighted": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 7.2317307692307695
+  },
+  "ships.main.g30.possible.rectangle family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 7.495326923076922
+  },
+  "ships.main.g30.possible.scan": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 145.57692307692307
+  },
+  "ships.main.g30.possible.side family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 7.54298076923077
+  },
+  "ships.main.g30.possible.time buckets": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 24.48365384615385
+  },
+  "ships.main.g30.speed.vs_best": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.7330695834303002
+  },
+  "ships.main.g30.variant.centres and radii.certain.more": {
+   "code": "e383a67db66e2554",
+   "round": ".0f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "percent",
+   "value": 31.89265608038172
+  },
+  "ships.main.g30.variant.core above leaves only.certain.more": {
+   "code": "e383a67db66e2554",
+   "round": ".0f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "percent",
+   "value": 5.846355810254722
+  },
+  "ships.main.g30.variant.core and side, weighted.certain.more": {
+   "code": "e383a67db66e2554",
+   "round": ".0f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "percent",
+   "value": 3.4121834843856336
+  },
+  "ships.main.g30.vs_rect": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.5081499498405417
+  },
+  "ships.main.g5.live": {
+   "code": "e383a67db66e2554",
+   "round": ",d",
+   "source": "../runs/pages_ships.csv",
+   "unit": "objects",
+   "value": 13528.375
+  },
+  "ships.main.g5.over_a_point": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "objects",
+   "value": 19.80028846153846
+  },
+  "ships.main.g60.certain.core": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 6.921153846153846
+  },
+  "ships.main.g60.certain.core, weighted": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 3.617384615384615
+  },
+  "ships.main.g60.certain.rectangle family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 10.536884615384615
+  },
+  "ships.main.g60.certain.scan": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 148.76923076923077
+  },
+  "ships.main.g60.certain.side family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 5.924365384615385
+  },
+  "ships.main.g60.certain.time buckets": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 6.505192307692307
+  },
+  "ships.main.g60.live": {
+   "code": "e383a67db66e2554",
+   "round": ",d",
+   "source": "../runs/pages_ships.csv",
+   "unit": "objects",
+   "value": 14826.01923076923
+  },
+  "ships.main.g60.over_a_point": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "objects",
+   "value": 132.81009615384616
+  },
+  "ships.main.g60.possible": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.9539620892177298
+  },
+  "ships.main.g60.possible.core": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 10.902211538461538
+  },
+  "ships.main.g60.possible.core, weighted": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 10.051788461538461
+  },
+  "ships.main.g60.possible.rectangle family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 10.536884615384615
+  },
+  "ships.main.g60.possible.scan": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 148.76923076923077
+  },
+  "ships.main.g60.possible.side family": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 10.61898076923077
+  },
+  "ships.main.g60.possible.time buckets": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "pages",
+   "value": 31.606846153846156
+  },
+  "ships.main.g60.possible_plain": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 1.0346712464273853
+  },
+  "ships.main.g60.vs_best": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.6105944486102048
+  },
+  "ships.main.g60.vs_best.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.636314049130508
+  },
+  "ships.main.g60.vs_best.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.5866775189746091
+  },
+  "ships.main.g60.vs_rect": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.3433068451848635
+  },
+  "ships.rule.gaps_won": {
+   "code": "e383a67db66e2554",
+   "round": "d",
+   "source": "../runs/tuning_ships.csv",
+   "unit": "count",
+   "value": 3
+  },
+  "ships.truth.g1.half_width_median": {
+   "code": "e383a67db66e2554",
+   "round": ",d",
+   "source": "../runs/truth_ships.csv",
+   "unit": "m",
+   "value": 139.615725283533
+  },
+  "ships.truth.g1.held": {
+   "code": "e383a67db66e2554",
+   "round": "pct2",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9984030496600041
+  },
+  "ships.truth.g15.half_width_median": {
+   "code": "e383a67db66e2554",
+   "round": ",d",
+   "source": "../runs/truth_ships.csv",
+   "unit": "m",
+   "value": 3255.5866229569388
+  },
+  "ships.truth.g15.held": {
+   "code": "e383a67db66e2554",
+   "round": "pct2",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9995020983593432
+  },
+  "ships.truth.g30.half_width_median": {
+   "code": "e383a67db66e2554",
+   "round": ",d",
+   "source": "../runs/truth_ships.csv",
+   "unit": "m",
+   "value": 6767.210665644373
+  },
+  "ships.truth.g30.held": {
+   "code": "e383a67db66e2554",
+   "round": "pct2",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9994798034961888
+  },
+  "ships.truth.g30.s5000.certain_found": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.10822940112910963
+  },
+  "ships.truth.g30.s5000.dead": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.046418951330209214
+  },
+  "ships.truth.g30.s5000.possible_per_true": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 3.4492915390575996
+  },
+  "ships.truth.g5.half_width_median": {
+   "code": "e383a67db66e2554",
+   "round": ",d",
+   "source": "../runs/truth_ships.csv",
+   "unit": "m",
+   "value": 897.1732009268823
+  },
+  "ships.truth.g5.held": {
+   "code": "e383a67db66e2554",
+   "round": "pct2",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9992940375308963
+  },
+  "ships.truth.g60.half_width_median": {
+   "code": "e383a67db66e2554",
+   "round": ",d",
+   "source": "../runs/truth_ships.csv",
+   "unit": "m",
+   "value": 13761.27912024149
+  },
+  "ships.truth.g60.held": {
+   "code": "e383a67db66e2554",
+   "round": "pct2",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9994500416673324
+  },
+  "ships.truth.g60.s5000.dead": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.07338513015368911
+  },
+  "ships.weights.certain.most": {
+   "value": 7.35704728484512,
+   "round": ".1f",
+   "unit": "percent",
+   "source": "../runs/pages_ships.csv",
+   "code": "e383a67db66e2554"
+  },
+  "time.c8.g15.certain.core, weighted": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/time_ships.csv",
+   "unit": "us",
+   "value": 4.535300000000001
+  },
+  "time.c8.g15.certain.rectangle": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/time_ships.csv",
+   "unit": "us",
+   "value": 10.71845
+  },
+  "time.c8.g15.certain.shortest side, weighted": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/time_ships.csv",
+   "unit": "us",
+   "value": 7.978650000000002
+  },
+  "time.c8.g15.live": {
+   "code": "e383a67db66e2554",
+   "round": ",d",
+   "source": "../runs/time_ships.csv",
+   "unit": "objects",
+   "value": 112417.75
+  },
+  "time.c8.g15.possible.core, weighted": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/time_ships.csv",
+   "unit": "us",
+   "value": 11.645999999999999
+  },
+  "time.c8.g15.possible.rectangle": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/time_ships.csv",
+   "unit": "us",
+   "value": 11.51915
+  },
+  "time.c8.g15.update.core, weighted": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/structures_time_ships.csv",
+   "unit": "us",
+   "value": 29.098
+  },
+  "time.c8.g15.update.rectangle": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/structures_time_ships.csv",
+   "unit": "us",
+   "value": 15.593
+  },
+  "time.c8.g15.update.rectangle, best path": {
+   "code": "e383a67db66e2554",
+   "round": ".1f",
+   "source": "../runs/structures_time_ships.csv",
+   "unit": "us",
+   "value": 29.701
+  },
+  "ships.main.g30.vs_best.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.6660995770274162
+  },
+  "ships.main.g30.vs_best.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.7161414699533757
+  },
+  "ships.main.g30.vs_best": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.6934310402778556
+  },
+  "ships.main.g30.vs_rect.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.48818545718153794
+  },
+  "ships.main.g30.vs_rect.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.527989531301758
+  },
+  "ships.main.g60.vs_rect.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.32285945555559337
+  },
+  "ships.main.g60.vs_rect.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.3653693542662894
+  },
+  "ships.main.g15.possible.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.9545404743435895
+  },
+  "ships.main.g15.possible.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.9844576089113365
+  },
+  "ships.main.g60.possible.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.9320876405938369
+  },
+  "ships.main.g60.possible.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.9773603103946243
+  },
+  "ships.main.g5.vs_rect": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.8785655651396569
+  },
+  "ships.main.g15.vs_rect": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.6325972709919166
+  },
+  "aircraft.main.g15.possible.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "ratio",
+   "value": 1.0860532500717939
+  },
+  "aircraft.main.g15.possible.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "ratio",
+   "value": 1.1309194025409945
+  },
+  "aircraft.main.g5.possible.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "ratio",
+   "value": 0.9378789746557944
+  },
+  "aircraft.main.g5.possible.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_aircraft.csv",
+   "unit": "ratio",
+   "value": 0.9814770962941061
+  },
+  "aircraft.truth.g15.held.lo": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_aircraft.csv",
+   "unit": "share",
+   "value": 0.9993314567206193
+  },
+  "aircraft.truth.g15.held.hi": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_aircraft.csv",
+   "unit": "share",
+   "value": 0.9995515861098655
+  },
+  "aircraft.truth.g15.s100000.certain_found.lo": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_aircraft.csv",
+   "unit": "share",
+   "value": 0.09351027748059457
+  },
+  "aircraft.truth.g15.s100000.certain_found.hi": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_aircraft.csv",
+   "unit": "share",
+   "value": 0.10349053828806745
+  },
+  "aircraft.truth.g15.s100000.dead.lo": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_aircraft.csv",
+   "unit": "share",
+   "value": 0.3441962929200851
+  },
+  "aircraft.truth.g15.s100000.dead.hi": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_aircraft.csv",
+   "unit": "share",
+   "value": 0.35626535626535627
+  },
+  "aircraft.truth.g15.s100000.possible_per_true.lo": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_aircraft.csv",
+   "unit": "share",
+   "value": 8.601654064272212
+  },
+  "aircraft.truth.g15.s100000.possible_per_true.hi": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_aircraft.csv",
+   "unit": "share",
+   "value": 9.340601255368352
+  },
+  "ships.look900.g30.vs_rect.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.2793945593405804
+  },
+  "ships.look900.g30.vs_rect.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.3020957183801106
+  },
+  "ships.main.g1.vs_rect.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.9385474429919578
+  },
+  "ships.main.g1.vs_rect.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.9682235570683771
+  },
+  "ships.main.g30.plain.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.6855434476635873
+  },
+  "ships.main.g30.plain.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.7232867201904994
+  },
+  "ships.main.g30.speed.vs_best.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.682012006212769
+  },
+  "ships.main.g30.speed.vs_best.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.7869620680487796
+  },
+  "ships.main.g60.possible_plain.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 1.0141044612512355
+  },
+  "ships.main.g60.possible_plain.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 1.0561673641910572
+  },
+  "ships.truth.g1.held.lo": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9982012370372249
+  },
+  "ships.truth.g1.held.hi": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9986461425185799
+  },
+  "ships.truth.g15.held.lo": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9994359696305373
+  },
+  "ships.truth.g15.held.hi": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.999591436210464
+  },
+  "ships.truth.g30.held.lo": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.999409215102088
+  },
+  "ships.truth.g30.held.hi": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9995680126339012
+  },
+  "ships.truth.g30.s5000.certain_found.lo": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.1066010660106601
+  },
+  "ships.truth.g30.s5000.certain_found.hi": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.10984905694477744
+  },
+  "ships.truth.g30.s5000.dead.lo": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.041793175175282665
+  },
+  "ships.truth.g30.s5000.dead.hi": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.05240508215656321
+  },
+  "ships.truth.g30.s5000.possible_per_true.lo": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 3.3751029951768268
+  },
+  "ships.truth.g30.s5000.possible_per_true.hi": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 3.520018602488083
+  },
+  "ships.truth.g5.held.lo": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9992219744437258
+  },
+  "ships.truth.g5.held.hi": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9993926005797427
+  },
+  "ships.truth.g60.held.lo": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9993422427912684
+  },
+  "ships.truth.g60.held.hi": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.9995808495614718
+  },
+  "ships.truth.g60.s5000.dead.lo": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.06598057368428664
+  },
+  "ships.truth.g60.s5000.dead.hi": {
+   "code": "e383a67db66e2554",
+   "round": "pct1",
+   "source": "../runs/truth_ships.csv",
+   "unit": "share",
+   "value": 0.08281391815387393
+  },
+  "ships.main.g5.vs_rect.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.8606646104466648
+  },
+  "ships.main.g5.vs_rect.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.8968362546345768
+  },
+  "ships.main.g15.vs_rect.lo": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.6110158695329363
+  },
+  "ships.main.g15.vs_rect.hi": {
+   "code": "e383a67db66e2554",
+   "round": ".2f",
+   "source": "../runs/pages_ships.csv",
+   "unit": "ratio",
+   "value": 0.6550177056433181
+  }
+ }
+}

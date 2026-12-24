@@ -1,0 +1,5 @@
+M1  PASS  cases   120000  counterexamples 0  (29.6 s)
+M2  PASS  cases    64000  counterexamples 0  (17.0 s)
+M3  PASS  cases   720000  counterexamples 0  (32.7 s)
+M4  PASS  cases   180000  counterexamples 0  (32.7 s)
+ALL PASS

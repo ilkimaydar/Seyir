@@ -1,0 +1,7 @@
+T1  PASS      cases     15120  counterexamples 0  (0.1 s)
+C1  PASS      cases     15120  counterexamples 0  (0.1 s)
+T1b PASS      cases     13500  counterexamples 0  (0.5 s)
+L1  PASS      cases     53412  counterexamples 0  (4.3 s)
+T2  PASS      cases   1701000  counterexamples 0  (0.8 s)
+P3  PASS      cases     21000  counterexamples 0  (0.8 s)
+ALL PASS

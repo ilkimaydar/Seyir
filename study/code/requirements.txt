@@ -1,7 +1,9 @@
-# versions of the tests on this machine (2026-12-24); the runs on Colab print their own
-numpy==2.5.3
+# versions of the runs on Colab
+numpy==2.4.6
+pyarrow==23.0.1
+# a faster reader of the aircraft files, optional: the runs took the newest version of 24 December 2026
+orjson==3.13.0
+# only for the tests and the comparison with the public tree
 pytest==9.1.1
 hypothesis==6.170.17
 Rtree==1.4.1
-# only for reading the ship files; not installed here, the version comes from the Colab logs
-pyarrow

@@ -1,0 +1,185 @@
+source,gap_min,method,pages_per_query,H,dt,cell
+ships,30.0,rectangle,8.547,0.0,,
+ships,30.0,rectangle,8.775,225.0,,
+ships,30.0,rectangle,8.25,112.5,,
+ships,30.0,rectangle,8.6643,450.0,,
+ships,30.0,"rectangle, best path",8.4523,56.25,,
+ships,30.0,"rectangle, best path",8.4407,112.5,,
+ships,30.0,"rectangle, best path",8.6647,0.0,,
+ships,30.0,rectangle,9.2947,56.25,,
+ships,30.0,shortest side,7.9828,0.0,,
+ships,30.0,shortest side,8.4688,56.25,,
+ships,30.0,"rectangle, best path",8.858,450.0,,
+ships,30.0,shortest side,7.7138,112.5,,
+ships,30.0,shortest side,7.8605,225.0,,
+ships,30.0,"rectangle, best path",8.535,225.0,,
+ships,30.0,shortest side,8.0528,450.0,,
+ships,30.0,core,7.3275,0.0,,
+ships,30.0,core,7.3463,56.25,,
+ships,30.0,core,8.0248,112.5,,
+ships,30.0,"shortest side, weighted",8.0308,112.5,,
+ships,30.0,"shortest side, weighted",8.1663,56.25,,
+ships,30.0,"shortest side, weighted",7.5155,450.0,,
+ships,30.0,"shortest side, weighted",7.9542,225.0,,
+ships,30.0,core,7.727,225.0,,
+ships,30.0,"shortest side, weighted",7.7212,0.0,,
+ships,30.0,core,7.7167,450.0,,
+ships,30.0,"core, weighted",6.574,0.0,,
+ships,30.0,"core, weighted",6.065,56.25,,
+ships,30.0,"core, weighted",6.0487,112.5,,
+ships,30.0,"core, weighted",6.698,225.0,,
+ships,30.0,"core, weighted",7.2895,450.0,,
+ships,30.0,time buckets,54.872,,112.5,13000.0
+ships,30.0,time buckets,36.6645,,225.0,13000.0
+ships,30.0,time buckets,36.435,,225.0,6500.0
+ships,30.0,time buckets,54.6733,,112.5,6500.0
+ships,30.0,time buckets,36.0288,,225.0,2600.0
+ships,30.0,time buckets,54.3877,,112.5,1300.0
+ships,30.0,time buckets,35.9728,,225.0,1300.0
+ships,30.0,time buckets,26.1783,,450.0,6500.0
+ships,30.0,time buckets,54.437,,112.5,2600.0
+ships,30.0,time buckets,26.395,,450.0,13000.0
+ships,30.0,time buckets,25.787,,450.0,2600.0
+ships,30.0,time buckets,25.7323,,450.0,1300.0
+ships,30.0,time buckets,20.1068,,900.0,6500.0
+ships,30.0,time buckets,19.7845,,900.0,2600.0
+ships,30.0,time buckets,20.3283,,900.0,13000.0
+ships,60.0,rectangle,12.7613,0.0,,
+ships,30.0,time buckets,19.7313,,900.0,1300.0
+ships,60.0,rectangle,12.1763,225.0,,
+ships,60.0,rectangle,12.2753,450.0,,
+ships,60.0,rectangle,12.4523,900.0,,
+ships,60.0,rectangle,12.379,112.5,,
+ships,60.0,"rectangle, best path",12.751,112.5,,
+ships,60.0,"rectangle, best path",14.0193,0.0,,
+ships,60.0,"rectangle, best path",12.6263,450.0,,
+ships,60.0,shortest side,10.7502,0.0,,
+ships,60.0,"rectangle, best path",13.089,900.0,,
+ships,60.0,shortest side,10.8348,112.5,,
+ships,60.0,shortest side,10.2902,450.0,,
+ships,60.0,shortest side,10.9447,225.0,,
+ships,60.0,"rectangle, best path",12.8687,225.0,,
+ships,60.0,shortest side,11.0157,900.0,,
+ships,60.0,core,9.766,0.0,,
+ships,60.0,"shortest side, weighted",9.7775,450.0,,
+ships,60.0,"shortest side, weighted",10.7487,112.5,,
+ships,60.0,"shortest side, weighted",11.353,0.0,,
+ships,60.0,"shortest side, weighted",9.9333,225.0,,
+ships,60.0,core,10.7128,225.0,,
+ships,60.0,"shortest side, weighted",10.5628,900.0,,
+ships,60.0,core,10.591,112.5,,
+ships,60.0,core,10.378,900.0,,
+ships,60.0,core,9.6903,450.0,,
+ships,60.0,"core, weighted",7.8085,0.0,,
+ships,60.0,"core, weighted",7.7388,112.5,,
+ships,60.0,"core, weighted",8.033,225.0,,
+ships,60.0,"core, weighted",9.143,900.0,,
+ships,60.0,"core, weighted",8.5838,450.0,,
+ships,60.0,time buckets,52.836,,225.0,13000.0
+ships,60.0,time buckets,36.8132,,450.0,13000.0
+ships,60.0,time buckets,36.6028,,450.0,6500.0
+ships,60.0,time buckets,52.0332,,225.0,2600.0
+ships,60.0,time buckets,36.1002,,450.0,2600.0
+ships,60.0,time buckets,52.6217,,225.0,6500.0
+ships,60.0,time buckets,36.0577,,450.0,1300.0
+ships,60.0,time buckets,28.2617,,900.0,13000.0
+ships,60.0,time buckets,51.9962,,225.0,1300.0
+ships,60.0,time buckets,28.0457,,900.0,6500.0
+ships,60.0,time buckets,27.5758,,900.0,2600.0
+ships,60.0,time buckets,27.5263,,900.0,1300.0
+ships,60.0,time buckets,23.4262,,1800.0,13000.0
+ships,60.0,time buckets,22.9947,,1800.0,1300.0
+ships,60.0,time buckets,23.2213,,1800.0,6500.0
+ships,15.0,rectangle,6.241,28.125,,
+ships,15.0,rectangle,6.4857,56.25,,
+ships,15.0,rectangle,6.9127,0.0,,
+ships,60.0,time buckets,23.043,,1800.0,2600.0
+ships,15.0,rectangle,6.2027,112.5,,
+ships,15.0,rectangle,6.609,225.0,,
+ships,15.0,"rectangle, best path",6.3607,28.125,,
+ships,15.0,"rectangle, best path",6.4307,0.0,,
+ships,15.0,shortest side,6.328,0.0,,
+ships,15.0,"rectangle, best path",6.3353,56.25,,
+ships,15.0,"rectangle, best path",6.563,112.5,,
+ships,15.0,shortest side,6.4942,28.125,,
+ships,15.0,shortest side,6.8123,56.25,,
+ships,15.0,shortest side,6.823,112.5,,
+ships,15.0,shortest side,6.2033,225.0,,
+ships,15.0,"rectangle, best path",6.6667,225.0,,
+ships,15.0,core,6.0523,0.0,,
+ships,15.0,"shortest side, weighted",6.4735,28.125,,
+ships,15.0,"shortest side, weighted",6.0007,225.0,,
+ships,15.0,"shortest side, weighted",6.613,112.5,,
+ships,15.0,core,6.1005,28.125,,
+ships,15.0,"shortest side, weighted",6.7583,56.25,,
+ships,15.0,core,5.8318,56.25,,
+ships,15.0,core,5.9898,112.5,,
+ships,15.0,core,6.0672,225.0,,
+ships,15.0,"shortest side, weighted",6.2607,0.0,,
+ships,15.0,"core, weighted",5.1612,0.0,,
+ships,15.0,"core, weighted",5.4725,28.125,,
+ships,15.0,"core, weighted",5.557,112.5,,
+ships,15.0,"core, weighted",5.3355,56.25,,
+ships,15.0,"core, weighted",5.3637,225.0,,
+ships,15.0,time buckets,60.5132,,56.25,13000.0
+ships,15.0,time buckets,38.389,,112.5,6500.0
+ships,15.0,time buckets,38.6507,,112.5,13000.0
+ships,15.0,time buckets,60.2655,,56.25,2600.0
+ships,15.0,time buckets,38.29,,112.5,2600.0
+ships,15.0,time buckets,60.257,,56.25,6500.0
+ships,15.0,time buckets,60.2152,,56.25,1300.0
+ships,15.0,time buckets,38.2248,,112.5,1300.0
+ships,15.0,time buckets,26.2903,,225.0,13000.0
+ships,15.0,time buckets,26.0442,,225.0,6500.0
+ships,15.0,time buckets,25.9285,,225.0,2600.0
+ships,15.0,time buckets,25.8705,,225.0,1300.0
+ships,15.0,time buckets,19.0348,,450.0,13000.0
+ships,15.0,time buckets,18.8145,,450.0,6500.0
+ships,15.0,time buckets,18.5683,,450.0,1300.0
+ships,15.0,time buckets,18.6297,,450.0,2600.0
+ships,5.0,rectangle,5.5593,18.75,,
+ships,5.0,rectangle,5.057,0.0,,
+ships,5.0,rectangle,5.6117,37.5,,
+ships,5.0,rectangle,5.5983,9.375,,
+ships,5.0,rectangle,4.959,75.0,,
+ships,5.0,"rectangle, best path",5.1923,0.0,,
+ships,5.0,"rectangle, best path",5.045,9.375,,
+ships,5.0,shortest side,4.9367,0.0,,
+ships,5.0,"rectangle, best path",5.2153,75.0,,
+ships,5.0,"rectangle, best path",4.9983,37.5,,
+ships,5.0,"rectangle, best path",5.1953,18.75,,
+ships,5.0,shortest side,5.2218,18.75,,
+ships,5.0,shortest side,5.0265,75.0,,
+ships,5.0,shortest side,5.1835,9.375,,
+ships,5.0,shortest side,5.1113,37.5,,
+ships,5.0,core,5.079,0.0,,
+ships,5.0,"shortest side, weighted",5.626,0.0,,
+ships,5.0,core,5.1582,18.75,,
+ships,5.0,"shortest side, weighted",5.2848,9.375,,
+ships,5.0,"shortest side, weighted",5.3112,75.0,,
+ships,5.0,core,4.885,9.375,,
+ships,5.0,"shortest side, weighted",5.0237,18.75,,
+ships,5.0,core,4.9842,37.5,,
+ships,5.0,core,4.9698,75.0,,
+ships,5.0,"shortest side, weighted",5.281,37.5,,
+ships,5.0,"core, weighted",4.7658,0.0,,
+ships,5.0,"core, weighted",5.3348,9.375,,
+ships,5.0,"core, weighted",4.7468,75.0,,
+ships,5.0,"core, weighted",5.0248,18.75,,
+ships,5.0,"core, weighted",4.7983,37.5,,
+ships,5.0,time buckets,73.5203,,18.75,13000.0
+ships,5.0,time buckets,73.2947,,18.75,2600.0
+ships,5.0,time buckets,73.2513,,18.75,1300.0
+ships,5.0,time buckets,44.2383,,37.5,6500.0
+ships,5.0,time buckets,44.1592,,37.5,1300.0
+ships,5.0,time buckets,44.548,,37.5,13000.0
+ships,5.0,time buckets,73.2803,,18.75,6500.0
+ships,5.0,time buckets,44.2347,,37.5,2600.0
+ships,5.0,time buckets,28.2468,,75.0,6500.0
+ships,5.0,time buckets,28.5232,,75.0,13000.0
+ships,5.0,time buckets,28.173,,75.0,2600.0
+ships,5.0,time buckets,28.0963,,75.0,1300.0
+ships,5.0,time buckets,18.7768,,150.0,13000.0
+ships,5.0,time buckets,18.3988,,150.0,2600.0
+ships,5.0,time buckets,18.527,,150.0,6500.0
+ships,5.0,time buckets,18.3467,,150.0,1300.0

@@ -78,7 +78,7 @@ def prepare(a):
                 with mp.Pool(max(1, JOBS)) as pool: tr = S.aircraft_tracks(paths, real, window, pool)
             break
         except IOError as e: log("no file for", src, real, repr(e)[:100])
-    save(src, day, tr); r = dict(source=src, day="%04d-%02d-%02d" % tuple(day), read="%04d-%02d-%02d" % real, files=info, seconds=round(time.time() - t0, 1), **tr["info"]); log("tracks", json.dumps(r)[:400]); return r
+    save(src, day, tr); r = dict(source=src, day="%04d-%02d-%02d" % tuple(day), read="%04d-%02d-%02d" % real, files=info, seconds=round(time.time() - t0, 1), **{"traces" if k == "files" else k: v for k, v in tr["info"].items()}); log("tracks", json.dumps(r)[:400]); return r
 
 
 def tracks_for(src, days, mock, window=None):

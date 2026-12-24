@@ -48,7 +48,8 @@ def idea():
     x = ax[2]; o0, o1, c0, c1 = lo[page].min(0), hi[page].max(0), lo[page].max(0), hi[page].min(0); rect(x, a, b, fc=fs.TINT[0], ec="none")
     for i in page: rect(x, lo[i], hi[i], fc="none", ec=AMBER, lw=.8)
     rect(x, c0, c1, fc=RED, ec=RED, lw=1.0); rect(x, o0, o1, fc="none", ec=fs.INK, lw=1.4, ls=(0, (4, 2))); rect(x, a, b, fc="none", ec=BLUE, lw=1.7); say(x, "core", (c0 + c1) / 2, color="white"); say(x, "zone", (a[0], b[1] + 60), ha="left", va="bottom"); say(x, "outer box", (o1[0], o1[1] + 70), ha="right", va="bottom")
-    for x in ax[1:]: x.set_xlim(-120, w - 120); x.set_ylim(2150, 2150 + h)
+    for x in ax[1:]:                                                                      # a frame, so that a box that leaves the map reads as cut by the map
+        x.set_xlim(-120, w - 120); x.set_ylim(2150, 2150 + h); [(s.set_visible(True), s.set_color("#b5b5b5"), s.set_linewidth(.6)) for s in x.spines.values()]
     for x, l, t in zip(ax, "abc", ("One ship", "Two kinds of answers", "One index page")): fs.panel(x, l, t)
     fs.save(fig, os.path.join(OUT, "idea"), data=S + T, source="example_ships.csv, example_track.csv",
             alt="Three maps. Left: three nested squares around the last report of a ship, for one, two and three minutes, and the true course that turns away inside them. Middle: a square zone; the boxes of four ships lie inside it, the boxes of six ships cross its edge. Right: four of these six ships with a dashed box around them and a filled rectangle that all four boxes share; the rectangle reaches out of the zone.")
@@ -104,12 +105,12 @@ def cost():
     for x, l, t in zip(ax, "abcd", ("Pages, certain", "Pages, possible", "Time, certain", "Time, possible")): fs.panel(x, l, t)
     ax[0].set_ylabel("Pages"); ax[2].set_ylabel("Time (µs)"); [x.set_xlabel("Zone side (km)") for x in ax[:2]]; [x.set_xlabel("Ships (1,000)") for x in ax[2:]]
     if not all(os.path.exists(os.path.join(ANA, f)) for f in ("by_side.csv", "time.csv")): return waiting(fig, ax, "cost")
-    P = [r for r in rows("by_side.csv", ANA) if r["source"] == "ships" and r["part"] == "main" and r["gap_min"] == 30 and r["side"] > 0]; T = [r for r in rows("time.csv", ANA) if r["gap_min"] == 15]; f = families([r for r in P if r["query"] == "possible" and r["side"] <= 20000], "pages"); g = families([r for r in T if r["query"] == "possible"], "us"); many = sorted({r["live"] / 1000 for r in T})
-    for x, q in zip(ax[:2], K): lines(x, [r for r in P if r["query"] == q], "side", "pages", f, 1e-3, (1, 5, 50))
-    for x, q in zip(ax[2:], K): lines(x, [r for r in T if r["query"] == q], "live", "us", g, 1e-3, many if len(many) < 4 else [many[0], many[(len(many) - 1) // 2], many[-1]])
+    P = [r for r in rows("by_side.csv", ANA) if r["source"] == "ships" and r["part"] == "main" and r["gap_min"] == 30 and r["side"] > 0]; T = [r for r in rows("time.csv", ANA) if r["gap_min"] == 15]; f = {q: families([r for r in P if r["query"] == q and r["side"] <= 20000], "pages") for q in K}; g = {q: families([r for r in T if r["query"] == q], "us") for q in K}; many = sorted({r["live"] / 1000 for r in T})
+    for x, q in zip(ax[:2], K): lines(x, [r for r in P if r["query"] == q], "side", "pages", f[q], 1e-3, (1, 5, 50))
+    for x, q in zip(ax[2:], K): lines(x, [r for r in T if r["query"] == q], "live", "us", g[q], 1e-3, many if len(many) < 4 else [many[0], many[(len(many) - 1) // 2], many[-1]])
     for x, l in zip(ax, "abcd"): named(x, l)
     h, n = ax[0].get_legend_handles_labels(); fig.legend(h, ["core (ours)" if k == "ours" else k for k in n], ncols=5, loc="outside lower center", columnspacing=1.0, handlelength=1.9, handletextpad=.4, fontsize=7.2)
-    fs.save(fig, os.path.join(OUT, "cost"), data=[dict(panel="pages", x=r["side"], query=r["query"], method=r["method"], y=r["pages"]) for r in P if r["method"] in f.values()] + [dict(panel="time", x=r["live"], query=r["query"], method=r["method"], y=r["us"]) for r in T if r["method"] in g.values()], source="by_side.csv and time.csv from analyse.py",
+    fs.save(fig, os.path.join(OUT, "cost"), data=[dict(panel="pages", x=r["side"], query=r["query"], method=r["method"], y=r["pages"]) for r in P if r["method"] in f[r["query"]].values()] + [dict(panel="time", x=r["live"], query=r["query"], method=r["method"], y=r["us"]) for r in T if r["method"] in g[r["query"]].values()], source="by_side.csv and time.csv from analyse.py",
             alt="Four line charts side by side. Left two: pages per query against the side of the zone, for certain and for possible answers. Right two: microseconds per query against the number of ships in thousands. One line per method.")
 
 
@@ -125,7 +126,8 @@ def interval():
         for n, k in zip(S, ("vs_rect", "possible")): fs.line(x, u, [r[k + "_r"] for r in d], [r[k + "_lo"] for r in d], [r[k + "_hi"] for r in d], name=n)
     u = [r["gap_min"] for r in A]
     for n, k in zip(S, ("certain_wrong", "possible_missed", "dead", "last")): fs.line(ax[2], u, [100 * r[k] for r in A], [100 * r[k + "_lo"] for r in A], [100 * r[k + "_hi"] for r in A], name=n)
-    for x, v in zip(ax, ((1, 5, 15, 60), (1, 5, 15), (1, 5, 15, 60))): x.set_xscale("log"); x.set_xticks(v); x.set_xticklabels(["%g" % k for k in v]); x.minorticks_off(); fs.grid(x)
+    for x, v in zip(ax, ((1, 5, 15, 60), (5, 15), (1, 5, 15, 60))): x.set_xscale("log"); x.set_xticks(v); x.set_xticklabels(["%g" % k for k in v]); x.minorticks_off(); fs.grid(x)
+    ax[1].set_xlim(3.6, 21)
     for x, l in zip(ax, "abc"): named(x, l)
     ax[0].set_ylim(0, None); h, n = ax[2].get_legend_handles_labels(); fig.legend(h, n, ncols=4, loc="outside lower center", columnspacing=1.0, handlelength=1.9, handletextpad=.4, fontsize=7.2)
     fs.save(fig, os.path.join(OUT, "interval"), data=[r for r in C if r["part"] == "main"] + A, source="curves.csv and answers_ships.csv from analyse.py", alt="Three line charts against the minutes between two reports. Left and middle: pages of our tree divided by the pages of the better enclosing rectangle for ships and aircraft, one line for certain and one for possible answers. Right: share of wrong or missing answers for certain answers, possible answers, extrapolated places, and last reported places.")

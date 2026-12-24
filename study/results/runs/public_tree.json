@@ -1,0 +1,134 @@
+[
+ {
+  "minute": 0.0,
+  "side": 2000.0,
+  "zones": 100,
+  "live": 12993,
+  "public": 536,
+  "own": 636,
+  "own_best_path": 570,
+  "same_answers": 67,
+  "left_overs": 34
+ },
+ {
+  "minute": 0.0,
+  "side": 10000.0,
+  "zones": 100,
+  "live": 12993,
+  "public": 598,
+  "own": 675,
+  "own_best_path": 617,
+  "same_answers": 73,
+  "left_overs": 75
+ },
+ {
+  "minute": 0.0,
+  "side": 50000.0,
+  "zones": 100,
+  "live": 12993,
+  "public": 760,
+  "own": 830,
+  "own_best_path": 779,
+  "same_answers": 71,
+  "left_overs": 123
+ },
+ {
+  "minute": 10.0,
+  "side": 2000.0,
+  "zones": 100,
+  "live": 13103,
+  "public": 555,
+  "own": 643,
+  "own_best_path": 529,
+  "same_answers": 56,
+  "left_overs": 78
+ },
+ {
+  "minute": 10.0,
+  "side": 10000.0,
+  "zones": 100,
+  "live": 13103,
+  "public": 654,
+  "own": 777,
+  "own_best_path": 630,
+  "same_answers": 53,
+  "left_overs": 105
+ },
+ {
+  "minute": 10.0,
+  "side": 50000.0,
+  "zones": 100,
+  "live": 13103,
+  "public": 852,
+  "own": 916,
+  "own_best_path": 764,
+  "same_answers": 48,
+  "left_overs": 215
+ },
+ {
+  "minute": 20.0,
+  "side": 2000.0,
+  "zones": 100,
+  "live": 13192,
+  "public": 657,
+  "own": 649,
+  "own_best_path": 576,
+  "same_answers": 37,
+  "left_overs": 86
+ },
+ {
+  "minute": 20.0,
+  "side": 10000.0,
+  "zones": 100,
+  "live": 13192,
+  "public": 655,
+  "own": 652,
+  "own_best_path": 591,
+  "same_answers": 38,
+  "left_overs": 127
+ },
+ {
+  "minute": 20.0,
+  "side": 50000.0,
+  "zones": 100,
+  "live": 13192,
+  "public": 898,
+  "own": 883,
+  "own_best_path": 873,
+  "same_answers": 43,
+  "left_overs": 339
+ },
+ {
+  "minute": 30.0,
+  "side": 2000.0,
+  "zones": 100,
+  "live": 13278,
+  "public": 616,
+  "own": 602,
+  "own_best_path": 611,
+  "same_answers": 34,
+  "left_overs": 119
+ },
+ {
+  "minute": 30.0,
+  "side": 10000.0,
+  "zones": 100,
+  "live": 13278,
+  "public": 701,
+  "own": 665,
+  "own_best_path": 702,
+  "same_answers": 34,
+  "left_overs": 176
+ },
+ {
+  "minute": 30.0,
+  "side": 50000.0,
+  "zones": 100,
+  "live": 13278,
+  "public": 879,
+  "own": 791,
+  "own_best_path": 826,
+  "same_answers": 35,
+  "left_overs": 359
+ }
+]

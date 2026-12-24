@@ -6,13 +6,13 @@
    "name": "ships",
    "what": "eight test days of ships, five report gaps, all methods",
    "command": "cd code; python3 short.py ships --minutes 26",
-   "minutes": "follows"
+   "minutes": 17.9
   },
   {
    "name": "aircraft",
    "what": "four test days of aircraft",
    "command": "cd code; python3 short.py aircraft --minutes 26",
-   "minutes": "follows"
+   "minutes": 10.1
   },
   {
    "name": "time",

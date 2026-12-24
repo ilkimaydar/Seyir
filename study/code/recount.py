@@ -69,8 +69,8 @@ def main(folder, numbers, least=None):
             two = [m for m in ("rectangle", "rectangle, best path") if m in here]; rect = min(two, key=lambda m: M("possible", m)); four = two + [m for m in ("shortest side", "shortest side, weighted") if m in here]; riv = min(four, key=lambda m: M("certain", m))
             side = [m for m in ("shortest side", "shortest side, weighted") if m in here]
             for q in ("certain", "possible"):
-                got["%s.%s.rectangle family" % (tag, q)] = M(q, rect)
-                if side: got["%s.%s.side family" % (tag, q)] = M(q, min(side, key=lambda m: M("possible", m)))
+                got["%s.%s.rectangle family" % (tag, q)] = min(M(q, m) for m in two)
+                if side: got["%s.%s.side family" % (tag, q)] = min(M(q, m) for m in side)
             for name, q, a, b, s in (("vs_best", "certain", ours, riv, S), ("vs_rect", "certain", ours, rect, S), ("plain", "certain", "core", rect, S), ("possible", "possible", ours, rect, S), ("possible_plain", "possible", "core", rect, S), ("speed.vs_best", "certain", ours, riv, {"-1.0"}), ("speed.vs_rect", "certain", ours, rect, {"-1.0"}), ("speed.possible", "possible", ours, rect, {"-1.0"})):
                 x, y = P.per_step(k, q, a, s), P.per_step(k, q, b, s)
                 if x and y:

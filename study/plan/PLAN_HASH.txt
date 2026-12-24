@@ -39,3 +39,11 @@ e383a67db66e2554e4d01499e31f997d7eea4d6f74167c1781eae8c6ef462a71  code/analyse.p
 
 Added at 2026-12-24T09:52:00Z, before any run of the short set was back: a second program for the same numbers, code/recount.py (other code, no numpy); on invented rows it agrees with analyse.py in 1,108 of 1,108 numbers and finds a planted change of one page.
 80172498d60ed8b3f8243ec4cf87301617386125005dd46cec9d49195ecfb1b8  code/recount.py
+
+Repair of the run program at 2026-12-24T13:57:20Z: the job CP4-S2_aircraft stopped after its first day with a name clash (two entries called "files" in one record); nothing had been measured. Only the name of that entry changed ("traces" for the number of read trace files); no rule, day, method or size changed. The same job is filed as CP4-S2b_aircraft from a file of ours
+a09f1b1899beb0a44f33e13abef63c7249af85cbcd88b11434aaa0de1c3496cc  code/experiment.py
+
+Rule for the rival in the printed tables, changed AFTER the ship results of the short set had been seen (and before any aircraft result): each row that names a rival tree shows, for the certain list and for the possible list apart, the better of its two insertion methods (plain or weighted, for the shortest side; plain or best path, for the rectangle). The first version of the program had fixed one insertion method per rival. The change can only make a rival better, never our tree; the ratios with intervals (against the best of all four rival trees, day by day in the plan) did not change.
+74b4197d3cf1fdcfd09c04896ed45349a679bbcb9554f0d010adc85501f9df8b  paper/make_numbers.py
+
+Correction of the line above (2026-12-24T13:57:35Z): "the best of all four rival trees" is chosen once per interval and kind of zone, as the one with the fewest mean pages for certain answers over all test days (analyse.py, line 104), not day by day.

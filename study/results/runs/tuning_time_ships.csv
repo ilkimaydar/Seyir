@@ -1,0 +1,47 @@
+source,gap_min,method,pages_per_query,H,dt,cell
+ships,15.0,rectangle,6.9127,0.0,,
+ships,15.0,rectangle,6.241,28.125,,
+ships,15.0,rectangle,6.2027,112.5,,
+ships,15.0,rectangle,6.4857,56.25,,
+ships,15.0,rectangle,6.609,225.0,,
+ships,15.0,"rectangle, best path",6.3353,56.25,,
+ships,15.0,"rectangle, best path",6.3607,28.125,,
+ships,15.0,"rectangle, best path",6.4307,0.0,,
+ships,15.0,shortest side,6.328,0.0,,
+ships,15.0,shortest side,6.4942,28.125,,
+ships,15.0,shortest side,6.8123,56.25,,
+ships,15.0,shortest side,6.2033,225.0,,
+ships,15.0,shortest side,6.823,112.5,,
+ships,15.0,"rectangle, best path",6.6667,225.0,,
+ships,15.0,"rectangle, best path",6.563,112.5,,
+ships,15.0,"shortest side, weighted",6.2607,0.0,,
+ships,15.0,core,6.0523,0.0,,
+ships,15.0,core,6.1005,28.125,,
+ships,15.0,core,5.8318,56.25,,
+ships,15.0,"shortest side, weighted",6.4735,28.125,,
+ships,15.0,"shortest side, weighted",6.7583,56.25,,
+ships,15.0,"shortest side, weighted",6.613,112.5,,
+ships,15.0,"shortest side, weighted",6.0007,225.0,,
+ships,15.0,core,6.0672,225.0,,
+ships,15.0,core,5.9898,112.5,,
+ships,15.0,"core, weighted",5.1612,0.0,,
+ships,15.0,"core, weighted",5.4725,28.125,,
+ships,15.0,"core, weighted",5.557,112.5,,
+ships,15.0,"core, weighted",5.3355,56.25,,
+ships,15.0,"core, weighted",5.3637,225.0,,
+ships,15.0,time buckets,60.257,,56.25,6500.0
+ships,15.0,time buckets,60.5132,,56.25,13000.0
+ships,15.0,time buckets,38.6507,,112.5,13000.0
+ships,15.0,time buckets,38.389,,112.5,6500.0
+ships,15.0,time buckets,60.2655,,56.25,2600.0
+ships,15.0,time buckets,26.2903,,225.0,13000.0
+ships,15.0,time buckets,25.9285,,225.0,2600.0
+ships,15.0,time buckets,38.29,,112.5,2600.0
+ships,15.0,time buckets,26.0442,,225.0,6500.0
+ships,15.0,time buckets,60.2152,,56.25,1300.0
+ships,15.0,time buckets,38.2248,,112.5,1300.0
+ships,15.0,time buckets,19.0348,,450.0,13000.0
+ships,15.0,time buckets,18.8145,,450.0,6500.0
+ships,15.0,time buckets,25.8705,,225.0,1300.0
+ships,15.0,time buckets,18.6297,,450.0,2600.0
+ships,15.0,time buckets,18.5683,,450.0,1300.0

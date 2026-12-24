@@ -25,6 +25,20 @@ def test_tracks_are_sorted_and_jumps_split():
     x, y, s = S.mercator(np.array([180.0]), np.array([60.0])); assert abs(x[0] - np.pi * S.EARTH) < 1e-6 and abs(s[0] - 2) < 1e-12
 
 
+def test_a_step_at_the_speed_limit_is_no_jump():
+    lon = np.array([0.0, 0.01]); z = np.zeros(2); s = S.EARTH * np.radians(0.01); top = s - 200.0; assert top * 1.0 + 200.0 == s                       # one second between the reports
+    assert S.make_tracks(z.astype(int), np.array([0.0, 1.0]), lon, z, z, z, z.astype(int), z, top)["info"]["jumps"] == 0
+    assert S.make_tracks(z.astype(int), np.array([0.0, 1.0]), lon, z, z, z, z.astype(int), z, top - 0.01)["info"]["jumps"] == 1
+
+
+def test_reports_keep_time_and_place_and_round_outwards():
+    tr = world(60, seed=6); g = {c: dict(acc=0.06 + c, sat=400.0 + c) for c in range(4)}; m = S.thin(tr, 900.0, np.random.default_rng(2)); r = S.reports(tr, g, m).astype(float); i = np.flatnonzero(m); assert len(r) == len(i) > 500
+    d = tr["t"][i] - r[:, 0]; assert d.min() >= 0 and d.max() < 1 / 64                                                          # never later than the report itself
+    assert np.hypot(r[:, 1] - tr["x"][i], r[:, 2] - tr["y"][i]).max() <= 1.5 and np.abs(r[:, 3] - tr["vx"][i]).max() < 1e-5 and np.abs(r[:, 4] - tr["vy"][i]).max() < 1e-5
+    k, c = tr["k"][i], tr["cls"][i].astype(float); e = tr["eps"][i] * k + 1.5; assert (r[:, 5] >= e).all() and (r[:, 5] <= e + 1e-3).all(); assert (r[:, 6] == 0).all()
+    a = (0.06 + c) * k; assert (r[:, 7] >= a).all() and (r[:, 7] <= a + 1e-5).all(); assert (r[:, 8] >= 400 + c).all() and (r[:, 8] <= 400 + c + 1e-3).all()
+
+
 def test_thin_keeps_the_gap_and_spreads_the_phase():
     tr = world(200); m = S.thin(tr, 900.0, np.random.default_rng(3)); o, t = tr["obj"][m], tr["t"][m]; d = np.diff(t)[np.diff(o) == 0]
     assert d.min() >= 900 - 1e-6 and d.max() < 961; f = t[np.r_[True, np.diff(o) > 0]]; assert f.max() < 1020 and np.std(f) > 200; assert S.thin(tr, 0, None).all()

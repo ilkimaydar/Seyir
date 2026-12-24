@@ -1,0 +1,85 @@
+source,gap_min,method,pages_per_query,H,dt,cell
+aircraft,15.0,rectangle,29.0088,28.125,,
+aircraft,15.0,rectangle,29.0876,56.25,,
+aircraft,15.0,rectangle,26.0248,0.0,,
+aircraft,15.0,rectangle,34.2408,225.0,,
+aircraft,15.0,rectangle,29.162,112.5,,
+aircraft,15.0,"rectangle, best path",33.1256,0.0,,
+aircraft,15.0,"rectangle, best path",31.7012,28.125,,
+aircraft,15.0,"rectangle, best path",31.788,112.5,,
+aircraft,15.0,shortest side,22.8392,0.0,,
+aircraft,15.0,shortest side,24.0348,28.125,,
+aircraft,15.0,"rectangle, best path",37.0124,225.0,,
+aircraft,15.0,"rectangle, best path",31.2708,56.25,,
+aircraft,15.0,shortest side,23.2794,56.25,,
+aircraft,15.0,shortest side,23.5156,112.5,,
+aircraft,15.0,"shortest side, weighted",20.6626,56.25,,
+aircraft,15.0,shortest side,26.4194,225.0,,
+aircraft,15.0,core,19.7,0.0,,
+aircraft,15.0,"shortest side, weighted",24.6152,225.0,,
+aircraft,15.0,"shortest side, weighted",22.1546,28.125,,
+aircraft,15.0,core,23.6738,28.125,,
+aircraft,15.0,core,23.2102,56.25,,
+aircraft,15.0,"shortest side, weighted",21.0854,0.0,,
+aircraft,15.0,"shortest side, weighted",21.1168,112.5,,
+aircraft,15.0,core,23.6098,112.5,,
+aircraft,15.0,core,26.3918,225.0,,
+aircraft,15.0,"core, weighted",17.7366,0.0,,
+aircraft,15.0,"core, weighted",17.1348,28.125,,
+aircraft,15.0,"core, weighted",22.9638,225.0,,
+aircraft,15.0,"core, weighted",18.3348,56.25,,
+aircraft,15.0,"core, weighted",19.6316,112.5,,
+aircraft,15.0,time buckets,98.0928,,56.25,26000.0
+aircraft,15.0,time buckets,100.2116,,56.25,130000.0
+aircraft,15.0,time buckets,99.6232,,56.25,65000.0
+aircraft,15.0,time buckets,76.4176,,112.5,26000.0
+aircraft,15.0,time buckets,65.4596,,225.0,130000.0
+aircraft,15.0,time buckets,78.0554,,112.5,130000.0
+aircraft,15.0,time buckets,77.4834,,112.5,65000.0
+aircraft,15.0,time buckets,60.0314,,450.0,65000.0
+aircraft,15.0,time buckets,60.392,,450.0,130000.0
+aircraft,15.0,time buckets,65.0132,,225.0,65000.0
+aircraft,15.0,time buckets,64.7872,,225.0,26000.0
+aircraft,15.0,time buckets,59.9786,,450.0,26000.0
+aircraft,5.0,rectangle,9.674,0.0,,
+aircraft,5.0,rectangle,10.892,18.75,,
+aircraft,5.0,rectangle,10.7456,9.375,,
+aircraft,5.0,rectangle,10.0896,37.5,,
+aircraft,5.0,rectangle,10.9448,75.0,,
+aircraft,5.0,"rectangle, best path",10.524,9.375,,
+aircraft,5.0,"rectangle, best path",9.9732,0.0,,
+aircraft,5.0,"rectangle, best path",10.1912,37.5,,
+aircraft,5.0,"rectangle, best path",10.0144,18.75,,
+aircraft,5.0,shortest side,9.8008,0.0,,
+aircraft,5.0,"rectangle, best path",10.2172,75.0,,
+aircraft,5.0,shortest side,10.6284,9.375,,
+aircraft,5.0,shortest side,10.2722,18.75,,
+aircraft,5.0,shortest side,10.5182,37.5,,
+aircraft,5.0,shortest side,11.0144,75.0,,
+aircraft,5.0,"shortest side, weighted",9.1694,0.0,,
+aircraft,5.0,"shortest side, weighted",9.2464,37.5,,
+aircraft,5.0,core,8.525,0.0,,
+aircraft,5.0,"shortest side, weighted",10.0668,18.75,,
+aircraft,5.0,core,9.6706,18.75,,
+aircraft,5.0,"shortest side, weighted",9.3924,75.0,,
+aircraft,5.0,core,9.5974,37.5,,
+aircraft,5.0,core,9.367,9.375,,
+aircraft,5.0,"shortest side, weighted",9.0858,9.375,,
+aircraft,5.0,core,9.3378,75.0,,
+aircraft,5.0,"core, weighted",7.0998,18.75,,
+aircraft,5.0,time buckets,78.0372,,18.75,65000.0
+aircraft,5.0,"core, weighted",7.2296,0.0,,
+aircraft,5.0,"core, weighted",7.401,37.5,,
+aircraft,5.0,"core, weighted",6.9972,9.375,,
+aircraft,5.0,time buckets,78.7526,,18.75,130000.0
+aircraft,5.0,time buckets,77.4784,,18.75,26000.0
+aircraft,5.0,time buckets,55.6302,,37.5,130000.0
+aircraft,5.0,"core, weighted",8.1756,75.0,,
+aircraft,5.0,time buckets,39.8578,,75.0,26000.0
+aircraft,5.0,time buckets,31.7232,,150.0,65000.0
+aircraft,5.0,time buckets,54.9612,,37.5,65000.0
+aircraft,5.0,time buckets,32.1842,,150.0,130000.0
+aircraft,5.0,time buckets,40.615,,75.0,130000.0
+aircraft,5.0,time buckets,54.5226,,37.5,26000.0
+aircraft,5.0,time buckets,31.2892,,150.0,26000.0
+aircraft,5.0,time buckets,40.043,,75.0,65000.0

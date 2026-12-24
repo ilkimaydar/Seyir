@@ -1,0 +1,266 @@
+{
+ "command": "aircraft --minutes 20",
+ "engine_sha256": "08bb8b17817aff9ea02251f7111075223eccd299f83b896bfeaa38f2b89bff6a",
+ "cpu": "AMD EPYC 7B12",
+ "threads": 8,
+ "jobs": 6,
+ "python": "3.13.18",
+ "numpy": "2.4.6",
+ "mock": false,
+ "limit_minutes": 20.0,
+ "load_at_start": [
+  26.63037109375,
+  23.83544921875,
+  19.91845703125
+ ],
+ "seconds": 599.2,
+ "days": [
+  {
+   "source": "aircraft",
+   "day": "2024-07-20",
+   "read": "2024-07-20",
+   "files": [
+    {
+     "file": "v2024.07.20-planes-readsb-prod-0.tar.aa",
+     "bytes": 2000000000,
+     "sha256": "dad88acab799c99ea05555d061c85c3a1db5ae517ea0352f89adc5af13ff15ce"
+    },
+    {
+     "file": "v2024.07.20-planes-readsb-prod-0.tar.ab",
+     "bytes": 304194560,
+     "sha256": "08e9fe947f877b4eb99300952a13a9f05c2c659319985cc3fd90eeb12bd01051"
+    }
+   ],
+   "seconds": 81.3,
+   "objects": 38616,
+   "reports": 6603381,
+   "keys": 38114,
+   "keys_left_out": 20,
+   "jumps": 730,
+   "traces": 65125,
+   "errors": {}
+  },
+  {
+   "source": "aircraft",
+   "day": "2024-04-10",
+   "read": "2024-04-10",
+   "files": [
+    {
+     "file": "v2024.04.10-planes-readsb-prod-0.tar",
+     "bytes": 1966120960,
+     "sha256": "d2badcb9bf0d5abe445d4012f0e169db11294127de587a63c99b859d65f4808c"
+    }
+   ],
+   "seconds": 67.1,
+   "objects": 29974,
+   "reports": 5366172,
+   "keys": 29552,
+   "keys_left_out": 13,
+   "jumps": 536,
+   "traces": 54771,
+   "errors": {}
+  },
+  {
+   "source": "aircraft",
+   "day": "2024-10-10",
+   "read": "2024-10-10",
+   "files": [
+    {
+     "file": "v2024.10.10-planes-readsb-prod-0.tar.aa",
+     "bytes": 2000000000,
+     "sha256": "ba38ee16364210bfe228084a3abfe10be5c74d86689aac5a452fff7b2d3536ce"
+    },
+    {
+     "file": "v2024.10.10-planes-readsb-prod-0.tar.ab",
+     "bytes": 386810880,
+     "sha256": "8b2023f422ed49503f403de5889f4c946985cb1b5903e15a1ec94af2175e3088"
+    }
+   ],
+   "seconds": 109.3,
+   "objects": 34982,
+   "reports": 6445904,
+   "keys": 34554,
+   "keys_left_out": 7,
+   "jumps": 536,
+   "traces": 65217,
+   "errors": {}
+  },
+  {
+   "source": "aircraft",
+   "day": "2024-01-10",
+   "read": "2024-01-10",
+   "files": [
+    {
+     "file": "v2024.01.10-planes-readsb-prod-0.tar",
+     "bytes": 1572986880,
+     "sha256": "21321405b8718749add586a8ee50f38fa7b5568cf902308d2a0306a3888cab77"
+    }
+   ],
+   "seconds": 41.0,
+   "objects": 23967,
+   "reports": 4204924,
+   "keys": 23810,
+   "keys_left_out": 1,
+   "jumps": 169,
+   "traces": 44306,
+   "errors": {}
+  },
+  {
+   "source": "aircraft",
+   "day": "2024-07-10",
+   "read": "2024-07-10",
+   "files": [
+    {
+     "file": "v2024.07.10-planes-readsb-prod-0.tar.aa",
+     "bytes": 2000000000,
+     "sha256": "8ef9181f4a6fc4d7a5a44aeb328adc3ece4df0fd6511951badad7b3bab81f040"
+    },
+    {
+     "file": "v2024.07.10-planes-readsb-prod-0.tar.ab",
+     "bytes": 351953920,
+     "sha256": "d6de56bfa9d5db0438dc6877a659a410b4885e25e94831b8f89f75fe7f72ab5c"
+    }
+   ],
+   "seconds": 83.5,
+   "objects": 34905,
+   "reports": 6428806,
+   "keys": 34546,
+   "keys_left_out": 20,
+   "jumps": 634,
+   "traces": 62001,
+   "errors": {}
+  }
+ ],
+ "classes": [
+  "level flight",
+  "other flight",
+  "speed unknown"
+ ],
+ "weight": 0.2,
+ "parts": {
+  "curves": [
+   1,
+   1,
+   5.2
+  ],
+  "held 1": [
+   2,
+   2,
+   1.9
+  ],
+  "truth 1": [
+   4,
+   4,
+   9.5
+  ],
+  "main 1": [
+   4,
+   4,
+   33.6
+  ],
+  "held 2": [
+   1,
+   1,
+   1.2
+  ],
+  "truth 2": [
+   2,
+   2,
+   5.8
+  ],
+  "main 2": [
+   2,
+   2,
+   38.9
+  ],
+  "held 3": [
+   1,
+   1,
+   1.5
+  ],
+  "truth 3": [
+   2,
+   2,
+   8.5
+  ],
+  "main 3": [
+   2,
+   2,
+   30.0
+  ]
+ },
+ "growth": {
+  "0": {
+   "acc": 2.8666402005912466,
+   "sat": 110.71931817851748,
+   "dv": 317.3924484725914,
+   "bins": 8,
+   "pairs": 441751
+  },
+  "1": {
+   "acc": 6.795719786793291,
+   "sat": 54.76458384949338,
+   "dv": 372.1647660815024,
+   "bins": 8,
+   "pairs": 555861
+  },
+  "2": {
+   "acc": 56.587763729829966,
+   "sat": 5.6088530020012,
+   "dv": 317.3924484725914,
+   "bins": 5,
+   "pairs": 15589
+  }
+ },
+ "tuned": {
+  "15.0": {
+   "rectangle": {
+    "H": 0.0
+   },
+   "rectangle, best path": {
+    "H": 56.25
+   },
+   "shortest side": {
+    "H": 0.0
+   },
+   "shortest side, weighted": {
+    "H": 56.25
+   },
+   "core": {
+    "H": 0.0
+   },
+   "core, weighted": {
+    "H": 28.125
+   },
+   "time buckets": {
+    "dt": 450.0,
+    "cell": 26000.0
+   }
+  },
+  "5.0": {
+   "rectangle": {
+    "H": 0.0
+   },
+   "rectangle, best path": {
+    "H": 0.0
+   },
+   "shortest side": {
+    "H": 0.0
+   },
+   "shortest side, weighted": {
+    "H": 9.375
+   },
+   "core": {
+    "H": 0.0
+   },
+   "core, weighted": {
+    "H": 9.375
+   },
+   "time buckets": {
+    "dt": 150.0,
+    "cell": 26000.0
+   }
+  }
+ },
+ "finished": true
+}
