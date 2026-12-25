@@ -10,6 +10,8 @@ time_corner_ships.csv, structures_time_corner_ships.csv; keys trees.*), in which
 judged by the session of the short set. Sixth version, after CP4-R1 was back: its aircraft are a second draw of the random phases (the parallel reader had
 numbered the objects in the order in which its processes delivered them), so its rows stay apart (keys aircraft.again.*) and are only compared with one another.
 Seventh version, for PLAN_R2.md and before CP4-R2 was back: a tree that took a longer time horizon has new rows (*_horizon_ships.csv); they replace its old ones.
+Eighth version, for PLAN_R3.md and before CP4-R3 was back: the same for the time buckets, which got longer steps and smaller cells (*_steps_*.csv). Their aircraft
+belong to the second draw of the report times and stand with the rows of the corner points (keys aircraft.again.*).
 
   python3 analyse.py RUNS OUT [LEAST]
                                    RUNS holds pages_*.csv, structures_*.csv, tuning_*.csv, truth_*.csv, coverage_*.csv, time_*.csv,
@@ -78,6 +80,21 @@ def renewed(P, H, change, name, count=("zones", "answers", "pages", "live")):
     print(name, len(H) - len(N), "rows of unchanged trees are equal to the stored ones,", len(N), "rows are new:", sorted({(r["gap_min"], r["method"]) for r in N})); return [r for r in P if key(r) not in put] + N
 
 
+BUCKETS = "time buckets"
+def stepped(runs, src):
+    """PLAN_R3.md: the intervals at which the time buckets took a longer step or a smaller cell on the training day."""
+    p = os.path.join(runs, "result_steps%s.json" % ("" if src == "ships" else "_" + src)); return {float(g): [BUCKETS] for g in json.load(open(p)).get("changed_" + src, [])} if os.path.exists(p) else {}
+
+
+def beside(Q, N, name):
+    """The time buckets of a later run on the same draw of the report times: its other methods must repeat the rows of that draw, all answers must agree."""
+    if not N: return Q
+    key = lambda r: tuple(r[k] for k in ("part", "day", "gap_min", "cp", "side", "look", "query", "method")); val = lambda r: tuple(r[k] for k in ("zones", "answers", "pages", "live")); old = {key(r): val(r) for r in Q}; ask = {key(r)[:-1]: r["answers"] for r in Q}
+    bad = [key(r) for r in N if ask.get(key(r)[:-1]) != r["answers"] or (r["method"] != BUCKETS and old.get(key(r)) != val(r))]; new = [r for r in N if r["method"] == BUCKETS]
+    if bad or len({r["day"] for r in new}) != len({r["day"] for r in Q}): raise SystemExit("%s: %d rows differ from the stored draw, for example %s, or a day is missing" % (name, len(bad), bad[:2]))
+    print(name, len(N) - len(new), "rows of old methods are equal to the stored ones,", len(new), "rows are new"); return Q + new
+
+
 def grid(rows, sides, **want):
     """Mean over the zone sides of pages per zone, as {method: {(day, cp): value}}."""
     acc = {}
@@ -141,8 +158,9 @@ def main(runs, out, least=None):
         f = "pages_%s.csv" % src; P = read(os.path.join(runs, f)); st = read(os.path.join(runs, "structures_%s.csv" % src)); tun = read(os.path.join(runs, "tuning_%s.csv" % src))
         if not P: continue
         Q = read(os.path.join(runs, "pages_corner_%s.csv" % src)); new = {r["method"] for r in Q} - set(EIGHT)
-        if src == "aircraft" and Q: again(bk, Q, read(os.path.join(runs, "structures_corner_%s.csv" % src)), SIDES[src], src, "pages_corner_%s.csv" % src, out); Q = []
+        if src == "aircraft" and Q: Q = beside(Q, read(os.path.join(runs, "pages_steps_aircraft.csv")), "pages_steps_aircraft.csv"); again(bk, Q, read(os.path.join(runs, "structures_corner_%s.csv" % src)), SIDES[src], src, "pages_corner_%s.csv" % src, out); Q = []
         if Q: P = joined(P, Q, "pages_corner_%s.csv" % src); st = st + [r for r in read(os.path.join(runs, "structures_corner_%s.csv" % src)) if r["method"] in new]; tun = tun + read(os.path.join(runs, "tuning_corner_%s.csv" % src))
+        if src == "ships": P = renewed(P, read(os.path.join(runs, "pages_steps_ships.csv")), stepped(runs, src), "pages_steps_ships.csv"); st = renewed(st, read(os.path.join(runs, "structures_steps_ships.csv")), stepped(runs, src), "structures_steps_ships.csv", ("updates", "objects"))      # before the horizons, because the rectangle beside them ran with its old one
         if src == "ships": P = renewed(P, read(os.path.join(runs, "pages_horizon_ships.csv")), moved(runs), "pages_horizon_ships.csv"); st = renewed(st, read(os.path.join(runs, "structures_horizon_ships.csv")), moved(runs), "structures_horizon_ships.csv", ("updates", "reads", "writes", "objects", "pages", "leaves")); tun = tun + read(os.path.join(runs, "tuning_horizon_ships.csv"))
         P = whole_days(P, least); st = [r for r in st if (r["part"], r["gap_min"], r["day"]) in {(q["part"], q["gap_min"], q["day"]) for q in P}]
         S, gaps = SIDES[src], sorted({r["gap_min"] for r in P if r["part"] == "main"}); R = {}

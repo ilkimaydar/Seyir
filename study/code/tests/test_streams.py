@@ -1,5 +1,5 @@
 """Tests of the stream code on invented tracks and on small files in the documented formats of the sources."""
-import gzip, io, json, os, sys, tarfile
+import gzip, hashlib, io, json, os, sys, tarfile
 import numpy as np, pytest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 import streams as S
@@ -75,3 +75,49 @@ def test_aircraft_archive_in_two_parts(tmp_path):
     tr = S.aircraft_tracks(archive(str(tmp_path)), (2024, 4, 10), (0, 86400)); assert tr["info"]["objects"] == 2 and tr["info"]["files"] == 3 and sum(tr["info"]["errors"].values()) == 1
     a = tr["obj"] == 0; assert np.diff(tr["t"][a]).min() >= 15 and tr["t"][a][0] == 60; assert set(tr["cls"][a]) == {0} and set(np.unique(tr["cls"][~a])) == {1, 2}
     assert np.allclose(tr["eps"][a], 196) and np.allclose(tr["eps"][~a], 1862); assert np.allclose(np.hypot(tr["vx"][a], tr["vy"][a]) / tr["k"][a], 450 * S.KNOT)
+
+
+def test_a_trace_row_by_row():
+    """Every rule of the reader on one row of its own: height 24,000 and climb 500 feet per minute divide the classes, a containment radius holds until the
+    next one, rows without a place, on the ground, too early or closer than 15 seconds to the last one are left out, the window ends the reading."""
+    ok = [50.0, 8.0, 24000, 300.0, 10.0, 0, 499]; R = [[0.0, *ok], [9.0, *ok], [10.0, *ok], [24.9, *ok], [25.0, 50.1, 8.1, 23999, 300.0, 10.0, 0, 0], [40.0, 50.2, 8.2, 30000, 300.0, 10.0, 0, 500, {"rc": 75}], [55.0, 50.3, 8.3, 30000, None, 10.0, 0, 0, None], [70.0, 50.4, 8.4, 30000, 200.0, None, 0, 0, {}],
+        [85.0, None, 8.5, 30000, 300.0, 10.0, 0, 0], [100.0, 50.6, 8.6, "ground", 300.0, 10.0, 0, 0], [115.0, 50.7, 8.7, None, 300.0, 10.0, 0, 0, {"rc": 20000}], [130.0, 50.8, 8.8, 30000, 300.0, 10.0, 0, None, {"rc": 20001}], [145.0, 50.9, 8.9, 30000, 300.0, 10.0, 0, -499, {"rc": 25}], [160.0, 51.0, 9.0, 30000, 300.0, 10.0, 0, 0], [160.1, *ok]]
+    raw = json.dumps(dict(timestamp=1000.0, trace=R)).encode(); a = S.read_trace(raw, 900.0, (110.0, 260.0)); v = 300 * S.KNOT                  # second 0 of the trace is second 100 of the day
+    want = [(110, 50.0, 8.0, v, 10, 0, 1852), (125, 50.1, 8.1, v, 10, 1, 1852), (140, 50.2, 8.2, v, 10, 1, 75), (155, 50.3, 8.3, 0, 0, 2, 75), (170, 50.4, 8.4, 0, 0, 2, 75), (215, 50.7, 8.7, v, 10, 1, 20000), (230, 50.8, 8.8, v, 10, 1, 1852), (245, 50.9, 8.9, v, 10, 0, 25), (260, 51.0, 9.0, v, 10, 0, 25)]
+    assert np.allclose(a, np.array(want, float), rtol=1e-12); assert np.array_equal(a, S.read_trace(gzip.compress(raw), 900.0, (110.0, 260.0))); assert S.read_trace(raw, 900.0, (500.0, 600.0)) is None
+
+
+def test_age_bins_and_shares_of_the_fit():
+    """The bins of the plan in minutes, and the share of positions inside the box counted by hand for two classes."""
+    assert (S.BINS / 60).tolist() == [0, 1, 2, 5, 10, 20, 40, 80, 150]
+    g = {0: dict(acc=2.0, sat=10.0), 1: dict(acc=0.0, sat=1.0)}; at = lambda s: 0.5 * 2.0 * min(s, 10.0) * (2 * s - min(s, 10.0)); assert at(5.0) == 25 and at(20.0) == 300 and S.unit_growth(2.0, 10.0, np.array([5.0, 20.0])).tolist() == [25, 300]
+    p = np.array([[0, 0, 5.0, 25.0], [0, 0, 5.0, 25.1], [0, 0, 20.0, 300.0], [0, 0, 20.0, 301.0], [0, 0, 20.0, 1.0], [0, 7, 20.0, 299.0], [1, 0, 5.0, 0.0], [1, 2, 5.0, 0.1], [1, 2, 5.0, -3.0], [1, 2, 9.0, 0.0]])
+    c = S.coverage(p, g); none = [0, None]; assert c == {0: [[5, 0.6]] + [none] * 6 + [[1, 1.0]], 1: [[1, 1.0], none, [3, round(2 / 3, 5)]] + [none] * 5}
+
+
+def test_the_fit_finds_the_curve_of_the_data():
+    """Errors that lie on one curve: the fitted curve holds the wanted share of every bin and is hardly larger than the true one."""
+    rng = np.random.default_rng(4); acc, sat = 0.05, 300.0; P = []
+    for b in range(8): s = rng.uniform(S.BINS[b], S.BINS[b + 1], 3000); P.append(np.c_[np.zeros(3000), np.full(3000, b), s, S.unit_growth(acc, sat, s) * rng.uniform(0, 1, 3000) ** 0.01])
+    p = np.concatenate(P); f = S.fit_growth(p); assert f["bins"] == 8 and f["pairs"] == 24000 and f["dv"] == pytest.approx(f["acc"] * f["sat"]); new, old = (S.unit_growth(a, s, p[:, 2]) for a, s in ((f["acc"], f["sat"]), (acc, sat)))
+    assert all((p[p[:, 1] == b, 3] <= new[p[:, 1] == b]).mean() >= 0.999 for b in range(8)); assert new.mean() < 1.12 * old.mean() and f["dv"] == pytest.approx(acc * sat, rel=0.2); assert S.fit_growth(p[:1500]) is None
+
+
+def test_no_other_curve_is_smaller():
+    """Errors that grow like the root of the age lie on no curve of the model. The fit tries changes of the velocity that lie 17 percent apart, so a curve
+    between two of them may be smaller, but none that holds the wanted share in every bin has a mean radius more than 15 percent below the fitted one."""
+    rng = np.random.default_rng(8); P = []
+    for b in range(8): s = rng.uniform(max(S.BINS[b], 20.0), S.BINS[b + 1], 2000); P.append(np.c_[np.zeros(2000), np.full(2000, b), s, 40 * np.sqrt(s) * rng.uniform(0.2, 1, 2000)])
+    p = np.concatenate(P); f = S.fit_growth(p); size = lambda acc, sat: np.mean([S.unit_growth(acc, sat, q[:, 2]).mean() for q in P]); best = size(f["acc"], f["sat"])
+    for dv in np.geomspace(0.1, 60, 40):
+        for acc in np.geomspace(1e-3, 30, 60):
+            if size(acc, dv / acc) < 0.85 * best: assert not all((q[:, 3] <= S.unit_growth(acc, dv / acc, q[:, 2])).mean() >= 0.999 for q in P)
+
+
+def test_a_download_is_compared_with_its_checksum(tmp_path, monkeypatch):
+    monkeypatch.setattr(S.time, "sleep", lambda s: None); a, b, c = (str(tmp_path / n) for n in "abc"); raw = os.urandom(5000); open(a, "wb").write(raw); want = hashlib.sha256(raw).hexdigest()
+    r = S.fetch("file://" + a, b, want); assert r == dict(file="b", bytes=5000, sha256=want) and open(b, "rb").read() == raw
+    os.remove(a); assert S.fetch("file://" + a, b, want) == r                                   # the file that is there already is not fetched again
+    open(a, "wb").write(raw[:-1])
+    with pytest.raises(IOError): S.fetch("file://" + a, c, want, tries=2)
+    assert not os.path.exists(c + ".json"); assert S.fetch("file://" + a, c)["bytes"] == 4999

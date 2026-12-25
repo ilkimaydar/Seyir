@@ -2,17 +2,18 @@
 
 **Answers which ships, cars or planes are certainly in a zone and which ones may be there, while their last reports grow old.**
 
-Kept by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation.
+Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation.
 
 <!-- project: badges -->
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![verification](https://github.com/ilkimaydar/Seyir/actions/workflows/ci.yml/badge.svg)](https://github.com/ilkimaydar/Seyir/actions/workflows/ci.yml)
 [![Quickstart in Colab](https://img.shields.io/badge/Colab-Quickstart-F9AB00)](https://colab.research.google.com/github/ilkimaydar/Seyir/blob/main/Seyir_Quickstart.ipynb)
 [![Benchmarks in Colab](https://img.shields.io/badge/Colab-Benchmarks-F9AB00)](https://colab.research.google.com/github/ilkimaydar/Seyir/blob/main/Seyir_Benchmarks.ipynb)
-[![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Seyir-demo)
 <!-- end -->
 
 **Seyir** (Turkish for "voyage") keeps objects that report their place from time to time, such as ships or aircraft. Between two reports nobody knows exactly where they are, and the region where they can be grows. Ask who is in a zone and you therefore get two lists: whoever is there for certain, and whoever may be there.
+
+<p align="center"><img src="results_seyir/figures/idea.png" width="820" alt="Left: the region where one ship can be grows from minute to minute. Middle: boxes that lie wholly in a zone are certain, boxes that touch it are possible. Right: one page of the index with its outer box and the core, the part that all its boxes share."></p>
 
 1. **Two lists for one zone** (`Fleet.ask`). A report carries the error of the place, the error of the speed and the largest acceleration. The list of certain objects holds whatever happened since the last report.
 2. **A bound from the inside** (the core). Trees for moving objects remember a group by the rectangle around it. That says which objects may be in a zone, but not that any of them is certainly there. The core is a second, smaller box that moves and grows with the group and stays valid until the next update. Pages without a certain answer stay closed.
@@ -28,7 +29,7 @@ python -m seyir.selftest  # builds the index at the first use (about ten seconds
 from seyir import Fleet, gulf
 
 ids, reports = gulf()                                                    # 1,600 invented ships, the last report of each, one every 30 minutes
-fleet = Fleet(horizon=1800 / 16, zone=6500)                              # seconds ahead, metres
+fleet = Fleet(horizon=1800 / 16, zone=6500)                              # a sixteenth of the time between two reports, usual side of a zone: they steer the speed, never the answer
 fleet.update(ids, reports, now=7200)
 
 zone = (15000, 43500, 27000, 55500)                                      # x1, y1, x2, y2 in metres
@@ -37,8 +38,19 @@ for minutes in (0, 2, 5):
     print(f"{minutes} minutes later: {len(a.certain)} ships are certainly in the zone, {len(a.possible)} may be")
 
 fleet.report([7], 7260, x=20000, y=50000, vx=4.0, vy=1.5, error=20, acceleration=0.25, until=16)      # a new report of ship 7
-print(7 in fleet.ask(zone, 7260).certain)
+print("ship 7 is certainly there:", 7 in fleet.ask(zone, 7260).certain)
 ```
+
+prints
+
+```text
+0 minutes later: 21 ships are certainly in the zone, 324 may be
+2 minutes later: 15 ships are certainly in the zone, 349 may be
+5 minutes later: 6 ships are certainly in the zone, 375 may be
+ship 7 is certainly there: True
+```
+
+The older the reports, the fewer ships are certain. Places are plane coordinates in one unit, so project longitude and latitude first (for example with pyproj to UTM), and give speeds in metres per second. Times are seconds; clock times since 1970 are fine. What the 32-bit numbers of the index cannot hold makes a box larger, never smaller.
 
 ### In place of another index: the same zones for every method
 
@@ -59,9 +71,50 @@ for method in ("core, weighted", "corner points, best path", "rectangle", "short
     print(f"{method:24s} {p['certain'].mean():5.1f} pages for the certain list, {p['possible'].mean():5.1f} for the possible one")
 ```
 
+prints
+
+```text
+core, weighted             3.9 pages for the certain list,   8.2 for the possible one
+corner points, best path   3.3 pages for the certain list,   8.2 for the possible one
+rectangle                  8.6 pages for the certain list,   8.6 for the possible one
+shortest side              7.7 pages for the certain list,   8.6 for the possible one
+time buckets              22.0 pages for the certain list,  24.0 for the possible one
+scan                      16.0 pages for the certain list,  16.0 for the possible one
+```
+
+"Core, weighted" is our tree. "Corner points, best path" is a TPR-tree over the corners of the same boxes; it stores the same core, and on this small invented fleet it opens fewer pages than ours. On real ships the two are level, on aircraft it is better (see below). The core pays against trees that store the enclosing rectangle alone.
+
+## What we measured
+
+Ships in United States waters on eight days of 2024 and aircraft on four days, thinned to one report every 1 to 60 minutes (the table shows the longer gaps). The places in between are the truth. All methods run in one program, and each is tuned on another day. Pages of 4,096 bytes that a zone opens for its certain objects:
+
+| tree | ships, 15 min | ships, 30 min | ships, 60 min | aircraft, 15 min |
+|---|---|---|---|---|
+| enclosing rectangle (as in the TPR-tree) | 5.7 | 7.5 | 10.5 | 21.8 |
+| shortest side (the rule of the U-tree) | 5.1 | 5.5 | 5.9 | 8.2 |
+| time buckets (in the style of the Bx-tree) | 6.2 | 6.3 | 6.0 | 9.1 |
+| **core, weighted (ours)** | 3.6 | 3.8 | 3.6 | 4.1 |
+| core in a TPR-tree over corner points | 3.9 | 3.8 | 3.5 | 3.4 (ours 4.2 on the same draw) |
+
+* **Against the best tree without cores,** each tuned like ours, our tree opens 71 percent of the pages for ships at 15 minutes (95 percent interval 69 to 74), 61 at 60 minutes (59 to 64) and 50 for aircraft (47 to 53).
+* **The core is what we add; two ways of grouping reach its gain.** With cores and the usual insertion a tree opens 0.94, 0.96 and 1.17 times the pages of the best tree without cores for ships at 15, 30 and 60 minutes. Our insertion weighs both lists, and it also makes the possible list a little cheaper for ships. The tree over corner points gains about the same for the certain ships and more for aircraft.
+* **The list of possible objects** costs 0.95 to 1.11 times the pages of the enclosing rectangle.
+* **Right or wrong.** At most 0.015 percent of the certain answers were wrong, and at most 0.009 percent of the objects in a zone were missing from the longer list.
+
+Two of twelve expectations that we had written down before failed ([`results_seyir/tables/expected.csv`](results_seyir/tables/expected.csv)). All tables with intervals: [`results_seyir/tables/tables.md`](results_seyir/tables/tables.md).
+
+## Where it does not help
+
+* **Objects that report often or lie far apart.** Their boxes are small compared with the region of a page, and the core saves hardly anything: 3 percent of the pages with one report every five minutes, and with one per minute nothing that we could show. The possible list costs up to 7 percent more pages there. Enclosing rectangles are then the simpler choice.
+* **Only the possible objects are asked for.** The enclosing rectangle alone answers that question.
+* **Aircraft.** Take `method="corner points, best path"`: with one report every 15 minutes our tree opens 22 percent more pages for the certain list and 16 percent more for the possible one.
+* **Many updates, few questions.** An update takes 25.1 microseconds in place of 13.5 with the usual insertion into rectangles (112,418 ships in memory).
+* **The word certain is a promise about the errors that you state.** It holds as far as the reported errors, growth and acceleration cover the truth. With settings from other days, our boxes held between 99.84 and 99.95 percent of the true places.
+* The index lives in memory. It counts pages of 4 KB as a disk would read them, but it does not write them to a disk.
+
 ## Notebooks for Google Colab
 
-`Seyir_Quickstart.ipynb` shows how both lists change while the reports grow old. `Seyir_Benchmarks.ipynb` repeats our measurements: it runs the tests, checks the statements in exact arithmetic, computes the printed numbers again from the rows of the runs and repeats one test day of ships from the public file, one line each, PASS or FAIL. A processor is enough, and no sign-in to any service is needed.
+[`Seyir_Quickstart.ipynb`](Seyir_Quickstart.ipynb) shows how both lists change while the reports grow old. [`Seyir_Benchmarks.ipynb`](Seyir_Benchmarks.ipynb) repeats our measurements: it runs the tests, checks the statements in exact arithmetic, computes the printed numbers again from the rows of the runs and repeats one test day of ships from the public file, one line each, PASS or FAIL. A processor is enough, and no sign-in to any service is needed.
 
 ## Repeating the experiments
 
@@ -70,7 +123,7 @@ for method in ("core, weighted", "corner points, best path", "rectangle", "short
 | part | machine | time |
 |---|---|---|
 | package, verification, tables, figures | any Linux computer with g++ | minutes |
-| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13, g++ 13.3 | 51 minutes together |
+| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13, g++ 13.3 | 71 minutes together |
 
 No graphics processor was used.
 
@@ -85,17 +138,7 @@ python verify_seyir_harness.py      # all methods against a loop over all object
 
 ### 2. The runs
 
-`python run_seyir_benchmarks.py --list` names every run with its command, `--run NAME` starts one inside `study/`, the complete archive of the experiments. The tracks come from their public addresses with checksums.
-
-| run | what | minutes |
-|---|---|---|
-| ships | eight test days of ships, five report gaps, all methods | 17.9 |
-| aircraft | four test days of aircraft | 10.1 |
-| time | times in memory, up to 8 days laid over one another (the machine must be alone) | 4.0 |
-| corner | the TPR-tree over corner points on the same days of ships, and on aircraft | 9.4 |
-| corner_time | times of all trees in one session (the machine must be alone) | 3.4 |
-| horizon | longer time horizons for every tree, and the test days again for the trees that chose one | 5.0 |
-| horizon_aircraft | the same horizons for aircraft on the training day (no tree chose a longer one) | 1.4 |
+[`results_seyir/runs.md`](results_seyir/runs.md) is the table of the 9 runs with their commands and minutes, 71 minutes together. `python run_seyir_benchmarks.py --run NAME` starts one inside [`study/`](study), the complete archive of the experiments. The tracks come from their public addresses with checksums.
 
 ### 3. Tables and figures from the stored results
 
@@ -106,36 +149,20 @@ python plot_seyir_figures.py        # results_seyir/figures/*.pdf and *.png
 
 ## Results in this repository
 
-* `results_seyir/tables/`: pages, ratios, the tree over corner points beside ours, times, errors against the true places, and what we had expected before the runs, as CSV and in `tables.md`.
-* `results_seyir/figures/`: two figures that explain the method on real ships near Gothenburg, and two with the measurements.
-* `study/results/runs/`: the raw rows of every run (not only means), one row per day, quarter of an hour, zone size and method, with checksums of the public files, tuned settings and versions; `study/results/numbers.json` names the file behind each number.
-
-## What we measured
-
-Ships in United States waters on eight days of 2024 and aircraft on four days, thinned to one report every 1 to 60 minutes. The places in between are the truth. All methods run in one program and count pages of 4 KB.
-
-* **Who is certainly in the zone.** With one report every 15 minutes the core opens 71 percent of the pages of the best tree without cores (95 percent interval 69 to 74), with one per hour 61 percent (59 to 64), and for aircraft at 15 minutes 50 percent (47 to 53).
-* **The core pays only if the boxes are grouped for it.** With the usual insertion into rectangles a tree with the same core opens 0.94, 0.96 and 1.17 times the pages of the best tree without cores for the certain ships at 15, 30 and 60 minutes, and 1.06 times for aircraft at 15 minutes. Two ways of grouping reach the gain. One is our insertion, which weighs both lists. The other is a TPR-tree that takes the lower and the upper sides of a box for one moving point in four dimensions; it stores the same entries. We measured it later, after a reader had asked for it. For the certain ships it does about as well: with one report every 15, 30 and 60 minutes our tree opens 0.93, 1.01 and 1.03 times its pages. For aircraft it does better (see below). Both are in the package.
-* **Who may be there.** For ships this list takes 0.95 to 1.07 times the pages of the enclosing rectangle, the most with one report every five minutes.
-* **The same chance for every tree.** The insertion of each tree looks ahead over a time horizon that we chose on another day. One rival had taken the longest horizon that we first tried, so we later gave every tree three longer ones, up to two report intervals. With reports every 15, 30 and 60 minutes no tree chose one of them. Every five minutes four trees did, ours too, and our lead over the rectangle there fell from 12 to 3 percent. All tables, figures and numbers here are those after this run.
-* **Right or wrong.** On days that were not used for the settings at most 0.015 percent of the certain answers were wrong and at most 0.009 percent of the objects in a zone were missing from the longer list.
-* **Two expectations failed.** The longer list of aircraft at 15 minutes takes 1.11 times the pages of the rectangle, and we had allowed 1.10. One extrapolated place per ship errs for 4.6 percent of the ships in zones of 5 km at 30 minutes, and we had expected 5 percent or more. `results_seyir/tables/expected.csv` lists all twelve rows of our plan; the aircraft at 15 minutes stand in two of them.
+* [`results_seyir/tables/`](results_seyir/tables): pages, ratios, the tree over corner points beside ours, times, errors against the true places, and what we had expected before the runs, as CSV and in `tables.md`.
+* [`results_seyir/figures/`](results_seyir/figures): two figures that explain the method on real ships near Gothenburg, and two with the measurements.
+* [`study/results/runs/`](study/results/runs): the raw rows of every run (not only means), one row per day, quarter of an hour, zone size and method, with checksums of the public files, tuned settings and versions; [`study/results/numbers.json`](study/results/numbers.json) names the file behind each number.
 
 ## Structure
 
-* `seyir/`: the package. `fleet.py` (reports, zones, answers), `boxes.py` and `engine/boxes.cpp` (one tree with seven kinds of entry, the TPR-tree over corner points, time buckets, scan; pages of 4 KB in memory), `data/` (the invented gulf), `selftest.py`.
-* `study/`: programs, plan, tests and results of the experiments; start with `study/README.md` and `study/DATA_SOURCES.md` (addresses, checksums and licences of all public data).
-* `project.json` with name, author, version and addresses; `sync_metadata.py` writes them into all other files.
-* `verify_seyir_theory.py`, `verify_seyir_harness.py`, `run_seyir_benchmarks.py`, `export_seyir_tables.py`, `plot_seyir_figures.py`, `figures/`.
+* [`seyir/`](seyir): the package. `fleet.py` (reports, zones, answers), `boxes.py` and `engine/boxes.cpp` (one tree with seven kinds of entry, the TPR-tree over corner points, time buckets, scan; pages of 4 KB in memory), `data/` (the invented gulf), `selftest.py`.
+* [`study/`](study): programs, plan, tests and results of the experiments; start with [`study/README.md`](study/README.md) and [`study/DATA_SOURCES.md`](study/DATA_SOURCES.md) (addresses, checksums and licences of all public data).
+* [`project.json`](project.json) with name, author, version and addresses; [`sync_metadata.py`](sync_metadata.py) writes them into all other files.
+* [`verify_seyir_theory.py`](verify_seyir_theory.py), [`verify_seyir_harness.py`](verify_seyir_harness.py), [`run_seyir_benchmarks.py`](run_seyir_benchmarks.py), [`export_seyir_tables.py`](export_seyir_tables.py), [`plot_seyir_figures.py`](plot_seyir_figures.py), [`figures/`](figures), [`tests/`](tests) (both lists against a plain loop over all objects, on fleets and zones that hypothesis draws, `python -m pytest tests`).
 
-## Where it does not help
+## Questions and faults
 
-* **Objects that report often or lie far apart.** Their boxes are small compared with the region of a page, and the core saves hardly anything: 3 percent of the pages with one report every five minutes and 1 percent with one per minute, where the 95 percent interval (0.94 to 1.04 times the pages) allows for no gain at all. The possible list costs up to 7 percent more pages there. Enclosing rectangles are then the simpler choice.
-* **Only the possible objects are asked for.** The enclosing rectangle alone answers that question. For the state in 15 minutes the core even reads 9 percent more pages for this list.
-* **Aircraft.** With one report every 15 minutes our tree opens 22 percent more pages than the TPR-tree over corner points for the certain list (12 to 32), and 16 percent more for the possible one. Take `method="corner points, best path"` there.
-* **Many updates, few questions.** An update takes 25.1 microseconds in place of 13.5 with the usual insertion into rectangles (112,418 ships in memory).
-* **The word certain is a promise about the errors that you state.** It holds as far as the reported errors, growth and acceleration cover the truth. With settings from other days, our boxes held between 99.84 and 99.95 percent of the true places.
-* The index lives in memory. It counts pages of 4 KB as a disk would read them, but it does not write them to a disk.
+Open an issue at https://github.com/ilkimaydar/Seyir/issues with the command, its whole output and the versions of Python, numpy and g++, or write to ilkim.aydar@udc.edu.
 
 ## Citation
 
@@ -154,7 +181,7 @@ Ships in United States waters on eight days of 2024 and aircraft on four days, t
 
 ## Licence
 
-Programs: [MIT](LICENSE). Texts, plans, figures and results: [CC BY 4.0](LICENSE-TEXTS.md). `THIRD_PARTY.md` names the data of others.
+Programs: [MIT](LICENSE). Texts, plans, figures and results: [CC BY 4.0](LICENSE-TEXTS.md). The counts from aircraft contain information from adsb.lol, made available under the Open Database License 1.0; [`THIRD_PARTY.md`](THIRD_PARTY.md) names all data of others.
 
 ## How it was made
 

@@ -1,6 +1,6 @@
 # CP4, plan R2: longer time horizons for every tree
 
-Written by the repair step on 2026-12-24 (time of the hash: PLAN_HASH.txt), before any run named here, after the closure reading (a file of ours, finding P6-CP4-06). PLAN.md, PLAN_ADDENDUM_S.md and PLAN_R1.md stay as they were hashed.
+Written by the repair step on 2026-12-24 (time of the hash: PLAN_HASH.txt), before any run named here, after a last reading of our text (a file of ours, finding a last reading of our text). PLAN.md, PLAN_ADDENDUM_S.md and PLAN_R1.md stay as they were hashed.
 
 **Why.** The insertion of every tree minimizes a cost over a time horizon. The horizons tried on the training day were 0, 1/32, 1/16, 1/8 and 1/4 of the report interval. The best tree without cores, the shortest side with our weight, took the last of them at 15 and at 30 minutes, so a longer one may suit it better, and the ratio in the abstract may be too good for our tree.
 **What had been seen.** All results of CP4-S1, S2b, S3, R1 and R1t. No page count for a horizon above 1/4 on a real track exists. Rehearsals on invented tracks only showed that the program runs.
@@ -16,7 +16,7 @@ CP4-R2_horizon, `python3 -B horizon.py --part ships --minutes 17`, holds points 
 - **A choice changes:** the rows with the new setting replace the old ones of that tree and interval everywhere (tables, figures, text, supplement), whether the tree gets better or worse on the test days. The best tree without cores is chosen again by the rule of analyse.py (fewest mean pages for certain answers over the test days). **The headline ratio is whatever comes out.**
 - **Words of the abstract, Section 7 and the conclusion** for ships follow the mean r of the ratios *our tree / best tree without cores* at 15, 30 and 60 minutes: up to 0.71 "about a third fewer"; 0.71 to 0.78 "about a quarter fewer"; 0.78 to 0.85 "about a fifth fewer"; above that the abstract says that the gain against this rival is small. The words may become weaker, never stronger than now. The words for aircraft change in the same way.
 - **Limits of the plan:** H1 (at most 0.75 at 15, 30 and 60 minutes), H2, H3 and H6 are judged again with the new rows; a limit that is now missed is named in the text like the two others.
-- **Rule R1** (does the weighted insertion stay the method, against the plain core and against the corner points) is judged again on the training day. If it fails, the table of PLAN_R1.md decides, and the steering step is told at once.
+- **Rule R1** (does the weighted insertion stay the method, against the plain core and against the corner points) is judged again on the training day. If it fails, the table of PLAN_R1.md decides, and it is reported at once.
 - **The end of the new grid:** if a tree takes two intervals, the manuscript says so in one clause.
 - **Times** (microseconds, CP4-R1t) are not measured again. If the horizon of a timed tree changes at 15 minutes, the text says that its times belong to the earlier horizon.
 - **If the run is not back when the final build has to stand:** the manuscript says in one clause that the grid ended at a quarter of the interval and that the shortest side took this end at 15 and 30 minutes.

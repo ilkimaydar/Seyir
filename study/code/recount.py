@@ -24,6 +24,11 @@ def longer(folder):
     return d
 
 
+def steps(folder, src):
+    """intervals in minutes at which the time buckets changed their setting, from the result file of plan R3"""
+    p = os.path.join(folder, "result_steps.json" if src == "ships" else "result_steps_%s.json" % src); return {float(g) for g in json.load(open(p, encoding="utf-8")).get("changed_" + src, [])} if os.path.exists(p) else set()
+
+
 def fresh(d, r):
     m = d.get(float(r["gap_min"]), set()); return r["method"] in m or ("core, weighted" in m and r["method"] not in EIGHT and not r["method"].startswith("corner points"))
 
@@ -41,6 +46,12 @@ class Pages:
             if r["method"] in EIGHT: self.same[old.get((r["part"], r["gap_min"], r["look"], r["query"], r["method"], r["side"], r["day"], r["cp"])) != (r["answers"], r["pages"])] += 1; continue
             k = (r["part"], float(r["gap_min"]), float(r["look"])); z = float(r["zones"]); q = (r["query"], r["method"], repr(float(r["side"])), r["day"], r["cp"]); self.v[k + q] = float(r["pages"]) / z; self.a[k + q] = float(r["answers"]) / z
         if extra: print("pages_corner_%s.csv: %d rows of old methods equal to the stored ones, %d different" % (src, *self.same))
+        wide = steps(folder, src) if src == "ships" else set(); n = [0, 0]                    # plan R3: the time buckets with longer steps, before the horizons
+        for r in rows(folder, "pages_steps_%s.csv" % src) if wide else []:
+            k = (r["part"], float(r["gap_min"]), float(r["look"])); z = float(r["zones"]); q = (r["query"], r["method"], repr(float(r["side"])), r["day"], r["cp"]); same = self.a[k + q] == float(r["answers"]) / z
+            if r["method"] == "time buckets" and k[1] in wide: self.v[k + q] = float(r["pages"]) / z; n[0] += 1; self.same[1] += not same
+            else: n[1] += 1; self.same[1] += not same or self.v[k + q] != float(r["pages"]) / z
+        if sum(n): print("pages_steps_%s.csv: %d new rows, %d rows beside them, %d different so far" % (src, *n, self.same[1]))
         self.longer = longer(folder) if src == "ships" else {}; n = [0, 0]                    # plan R2: trees with a longer horizon, their new counts overwrite the old ones
         for r in rows(folder, "pages_horizon_%s.csv" % src) if self.longer else []:
             k = (r["part"], float(r["gap_min"]), float(r["look"])); z = float(r["zones"]); q = (r["query"], r["method"], repr(float(r["side"])), r["day"], r["cp"]); same = self.a[k + q] == float(r["answers"]) / z
@@ -135,7 +146,7 @@ def main(folder, numbers, least=None):
             got[tag + ".days"] = len(P.days[k]) if part != "look" else got.get(tag + ".days", len(P.days[k])); w = [v for i, v in P.live.items() if i[:3] == k and i[3] in P.days[k]]; got[tag + ".live"] = sum(w) / len(w); small = min(S, key=float)
             w = [v for q, v in P.a.items() if q[:3] == k and q[3:6] == ("possible", ours, small) and q[6] in P.days[k]]; got[tag + ".over_a_point"] = sum(w) / len(w)
             if up.get((part, g, ours)) and up.get((part, g, rect)): a, b = up[part, g, ours], up[part, g, rect]; got[tag + ".update_ratio"] = (sum(a) / len(a)) / (sum(b) / len(b))
-        if src == "aircraft": again(rows(folder, "pages_corner_aircraft.csv"), rows(folder, "structures_corner_aircraft.csv"), got, wide, want)
+        if src == "aircraft": later = rows(folder, "pages_corner_aircraft.csv"); more = rows(folder, "pages_steps_aircraft.csv"); at = lambda r: (r["day"], r["cp"], r["side"], r["query"], r["method"]); had = {at(r): (r["answers"], r["pages"]) for r in later}; bad_rows += sum(had[at(r)] != (r["answers"], r["pages"]) for r in more if r["method"] != "time buckets"); again(later + [r for r in more if r["method"] == "time buckets"], rows(folder, "structures_corner_aircraft.csv"), got, wide, want)
         T = collections.defaultdict(list)
         for r in rows(folder, "truth_%s.csv" % src): T[float(r["gap_min"]), repr(float(r["side"]))].append(r)
         for (g, sd), R in T.items():
@@ -166,6 +177,8 @@ def main(folder, numbers, least=None):
     for k in ("update", "certain", "possible", "pages.certain", "pages.possible"):
         x = [got["trees.c8.g15.%s.%s" % (k, m)] for m in ("corner points", "corner points, best path") if "trees.c8.g15.%s.%s" % (k, m) in got]
         if x: got["trees.c8.g15.%s.corner family" % k] = min(x)
+    for k in ("certain", "possible"):
+        if "trees.c8.g15.pages.%s.corner family" % k in got: got["trees.c8.g15.pages.%s.vs_corner" % k] = got["trees.c8.g15.pages.%s.core, weighted" % k] / got["trees.c8.g15.pages.%s.corner family" % k]
     if "trees.c8.g15.update.rectangle" in got: got["trees.c8.g15.update_ratio"] = got["trees.c8.g15.update.core, weighted"] / got["trees.c8.g15.update.rectangle"]
     for r in rows(folder, "structures_time_ships.csv"): got["time.c%d.g%g.update.%s" % (int(float(r["copies"])), float(r["gap_min"]), r["method"])] = float(r["us_per_update"])
     for k, v in list(got.items()): got[k + ".more"], got[k + ".fewer"] = 100 * (v - 1), 100 * (1 - v)            # differences in percent, as the text prints them

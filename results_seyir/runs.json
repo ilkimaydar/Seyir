@@ -43,6 +43,18 @@
    "what": "the same horizons for aircraft on the training day (no tree chose a longer one)",
    "command": "cd code; python3 horizon.py --part aircraft --minutes 12",
    "minutes": 1.4
+  },
+  {
+   "name": "steps",
+   "what": "longer steps and smaller cells for the time buckets, and the test days again with their new settings",
+   "command": "cd code; python3 steps.py ships --minutes 17",
+   "minutes": 8.1
+  },
+  {
+   "name": "steps_aircraft",
+   "what": "the same for aircraft; not used, because only two of the four days fitted into its time (`study/results/third_draw/`)",
+   "command": "cd code; python3 steps.py aircraft --minutes 16",
+   "minutes": 11.9
   }
  ]
 }

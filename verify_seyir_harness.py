@@ -30,6 +30,8 @@ def text(*p):
 def main():
     r = run("-m", "seyir.selftest")
     check("self test", r.returncode == 0, r.stdout.strip().split("\n")[-1] + r.stderr[-400:])
+    r = run("-m", "pytest", "-q", "-p", "no:cacheprovider", "tests")
+    check("both lists against a plain loop over all objects, on fleets and zones that hypothesis draws", r.returncode == 0, r.stdout.strip().split("\n")[-1] + (r.stdout[-800:] + r.stderr[-400:] if r.returncode else ""))
     r = run("sync_metadata.py", "--check")
     check("name, author, version and addresses are the same in all files", r.returncode == 0, r.stdout.strip())
     import seyir as package

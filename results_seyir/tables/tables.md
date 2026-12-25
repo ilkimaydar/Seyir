@@ -1,5 +1,5 @@
 # Our tables
-Written by `export_seyir_tables.py` from the files in this folder. "open": this run was not finished when the version was made.
+Written by `export_seyir_tables.py` from the files in this folder.
 
 **pages per query, means over the test days and zones** (`pages.csv`)
 
@@ -7,7 +7,7 @@ Written by `export_seyir_tables.py` from the files in this folder. "open": this 
 |---|---|---|---|---|---|---|---|---|
 | enclosing rectangle | 5.7 | 7.5 | 10.5 | 5.7 | 7.5 | 10.5 | 21.8 | **21.8** |
 | shortest side | 5.1 | 5.5 | 5.9 | 5.8 | 7.5 | 10.6 | 8.2 | 22.4 |
-| time buckets | 8.9 | 7.5 | 6.5 | 20.7 | 24.5 | 31.6 | 9.1 | 85.6 |
+| time buckets | 6.2 | 6.3 | 6.0 | 15.8 | 21.0 | 29.2 | 9.1 | 85.6 |
 | scan | 142.1 | 145.6 | 148.8 | 142.1 | 145.6 | 148.8 | 119.4 | 119.4 |
 | core, plain | 4.8 | 5.3 | 6.9 | 5.8 | 7.6 | 10.9 | 8.7 | 23.3 |
 | core, weighted | **3.6** | **3.8** | **3.6** | **5.5** | **7.2** | **10.1** | **4.1** | 24.2 |

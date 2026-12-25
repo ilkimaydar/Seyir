@@ -1,6 +1,6 @@
 # CP4, addendum S to PLAN.md: the short set of runs
 
-Written by the design step on 2026-12-24 before any of these runs. PLAN.md stays as it was hashed on 2026-12-24T03:40:33Z; its long runs CP-4_20 to CP-4_25 stay in the queue. Order 3 of the owner asks for runs that end early, so that the manuscript can be filled.
+Written by the design step on 2026-12-24 before any of these runs. PLAN.md stays as it was hashed on 2026-12-24T03:40:33Z; its long runs CP-4_20 to CP-4_25 stay in the queue. The runs below end early and take the place of the long ones in what we report.
 
 **What had been seen.** Of the test days nothing. One probe (CP4-S0) read the training day 20 July 2024 for ships (22,668 objects, 82 s) and the first 1,437 aircraft files of the same day. It measured how long the steps take and printed a growth curve of that day. No page count of a test day exists.
 

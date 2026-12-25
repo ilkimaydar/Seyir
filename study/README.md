@@ -1,6 +1,6 @@
 # The experiments behind Seyir: programs, plan, data sources, results
 
-Kept by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation. Contact: ilkim.aydar@udc.edu
+Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation. Contact: ilkim.aydar@udc.edu
 
 This folder holds what is behind our measurements: the index and all rival methods, the programs that load the public tracks, the runs, the raw result of every run, and the plan that was fixed before the runs.
 

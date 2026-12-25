@@ -1,0 +1,411 @@
+{
+ "command": "ships --minutes 17",
+ "engine_sha256": "d0a7ccff10df91a0179347a398ba74184bf1e5e4ca5cc788efb8e4c2c93e0233",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "threads": 8,
+ "jobs": 8,
+ "python": "3.13.18",
+ "numpy": "2.4.6",
+ "mock": false,
+ "limit_minutes": 17.0,
+ "load_at_start": [
+  2.00634765625,
+  4.8076171875,
+  3.63623046875
+ ],
+ "seconds": 480.2,
+ "days": [
+  {
+   "source": "ships",
+   "day": "2024-07-20",
+   "read": "2024-07-20",
+   "files": [
+    {
+     "file": "ais-2024-07-20.csv.zst",
+     "bytes": 306201311,
+     "sha256": "180c3cc0be400100cb8fdc415c3f3d966511b0f286bafeee19a851bdd9642ca9"
+    }
+   ],
+   "seconds": 123.4,
+   "objects": 22668,
+   "reports": 4077401,
+   "keys": 22437,
+   "keys_left_out": 217,
+   "jumps": 5077
+  },
+  {
+   "source": "ships",
+   "day": "2024-01-10",
+   "read": "2024-01-10",
+   "files": [
+    {
+     "file": "ais-2024-01-10.csv.zst",
+     "bytes": 191446577,
+     "sha256": "17561b3cf9259b24e426d5c7d081300e6927ade6b6a6faae493aa0af21526270"
+    }
+   ],
+   "seconds": 73.9,
+   "objects": 13595,
+   "reports": 2233294,
+   "keys": 13559,
+   "keys_left_out": 9,
+   "jumps": 451
+  },
+  {
+   "source": "ships",
+   "day": "2024-02-10",
+   "read": "2024-02-10",
+   "files": [
+    {
+     "file": "ais-2024-02-10.csv.zst",
+     "bytes": 232105832,
+     "sha256": "710c92235f9880646cbac8894ac9c4f8c9dbab3ae3c29139d3611ecbc1c8e547"
+    }
+   ],
+   "seconds": 91.1,
+   "objects": 14412,
+   "reports": 2533143,
+   "keys": 14352,
+   "keys_left_out": 21,
+   "jumps": 440
+  },
+  {
+   "source": "ships",
+   "day": "2024-03-10",
+   "read": "2024-03-10",
+   "files": [
+    {
+     "file": "ais-2024-03-10.csv.zst",
+     "bytes": 199314067,
+     "sha256": "c8f3f81178e4695f669bf8080300cb78c24d38f0d5da1b6eb19e988f196968ab"
+    }
+   ],
+   "seconds": 71.7,
+   "objects": 13755,
+   "reports": 2248575,
+   "keys": 13714,
+   "keys_left_out": 11,
+   "jumps": 702
+  },
+  {
+   "source": "ships",
+   "day": "2024-04-10",
+   "read": "2024-04-10",
+   "files": [
+    {
+     "file": "ais-2024-04-10.csv.zst",
+     "bytes": 223046308,
+     "sha256": "ee62a4391d6defcead77fd68a431ca6cc8959e342bdaa046d4e125630120a739"
+    }
+   ],
+   "seconds": 78.8,
+   "objects": 15351,
+   "reports": 2467580,
+   "keys": 15214,
+   "keys_left_out": 23,
+   "jumps": 911
+  },
+  {
+   "source": "ships",
+   "day": "2024-05-10",
+   "read": "2024-05-10",
+   "files": [
+    {
+     "file": "ais-2024-05-10.csv.zst",
+     "bytes": 297800363,
+     "sha256": "c8e016d456b5fd18abb2513f755dad22e33e0fa0b3fbf28f40b500dd7a3c4c2b"
+    }
+   ],
+   "seconds": 110.5,
+   "objects": 19212,
+   "reports": 3094433,
+   "keys": 19015,
+   "keys_left_out": 14,
+   "jumps": 843
+  },
+  {
+   "source": "ships",
+   "day": "2024-06-10",
+   "read": "2024-06-10",
+   "files": [
+    {
+     "file": "ais-2024-06-10.csv.zst",
+     "bytes": 288131070,
+     "sha256": "d6f17bfa61f449988aa64fb951d6db7840f6d0c48cbbf6c06896c18a515c5697"
+    }
+   ],
+   "seconds": 105.4,
+   "objects": 19310,
+   "reports": 3051064,
+   "keys": 19219,
+   "keys_left_out": 21,
+   "jumps": 1300
+  },
+  {
+   "source": "ships",
+   "day": "2024-07-10",
+   "read": "2024-07-10",
+   "files": [
+    {
+     "file": "ais-2024-07-10.csv.zst",
+     "bytes": 284038076,
+     "sha256": "9d6d491ce28475e5579c66179c8ff2b51ae74e5cbc33729390f9430d0771e527"
+    }
+   ],
+   "seconds": 107.2,
+   "objects": 19553,
+   "reports": 2992796,
+   "keys": 19498,
+   "keys_left_out": 161,
+   "jumps": 4476
+  },
+  {
+   "source": "ships",
+   "day": "2024-08-10",
+   "read": "2024-08-10",
+   "files": [
+    {
+     "file": "ais-2024-08-10.csv.zst",
+     "bytes": 303525297,
+     "sha256": "2ea56109eae66a2835562289e72a1a56cf4f98dde1dcdfe9789d10025de4c0b1"
+    }
+   ],
+   "seconds": 119.9,
+   "objects": 20433,
+   "reports": 3144411,
+   "keys": 20434,
+   "keys_left_out": 148,
+   "jumps": 4731
+  }
+ ],
+ "same_as_stored_ships": {
+  "compared": 64,
+  "equal": 64,
+  "different": []
+ },
+ "old_ships": {
+  "5.0": [
+   18.3467,
+   {
+    "dt": 150.0,
+    "cell": 1300.0
+   }
+  ],
+  "15.0": [
+   18.5683,
+   {
+    "dt": 450.0,
+    "cell": 1300.0
+   }
+  ],
+  "30.0": [
+   19.7313,
+   {
+    "dt": 900.0,
+    "cell": 1300.0
+   }
+  ],
+  "60.0": [
+   22.9947,
+   {
+    "dt": 1800.0,
+    "cell": 1300.0
+   }
+  ]
+ },
+ "best_ships": {
+  "5.0": [
+   11.0245,
+   {
+    "dt": 600.0,
+    "cell": 325.0
+   }
+  ],
+  "15.0": [
+   14.075,
+   {
+    "dt": 1800.0,
+    "cell": 325.0
+   }
+  ],
+  "30.0": [
+   16.9727,
+   {
+    "dt": 1800.0,
+    "cell": 325.0
+   }
+  ],
+  "60.0": [
+   21.1767,
+   {
+    "dt": 3600.0,
+    "cell": 325.0
+   }
+  ]
+ },
+ "changed_ships": [
+  5.0,
+  15.0,
+  30.0,
+  60.0
+ ],
+ "parts": {
+  "ships": [
+   32,
+   32,
+   59.3
+  ],
+  "levels": [
+   20,
+   20,
+   42.4
+  ]
+ },
+ "days_large": [
+  {
+   "source": "ships",
+   "day": "2024-01-10",
+   "read": "2024-01-10",
+   "files": [
+    {
+     "file": "ais-2024-01-10.csv.zst",
+     "bytes": 191446577,
+     "sha256": "17561b3cf9259b24e426d5c7d081300e6927ade6b6a6faae493aa0af21526270"
+    }
+   ],
+   "seconds": 11.1,
+   "objects": 12742,
+   "reports": 986502,
+   "keys": 12736,
+   "keys_left_out": 7,
+   "jumps": 195
+  },
+  {
+   "source": "ships",
+   "day": "2024-02-10",
+   "read": "2024-02-10",
+   "files": [
+    {
+     "file": "ais-2024-02-10.csv.zst",
+     "bytes": 232105832,
+     "sha256": "710c92235f9880646cbac8894ac9c4f8c9dbab3ae3c29139d3611ecbc1c8e547"
+    }
+   ],
+   "seconds": 13.1,
+   "objects": 13527,
+   "reports": 1098875,
+   "keys": 13480,
+   "keys_left_out": 6,
+   "jumps": 174
+  },
+  {
+   "source": "ships",
+   "day": "2024-03-10",
+   "read": "2024-03-10",
+   "files": [
+    {
+     "file": "ais-2024-03-10.csv.zst",
+     "bytes": 199314067,
+     "sha256": "c8f3f81178e4695f669bf8080300cb78c24d38f0d5da1b6eb19e988f196968ab"
+    }
+   ],
+   "seconds": 11.4,
+   "objects": 12630,
+   "reports": 971481,
+   "keys": 12623,
+   "keys_left_out": 10,
+   "jumps": 271
+  },
+  {
+   "source": "ships",
+   "day": "2024-04-10",
+   "read": "2024-04-10",
+   "files": [
+    {
+     "file": "ais-2024-04-10.csv.zst",
+     "bytes": 223046308,
+     "sha256": "ee62a4391d6defcead77fd68a431ca6cc8959e342bdaa046d4e125630120a739"
+    }
+   ],
+   "seconds": 11.9,
+   "objects": 14179,
+   "reports": 1092972,
+   "keys": 14111,
+   "keys_left_out": 16,
+   "jumps": 509
+  },
+  {
+   "source": "ships",
+   "day": "2024-05-10",
+   "read": "2024-05-10",
+   "files": [
+    {
+     "file": "ais-2024-05-10.csv.zst",
+     "bytes": 297800363,
+     "sha256": "c8e016d456b5fd18abb2513f755dad22e33e0fa0b3fbf28f40b500dd7a3c4c2b"
+    }
+   ],
+   "seconds": 14.9,
+   "objects": 17551,
+   "reports": 1343004,
+   "keys": 17489,
+   "keys_left_out": 9,
+   "jumps": 376
+  },
+  {
+   "source": "ships",
+   "day": "2024-06-10",
+   "read": "2024-06-10",
+   "files": [
+    {
+     "file": "ais-2024-06-10.csv.zst",
+     "bytes": 288131070,
+     "sha256": "d6f17bfa61f449988aa64fb951d6db7840f6d0c48cbbf6c06896c18a515c5697"
+    }
+   ],
+   "seconds": 15.3,
+   "objects": 17680,
+   "reports": 1341546,
+   "keys": 17643,
+   "keys_left_out": 12,
+   "jumps": 577
+  },
+  {
+   "source": "ships",
+   "day": "2024-07-10",
+   "read": "2024-07-10",
+   "files": [
+    {
+     "file": "ais-2024-07-10.csv.zst",
+     "bytes": 284038076,
+     "sha256": "9d6d491ce28475e5579c66179c8ff2b51ae74e5cbc33729390f9430d0771e527"
+    }
+   ],
+   "seconds": 13.6,
+   "objects": 17846,
+   "reports": 1305224,
+   "keys": 17804,
+   "keys_left_out": 125,
+   "jumps": 2162
+  },
+  {
+   "source": "ships",
+   "day": "2024-08-10",
+   "read": "2024-08-10",
+   "files": [
+    {
+     "file": "ais-2024-08-10.csv.zst",
+     "bytes": 303525297,
+     "sha256": "2ea56109eae66a2835562289e72a1a56cf4f98dde1dcdfe9789d10025de4c0b1"
+    }
+   ],
+   "seconds": 15.1,
+   "objects": 18228,
+   "reports": 1347388,
+   "keys": 18225,
+   "keys_left_out": 114,
+   "jumps": 2336
+  }
+ ],
+ "finished": true
+}

@@ -15,6 +15,7 @@ def derive(have, runs, code=""):
                 b = k[:k.rindex(".%s." % a)]; have["%s.%s.%s" % (b, a, f)] = min((have["%s.%s.%s" % (b, a, q)] for q in two if "%s.%s.%s" % (b, a, q) in have), key=lambda v: v["value"])
     for k in have:
         if k.endswith(".held"): have[k] = dict(have[k], round="pct2")                                                             # 99.945 and 99.95 percent are told apart
+    for k in [k for k in have if re.search(r"\.truth\.g\d+\.half_width_median$", k)]: v = have[k]["value"] / 1000; have[k + ".km"] = dict(have[k], value=v, round=".2f" if v < 1 else ".1f" if v < 100 else ".0f", unit="km")      # the half side of a box in kilometers
     for s in SIDES:                                                                                                                    # pages above the leaves, root included
         p = os.path.join(runs, "structures_%s.csv" % s); T = [r for r in csv.DictReader(open(p)) if r["part"] == "main" and float(r["gap_min"]) == 15] if os.path.exists(p) else []
         for m in ("rectangle", "core, weighted"):
@@ -49,6 +50,9 @@ def derive(have, runs, code=""):
     for k in ("update", "certain", "possible", "pages.certain", "pages.possible"):                                                      # the better insertion of the corner points, by itself in every column
         x = [have["trees.c8.g15.%s.%s" % (k, m)] for m in FAMILY[2][1] if "trees.c8.g15.%s.%s" % (k, m) in have]
         if x: have["trees.c8.g15.%s.corner family" % k] = min(x, key=lambda q: q["value"])
+    for k, word, sign in (("certain", "more", 1), ("possible", "fewer", -1)):                                                        # our tree against the corner points with eight days laid over one another, in percent
+        a, b = (have.get("trees.c8.g15.pages.%s.%s" % (k, m)) for m in ("core, weighted", "corner family"))
+        if a and b: have["trees.c8.g15.pages.%s.vs_corner.%s" % (k, word)] = dict(a, value=100 * sign * (a["value"] / b["value"] - 1), round=".0f", unit="percent")
     a, b = (have.get("time.c8.g15.pages.certain.%s" % m) for m in ("core, weighted", "shortest side, weighted"))
     if a and b: have["time.c8.g15.pages.vs_side"] = dict(a, value=a["value"] / b["value"], round="pct0", unit="ratio")
     return have

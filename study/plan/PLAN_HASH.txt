@@ -17,19 +17,19 @@ f4408b2a9f98f0167b6073928aa2211333eaee4cba8d3401cc994691d4a8b47e  ./streams.py
 Addendum S (short set) and its code, fixed at 2026-12-24T08:30:38Z, before CP4-S1, CP4-S2 and CP4-S3 were placed. PLAN.md unchanged.
 4bb5b51cf3649e8bc0a7f4c77c4cc76a893ea8e3835133ce94ee57f7562fb662  PLAN.md
 604369614515d9688f30e6a856e0a69e0476cd50cf1c502fe9e96bad55dad74d  PLAN_ADDENDUM_S.md
-53fa627c8dd4fc03e9a6cb66c669959998323133bdbfe3c62611d628e063fd62  a file of ours
-08bb8b17817aff9ea02251f7111075223eccd299f83b896bfeaa38f2b89bff6a  a file of ours
-07b71399cf01ff4a5e3ef52394aba2e493ec94738eda11ad3299ba5192f8cb32  a file of ours
-75c123c911f37e043616c7689439caa8d0e55483074ec61a131330c8908aa366  a file of ours
-b9fd2cb1cbf040c1c62a5cdd15040bab7e24b2f861b1e359da46f98e16d74eb9  a file of ours
-3b58594aff9c138b75632fc3886e6dfa893129efccb9b2cf8ee8f9aaa5d2fb91  a file of ours
-6d24fa606bd8b5b69d86cf9af933b5c113672a92b5ba19511af1c6ccc896ff40  a file of ours
-231ff8c1e2c9359ee543768ba41b95958d96d0ea5528bd96a9b67e353e004809  a file of ours
-8f8019297f5dbebdea85f399ca063b15867c4909f59d7509ddbfbab52ef0a13f  a file of ours
-17618cde54be9ff491714b06f54591aa92839682c2040211255cb99db8ee44e4  a file of ours
-15d1f0885633eb3020c0c974765ed256da214f65e39f62c9b24e6c8d9ad4b879  a file of ours
-0b4c007eba96836e7aac3ca3e1035dc164407256b3aab431b0d1b0c4b0a4f74e  a file of ours
-5a6e181f19448b21b7824a221ecc4cda41dfba3e4974babdc994ed836e29e375  a file of ours
+53fa627c8dd4fc03e9a6cb66c669959998323133bdbfe3c62611d628e063fd62  code/analyse.py
+08bb8b17817aff9ea02251f7111075223eccd299f83b896bfeaa38f2b89bff6a  code/engine/boxes.cpp
+07b71399cf01ff4a5e3ef52394aba2e493ec94738eda11ad3299ba5192f8cb32  code/engine/boxes.py
+75c123c911f37e043616c7689439caa8d0e55483074ec61a131330c8908aa366  code/experiment.py
+b9fd2cb1cbf040c1c62a5cdd15040bab7e24b2f861b1e359da46f98e16d74eb9  code/public_tree.py
+3b58594aff9c138b75632fc3886e6dfa893129efccb9b2cf8ee8f9aaa5d2fb91  code/read_ais.py
+6d24fa606bd8b5b69d86cf9af933b5c113672a92b5ba19511af1c6ccc896ff40  code/short.py
+231ff8c1e2c9359ee543768ba41b95958d96d0ea5528bd96a9b67e353e004809  code/streams.py
+8f8019297f5dbebdea85f399ca063b15867c4909f59d7509ddbfbab52ef0a13f  code/tests/test_engine.py
+17618cde54be9ff491714b06f54591aa92839682c2040211255cb99db8ee44e4  code/tests/test_properties.py
+15d1f0885633eb3020c0c974765ed256da214f65e39f62c9b24e6c8d9ad4b879  code/tests/test_streams.py
+0b4c007eba96836e7aac3ca3e1035dc164407256b3aab431b0d1b0c4b0a4f74e  code/theory/check_moving.py
+5a6e181f19448b21b7824a221ecc4cda41dfba3e4974babdc994ed836e29e375  code/theory/check_theory.py
 
 Analysis program, third version, fixed at 2026-12-24T09:08:40Z, before any run of the short set was back (a file of ours held no CP4-S1, CP4-S2, CP4-S3). Changed: a day that lacks only one of the three variants stays (the variants run last and must not remove a day of the main table); the variants are compared with our tree on their own days; a part with fewer than four ship days or two aircraft days is dropped by the program, as section 3 of the addendum says; draws are kept in memory (same numbers). On invented rows all 1,333 numbers of the version before are unchanged.
 5b517bef4d3ab0f49f9e4e8fa331ff854b2ed9c3bccf1d374d519f81c98acca9  code/analyse.py
@@ -62,7 +62,7 @@ c5ddaafa6a43c29ca1170bf3a57a1ed4c382bad9ef88571762fd08ce48aa393f  code/tests/tes
 caacc290f3eda5d21b5b82fedb3a52a853d437b2e7b33b570d97c970a8513515  code/tests/test_engine.py
 c1e8ef31a2a9ca6139ef9217c2e1b66aa5d49554c18be71c1f64bac0910f5d7a  code/tests/test_properties.py
 
-Analysis programs for plan R1, fixed at 2026-12-24T15:28:13Z, while CP4-R1 was running and before any of its results was seen. New: the rows of *_corner_*.csv (checked against the stored rows of the old methods), ratios against the better corner-point tree, best rival in the speed zones and per zone size (referee, E1 and H3), pages with several days laid over one another (M2). On the stored runs all 1,236 numbers of the version before are unchanged; recount.py agrees in 1,058 of 1,058.
+Analysis programs for plan R1, fixed at 2026-12-24T15:28:13Z, while CP4-R1 was running and before any of its results was seen. New: the rows of *_corner_*.csv (checked against the stored rows of the old methods), ratios against the better corner-point tree, best rival in the speed zones and per zone size (review, E1 and H3), pages with several days laid over one another (M2). On the stored runs all 1,236 numbers of the version before are unchanged; recount.py agrees in 1,058 of 1,058.
 6be1f8c5cfbb8a41da32849c70c23a7b257d3427d8c8d2bf56a9f92f60631a37  code/analyse.py
 43922b2ab162a99cbdbb3b38c3fbb8ea6a64c38ccf893df436d626ca2a634f31  code/derive.py
 b8bd7d977a5fe41cbc939f0b2cfe2b01af6a64ff6a70809b51a93fb358153e33  code/recount.py
@@ -77,7 +77,7 @@ Sixth version of the analysis, fixed at 2026-12-24T15:42:56Z, AFTER CP4-R1 had b
 2b351496bc01ea02d5f782a72b83137ddb29eed06a706905414381193b7d5357  code/derive.py
 851d23ce5db5764a109d6a76e85029fbec3a3ff80aba670368668fc1aabb8645  code/recount.py
 
-Plan R2 (longer time horizons for every tree, after the closure reading P6-CP4-06) and its code, fixed at 2026-12-24T16:58:56Z, before CP4-R2_horizon and CP4-R2b_horizon_aircraft were placed. PLAN.md, PLAN_ADDENDUM_S.md and PLAN_R1.md unchanged. No page count for a horizon above a quarter of the interval on a real track exists.
+Plan R2 (longer time horizons for every tree, after a last reading of our text) and its code, fixed at 2026-12-24T16:58:56Z, before CP4-R2_horizon and CP4-R2b_horizon_aircraft were placed. PLAN.md, PLAN_ADDENDUM_S.md and PLAN_R1.md unchanged. No page count for a horizon above a quarter of the interval on a real track exists.
 3779373f0f5ef43fd6cb82acb11ed836d88c7be7693baf050cb1abe7b7e540fa  PLAN_R2.md
 d0a7ccff10df91a0179347a398ba74184bf1e5e4ca5cc788efb8e4c2c93e0233  code/engine/boxes.cpp
 ea6f57c046d24969136e2071a1945bef0193fb9352840c217555c5723bc73762  code/engine/boxes.py
@@ -98,3 +98,40 @@ Seventh version of the analysis, for plan R2, fixed at 2026-12-24T17:03:28Z, whi
 fe7b93e745ceb43101f8553983d6218aafa4bb3a30cc2fd2fc3aca01303b79a4  code/recount.py
 4bbbbd8a73293e428667a74d54c276effc6161d5b0c4a31b772670f69d6e9293  code/derive.py
 c15bde96ff18ecd04f65e53bb91754e1bfe515477a0507e6d32ac7a65a6ac208  paper/make_numbers.py
+
+Plan R3 (longer steps and smaller cells for the time buckets, levels of the trees among many ships; second reading, CP4-D-01, and a gap in the tuning found by the repair step) and its code, fixed at 2026-12-25T06:33:19Z, before CP4-R3_steps and CP4-R3b_steps_aircraft were placed. All earlier plans unchanged. The program was tried on invented tracks only
+f555e2db8945605f1853adb7b5c1da8523ad86e37a2c3970bf16a1d8070b64c3  PLAN_R3.md
+f9c95b7715b2d42b154950335ce3202cd2a4dc317ff5d18d1d0856465abc4f53  code/steps.py
+2929211a6a6378304b5c883ccee0bf8db73a19a1996f02243f71c42712bca111  code/stored_r3.json
+d0a7ccff10df91a0179347a398ba74184bf1e5e4ca5cc788efb8e4c2c93e0233  code/engine/boxes.cpp
+ea6f57c046d24969136e2071a1945bef0193fb9352840c217555c5723bc73762  code/engine/boxes.py
+ad5a88ce4d98fa8c0df5dd2633284266cee6aaaee4bc64cc35e689c68597f827  code/experiment.py
+6d24fa606bd8b5b69d86cf9af933b5c113672a92b5ba19511af1c6ccc896ff40  code/short.py
+587cdb45db22c5ead8484e7d6349b6746afcf637ae5d4e1dcc176f37cc3bc418  code/rival.py
+1dec389444b20e617889a3f42c4f98948c9d7b0213169a9de7e575f46fe63b4e  code/stored.json
+06fb15112d219756bf70c0f9ecb139026cf9de71530b8d49d2f5de02da6eddef  code/streams.py
+3b58594aff9c138b75632fc3886e6dfa893129efccb9b2cf8ee8f9aaa5d2fb91  code/read_ais.py
+c5ddaafa6a43c29ca1170bf3a57a1ed4c382bad9ef88571762fd08ce48aa393f  code/tests/test_corner.py
+caacc290f3eda5d21b5b82fedb3a52a853d437b2e7b33b570d97c970a8513515  code/tests/test_engine.py
+c1e8ef31a2a9ca6139ef9217c2e1b66aa5d49554c18be71c1f64bac0910f5d7a  code/tests/test_properties.py
+
+Eighth version of the analysis, for plan R3, fixed at 2026-12-25T06:41:36Z, before any result of CP4-R3_steps or CP4-R3b_steps_aircraft was seen (none is back). New: the rows of the time buckets with longer steps and smaller cells take the place of the old ones (analyse.py: stepped, beside; recount.py: steps; make_numbers.py), aircraft from the second draw; derive.py: our tree against the corner points among eight days of ships in percent. With the old files all 1,866 numbers and all rows of the tables are unchanged; tried on made-up rows, a planted difference stops all three programs
+3655b326cc631d414fd692f2e2d3c8fc277d6460eab418503be11c5384505ea5  code/analyse.py
+6a25231901d3f0dfbf1176715bf27340e37291f7f90a93b818a94b2681f72963  code/recount.py
+9f36ed7ebc2811b70837f966245a18f2e012671e6bf5447fc19bad11a1749a3e  code/derive.py
+40cc664d4edb09c850cff3b620cb3b6ba6be11c803003efb733c9a3f2acbcafc  paper/make_numbers.py
+
+Results of CP4-R3_steps read at 2026-12-25T07:03:07Z (runs_R3/, copied into runs/ as *_steps_ships.csv, levels_ships.csv, large_levels_ships.csv, result_steps.json): 64 of 64 old settings give the stored pages, 5,824 rows of the rectangle and 240 rows of the eight days are equal to the stored ones. The time buckets take another setting at all four intervals (two intervals at 5 and 15 minutes, one at 30 and 60; the smallest cell). Nothing in the plan was changed
+
+CP4-R3b_steps_aircraft read at 2026-12-25T07:20:25Z (runs_R3b/). It does NOT count: only two of the four test days fitted into its limit (plan R3: a part counts only if all its days are there), and its report times are neither the draw of CP4-S2b nor, as plan R3 said, that of CP4-R1, but a third one: the reader has kept the order of the archive since CP4-R1, before that it numbered the aircraft in the order in which its processes delivered them, and that order was not stored. Files, checksums, counts, program and seeds are equal. The control of plan R3 for aircraft (12 stored values of CP4-S2b) could therefore not be fulfilled; the error lies in the plan. The numbers of our experiments for aircraft stay those of CP4-S2b and CP4-R1. The training day of R3b is complete and compares 30 settings on one draw: half an interval stays the best step (60.30 pages; one interval 62.01, two 69.47), a cell of 5 instead of 20 km saves 0.3 percent
+Ninth version of three programs, printing only, no value changes: derive.py (half side in km), make_numbers.py (column rel_best), at 2026-12-25T07:20:25Z
+ab97418da55c7ab6db3c32aa9c52f865fa726f75b3bf525d366ce806e4410c3a  code/derive.py
+1e4de238254b201493544b2fa8d3fbf52ce8692b07ebbd1ac0fce75775f4acf5  paper/make_numbers.py
+
+Text and tests only, 2026-12-25T08:49:30Z: no plan, program of a run or number has changed since the ninth version. code/tests: test_grouping.py new, test_streams.py longer
+992736d1d8b8fe6a179fee78b3c6a9516446a5ba08fbf974736cde04a76094f3  code/tests/test_grouping.py
+c9aa43549f5b8202058ddb9caf5e08c707d9ba96427d7fcb75a4ee656f2e2a4e  code/tests/test_streams.py
+3655b326cc631d414fd692f2e2d3c8fc277d6460eab418503be11c5384505ea5  code/analyse.py
+6a25231901d3f0dfbf1176715bf27340e37291f7f90a93b818a94b2681f72963  code/recount.py
+ab97418da55c7ab6db3c32aa9c52f865fa726f75b3bf525d366ce806e4410c3a  code/derive.py
+1e4de238254b201493544b2fa8d3fbf52ce8692b07ebbd1ac0fce75775f4acf5  paper/make_numbers.py

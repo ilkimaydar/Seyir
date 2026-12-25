@@ -1,57 +1,57 @@
 copies,gap_min,live,query,method,us
-1.0,15.0,11678.75,certain,rectangle,2.5383999999999998
-1.0,15.0,11678.75,certain,scan,36.82025
 1.0,15.0,11678.75,certain,"shortest side, weighted",2.338
-1.0,15.0,11678.75,certain,time buckets,13.029500000000002
-1.0,15.0,11678.75,certain,"rectangle, best path",2.3051
-1.0,15.0,11678.75,certain,core,2.2157
+1.0,15.0,11678.75,certain,scan,36.82025
+1.0,15.0,11678.75,certain,rectangle,2.5383999999999998
 1.0,15.0,11678.75,certain,"core, weighted",1.68935
-1.0,15.0,11678.75,possible,rectangle,2.812
-1.0,15.0,11678.75,possible,scan,38.7522
+1.0,15.0,11678.75,certain,"rectangle, best path",2.3051
+1.0,15.0,11678.75,certain,time buckets,13.029500000000002
+1.0,15.0,11678.75,certain,core,2.2157
 1.0,15.0,11678.75,possible,"shortest side, weighted",2.5399000000000003
-1.0,15.0,11678.75,possible,time buckets,88.5677
-1.0,15.0,11678.75,possible,"rectangle, best path",2.4999000000000002
-1.0,15.0,11678.75,possible,core,2.63735
+1.0,15.0,11678.75,possible,scan,38.7522
+1.0,15.0,11678.75,possible,rectangle,2.812
 1.0,15.0,11678.75,possible,"core, weighted",2.4416
-2.0,15.0,24170.25,certain,rectangle,3.644199999999999
-2.0,15.0,24170.25,certain,scan,80.68299999999999
+1.0,15.0,11678.75,possible,"rectangle, best path",2.4999000000000002
+1.0,15.0,11678.75,possible,time buckets,88.5677
+1.0,15.0,11678.75,possible,core,2.63735
 2.0,15.0,24170.25,certain,"shortest side, weighted",3.34215
-2.0,15.0,24170.25,certain,time buckets,18.001350000000002
-2.0,15.0,24170.25,certain,"rectangle, best path",3.63835
-2.0,15.0,24170.25,certain,core,2.8951000000000002
+2.0,15.0,24170.25,certain,scan,80.68299999999999
+2.0,15.0,24170.25,certain,rectangle,3.644199999999999
 2.0,15.0,24170.25,certain,"core, weighted",2.1207000000000003
-2.0,15.0,24170.25,possible,rectangle,4.07525
-2.0,15.0,24170.25,possible,scan,82.65574999999998
+2.0,15.0,24170.25,certain,"rectangle, best path",3.63835
+2.0,15.0,24170.25,certain,time buckets,18.001350000000002
+2.0,15.0,24170.25,certain,core,2.8951000000000002
 2.0,15.0,24170.25,possible,"shortest side, weighted",4.11625
-2.0,15.0,24170.25,possible,time buckets,190.06905
-2.0,15.0,24170.25,possible,"rectangle, best path",4.02145
-2.0,15.0,24170.25,possible,core,4.0054
+2.0,15.0,24170.25,possible,scan,82.65574999999998
+2.0,15.0,24170.25,possible,rectangle,4.07525
 2.0,15.0,24170.25,possible,"core, weighted",3.938899999999999
-4.0,15.0,48569.75,certain,rectangle,6.34445
-4.0,15.0,48569.75,certain,scan,178.43455
+2.0,15.0,24170.25,possible,"rectangle, best path",4.02145
+2.0,15.0,24170.25,possible,time buckets,190.06905
+2.0,15.0,24170.25,possible,core,4.0054
 4.0,15.0,48569.75,certain,"shortest side, weighted",5.04965
-4.0,15.0,48569.75,certain,time buckets,27.059099999999994
-4.0,15.0,48569.75,certain,"rectangle, best path",6.15775
-4.0,15.0,48569.75,certain,core,4.5295499999999995
+4.0,15.0,48569.75,certain,scan,178.43455
+4.0,15.0,48569.75,certain,rectangle,6.34445
 4.0,15.0,48569.75,certain,"core, weighted",2.8898500000000005
-4.0,15.0,48569.75,possible,rectangle,6.9342
-4.0,15.0,48569.75,possible,scan,188.44885
+4.0,15.0,48569.75,certain,"rectangle, best path",6.15775
+4.0,15.0,48569.75,certain,time buckets,27.059099999999994
+4.0,15.0,48569.75,certain,core,4.5295499999999995
 4.0,15.0,48569.75,possible,"shortest side, weighted",7.0077
-4.0,15.0,48569.75,possible,time buckets,378.9352
-4.0,15.0,48569.75,possible,"rectangle, best path",7.001499999999998
-4.0,15.0,48569.75,possible,core,6.7602
+4.0,15.0,48569.75,possible,scan,188.44885
+4.0,15.0,48569.75,possible,rectangle,6.9342
 4.0,15.0,48569.75,possible,"core, weighted",6.418899999999999
-8.0,15.0,112417.75,certain,rectangle,10.71845
-8.0,15.0,112417.75,certain,scan,457.50874999999996
+4.0,15.0,48569.75,possible,"rectangle, best path",7.001499999999998
+4.0,15.0,48569.75,possible,time buckets,378.9352
+4.0,15.0,48569.75,possible,core,6.7602
 8.0,15.0,112417.75,certain,"shortest side, weighted",7.978650000000002
-8.0,15.0,112417.75,certain,time buckets,41.3215
-8.0,15.0,112417.75,certain,"rectangle, best path",11.06755
-8.0,15.0,112417.75,certain,core,7.490700000000001
+8.0,15.0,112417.75,certain,scan,457.50874999999996
+8.0,15.0,112417.75,certain,rectangle,10.71845
 8.0,15.0,112417.75,certain,"core, weighted",4.535300000000001
-8.0,15.0,112417.75,possible,rectangle,11.51915
-8.0,15.0,112417.75,possible,scan,457.44440000000003
+8.0,15.0,112417.75,certain,"rectangle, best path",11.06755
+8.0,15.0,112417.75,certain,time buckets,41.3215
+8.0,15.0,112417.75,certain,core,7.490700000000001
 8.0,15.0,112417.75,possible,"shortest side, weighted",12.408399999999999
-8.0,15.0,112417.75,possible,time buckets,727.704
-8.0,15.0,112417.75,possible,"rectangle, best path",12.0333
-8.0,15.0,112417.75,possible,core,12.141499999999999
+8.0,15.0,112417.75,possible,scan,457.44440000000003
+8.0,15.0,112417.75,possible,rectangle,11.51915
 8.0,15.0,112417.75,possible,"core, weighted",11.645999999999999
+8.0,15.0,112417.75,possible,"rectangle, best path",12.0333
+8.0,15.0,112417.75,possible,time buckets,727.704
+8.0,15.0,112417.75,possible,core,12.141499999999999
