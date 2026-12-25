@@ -86,7 +86,7 @@ scan                      16.0 pages for the certain list,  16.0 for the possibl
 
 ## What we measured
 
-Ships in United States waters on eight days of 2024 and aircraft on four days, thinned to one report every 1 to 60 minutes (the table shows the longer gaps). The places in between are the truth. All methods run in one program, and each is tuned on another day. Pages of 4,096 bytes that a zone opens for its certain objects:
+Ships in United States waters outside Alaska on eight days of 2024 and aircraft on four days, thinned to one report every 1 to 60 minutes (the table shows the longer gaps). The places in between are the truth. All methods run in one program, and each is tuned on another day. Pages of 4,096 bytes that a zone opens for its certain objects:
 
 | tree | ships, 15 min | ships, 30 min | ships, 60 min | aircraft, 15 min |
 |---|---|---|---|---|

@@ -1,5 +1,5 @@
 file	sha256 of the file as it was used	difference
-DATA_SOURCES.md	8d772c811ac2fb274e822a9d45806ace8f9035262bc39167b3f30d18a3a0cbec	changed: place in this repository; words
+DATA_SOURCES.md	8d772c811ac2fb274e822a9d45806ace8f9035262bc39167b3f30d18a3a0cbec	changed: a limit of the source, read on 25 December 2026; place in this repository; words
 README.md	b6f115da9a5995aa893ae4073f8db6255e645f48ebe0f7b602a4269fc2bfd823	front page of the experiments, written for the public repository
 code/analyse.py	3655b326cc631d414fd692f2e2d3c8fc277d6460eab418503be11c5384505ea5	words replaced in comments and texts, the program is the same
 code/derive.py	ab97418da55c7ab6db3c32aa9c52f865fa726f75b3bf525d366ce806e4410c3a	words replaced in comments and texts, the program is the same
