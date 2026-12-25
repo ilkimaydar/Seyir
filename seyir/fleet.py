@@ -103,16 +103,26 @@ class Fleet:
             raise ValueError("nothing was reported yet" if self._zero is None else "time runs forward: now must not lie before an earlier update")
         self._index.remove(np.atleast_1d(np.asarray(ids)).astype(np.uint32), now - self._zero)
 
-    def ask(self, zone: Sequence[float], t: float) -> Answer:
-        """both lists for one zone (x1, y1, x2, y2) at a moment t that does not lie before the last update"""
+    def _question(self, zone, t):
         z = np.asarray(zone, float)
         if z.shape != (4,) or not (z[0] <= z[2] and z[1] <= z[3]):
             raise ValueError("a zone is x1, y1, x2, y2 with x1 <= x2 and y1 <= y2")
         if t < self._now:
             raise ValueError("the question lies before the last update")
-        t = float(t) - (self._zero or 0.0)
-        lists = [np.sort(self._index.ids(k, z, t, max(1, len(self)))).astype(np.int64) for k in ("certain", "possible")]
-        return Answer(*lists, tuple(int(self._index.pages(k, z[None], t)[0]) for k in ("certain", "possible")))
+        return z, float(t) - (self._zero or 0.0)
+
+    def _list(self, kind, z, t):
+        return np.sort(self._index.ids(kind, z, t, max(1, len(self)))).astype(np.int64)
+
+    def ask(self, zone: Sequence[float], t: float) -> Answer:
+        """both lists for one zone (x1, y1, x2, y2) at a moment t that does not lie before the last update; each list is a search of its own, so that their pages can be compared"""
+        z, t = self._question(zone, t)
+        return Answer(self._list("certain", z, t), self._list("possible", z, t), tuple(int(self._index.pages(k, z[None], t)[0]) for k in ("certain", "possible")))
+
+    def certain(self, zone: Sequence[float], t: float) -> np.ndarray:
+        """the list of the certain objects alone: the question for which the core saves pages. Whoever needs both lists gains nothing from the core, because the certain objects are found
+        among the possible ones"""
+        return self._list("certain", *self._question(zone, t))
 
     def pages(self, zones, t) -> dict[str, np.ndarray]:
         """pages opened for each of many zones (rows x1, y1, x2, y2), for both lists"""

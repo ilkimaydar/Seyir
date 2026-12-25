@@ -123,6 +123,7 @@ All tables with intervals: [`results_seyir/tables/tables.md`](results_seyir/tabl
 
 * **Objects that report often or lie far apart.** Their boxes are small compared with the region of a page, and the core saves hardly anything: 3 percent of the pages with one report every five minutes, and with one per minute nothing that we could show. The possible list costs up to 7 percent more pages there. Enclosing rectangles are then the simpler choice.
 * **Only the possible objects are asked for.** The enclosing rectangle alone answers that question.
+* **Both lists at once.** A search for the possible objects finds the certain ones as well, so the core saves pages only if the certain list is asked for alone (`Fleet.certain`).
 * **Aircraft.** Take `method="corner points, best path"`: with one report every 15 minutes our tree opens 22 percent more pages for the certain list and 16 percent more for the possible one.
 * **Many updates, few questions.** An update takes 25.1 microseconds in place of 13.5 with the usual insertion into rectangles (112,418 ships in memory).
 * **The word certain is a promise about the errors that you state.** It holds as far as the reported errors, growth and acceleration cover the truth. With settings from other days, our boxes held between 99.84 and 99.95 percent of the true places.

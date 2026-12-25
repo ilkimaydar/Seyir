@@ -3,7 +3,7 @@
  "status": "final",
  "paper": "CP4",
  "code_hash": "3655b326cc631d41",
- "made_utc": "2026-12-25T08:38:19Z",
+ "made_utc": "2026-12-25T16:04:19Z",
  "numbers": {
   "aircraft.again.g15.certain.core, weighted": {
    "code": "3655b326cc631d41",
@@ -1057,13 +1057,6 @@
    "source": "../runs/time_corner_ships.csv",
    "unit": "pages",
    "value": 13.329500000000001
-  },
-  "trees.c8.g15.pages.certain.vs_corner.more": {
-   "code": "3655b326cc631d41",
-   "round": ".0f",
-   "source": "../runs/time_corner_ships.csv",
-   "unit": "percent",
-   "value": 8.020271014652414
   },
   "trees.c8.g15.pages.possible.core, weighted": {
    "code": "3655b326cc631d41",

@@ -59,7 +59,7 @@ def test_both_lists_equal_the_loop(method, seed, n, steps, ahead):
         x, y, side = (int(v) for v in (*g.integers(-100, 4096, 2), g.integers(0, 2000)))
         zone, t = (x, y, x + side, y + side), now + ahead
         a, (certain, possible) = fleet.ask(zone, t), plain_loop(last, zone, t)
-        assert a.certain.tolist() == sorted(certain)
+        assert a.certain.tolist() == fleet.certain(zone, t).tolist() == sorted(certain)
         assert a.possible.tolist() == sorted(possible)
     ids = np.array(sorted(last))                                          # the loop in numpy that the larger checks of this repository use, on zones that touch a box
     rows = np.array([last[i] for i in ids.tolist()])

@@ -124,7 +124,7 @@ def cost():
     """Pages against the side of the zone and time against the number of ships, for both kinds of answers."""
     fig, ax = fs.new(WIDE, 1.55, 1, 4); K = ("certain", "possible"); ax[1].sharey(ax[0]); ax[3].sharey(ax[2]); [x.tick_params(labelleft=False) for x in ax[1::2]]
     for x, l, t in zip(ax, "abcd", ("Pages, certain", "Pages, possible", "Time, certain", "Time, possible")): fs.panel(x, l, t)
-    ax[0].set_ylabel("Pages per query"); ax[2].set_ylabel("Microseconds"); [x.set_xlabel("Zone side (km)") for x in ax[:2]]; [x.set_xlabel("Ships (1,000)") for x in ax[2:]]
+    ax[0].set_ylabel("Pages per query"); ax[2].set_ylabel("\u00b5s per query"); [x.set_xlabel("Zone side (km)") for x in ax[:2]]; [x.set_xlabel("Ships (1,000)") for x in ax[2:]]
     if not all(os.path.exists(os.path.join(ANA, f)) for f in ("by_side.csv", "time_trees.csv")): return waiting(fig, ax, "cost")
     P = [r for r in rows("by_side.csv", ANA) if r["source"] == "ships" and r["part"] == "main" and r["gap_min"] == 30 and r["side"] > 0]; T = [r for r in rows("time_trees.csv", ANA) if r["gap_min"] == 15]; f = {q: families([r for r in P if r["query"] == q and r["side"] <= 20000], "pages") for q in K}; g = {q: families([r for r in T if r["query"] == q], "us") for q in K}; many = sorted({r["live"] / 1000 for r in T})
     for x, q in zip(ax[:2], K): lines(x, [r for r in P if r["query"] == q], "side", "pages", f[q], 1e-3, (1, 5, 50))
