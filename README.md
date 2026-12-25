@@ -9,6 +9,7 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 [![verification](https://github.com/ilkimaydar/Seyir/actions/workflows/ci.yml/badge.svg)](https://github.com/ilkimaydar/Seyir/actions/workflows/ci.yml)
 [![Quickstart in Colab](https://img.shields.io/badge/Colab-Quickstart-F9AB00)](https://colab.research.google.com/github/ilkimaydar/Seyir/blob/main/Seyir_Quickstart.ipynb)
 [![Benchmarks in Colab](https://img.shields.io/badge/Colab-Benchmarks-F9AB00)](https://colab.research.google.com/github/ilkimaydar/Seyir/blob/main/Seyir_Benchmarks.ipynb)
+[![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Seyir-demo)
 <!-- end -->
 
 **Seyir** (Turkish for "voyage") keeps objects that report their place from time to time, such as ships or aircraft. Between two reports nobody knows exactly where they are, and the region where they can be grows. Ask who is in a zone and you therefore get two lists: whoever is there for certain, and whoever may be there.
@@ -18,26 +19,37 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 1. **Two lists for one zone** (`Fleet.ask`). A report carries the error of the place, the error of the speed and the largest acceleration. The list of certain objects holds whatever happened since the last report.
 2. **A bound from the inside** (the core). Trees for moving objects remember a group by the rectangle around it. That says which objects may be in a zone, but not that any of them is certainly there. The core is a second, smaller box that moves and grows with the group and stays valid until the next update. Pages without a certain answer stay closed.
 
+**Older work.** The outer rectangle over boxes that widen since the last report was published as TPRU-tree (B. Lin, H. Mokhtar, R. Pelaez-Aguilera and J. Su, 2003, [doi 10.1109/VETECF.2003.1286090](https://doi.org/10.1109/VETECF.2003.1286090)). The nearest index that we know is the TPU-tree (X.-F. Ding and others, 2008, [doi 10.3724/SP.J.1001.2008.02696](https://doi.org/10.3724/SP.J.1001.2008.02696)): it keeps a second rectangle, drawn round inner parts of the regions, and can be asked for any level of probability, which Seyir cannot. For the certain list the core closes every page that this second rectangle would close.
+
 ## Installation and quick start
 
 ```bash
-pip install git+https://github.com/ilkimaydar/Seyir      # Python 3.10 or newer, numpy, and g++ on Linux
-python -m seyir.selftest  # builds the index at the first use (about ten seconds), then seconds
+# Python 3.10 or newer, numpy, and g++ on Linux
+pip install git+https://github.com/ilkimaydar/Seyir
+# builds the index at the first use (about ten seconds), then seconds
+python -m seyir.selftest
 ```
 
 ```python
 from seyir import Fleet, gulf
 
-ids, reports = gulf()                                                    # 1,600 invented ships, the last report of each, one every 30 minutes
-fleet = Fleet(horizon=1800 / 16, zone=6500)                              # a sixteenth of the time between two reports, usual side of a zone: they steer the speed, never the answer
+# 1,600 invented ships, the last report of each, one every 30 minutes
+ids, reports = gulf()
+# a sixteenth of the time between two reports, usual side of a zone: they steer the speed,
+# never the answer
+fleet = Fleet(horizon=1800 / 16, zone=6500)
 fleet.update(ids, reports, now=7200)
 
-zone = (15000, 43500, 27000, 55500)                                      # x1, y1, x2, y2 in metres
+# x1, y1, x2, y2 in metres
+zone = (15000, 43500, 27000, 55500)
 for minutes in (0, 2, 5):
     a = fleet.ask(zone, 7200 + 60 * minutes)
-    print(f"{minutes} minutes later: {len(a.certain)} ships are certainly in the zone, {len(a.possible)} may be")
+    print(f"{minutes} minutes later: {len(a.certain)} ships are certainly in the zone, "
+          f"{len(a.possible)} may be")
 
-fleet.report([7], 7260, x=20000, y=50000, vx=4.0, vy=1.5, error=20, acceleration=0.25, until=16)      # a new report of ship 7
+# a new report of ship 7
+fleet.report([7], 7260, x=20000, y=50000, vx=4.0, vy=1.5,
+             error=20, acceleration=0.25, until=16)
 print("ship 7 is certainly there:", 7 in fleet.ask(zone, 7260).certain)
 ```
 
@@ -64,11 +76,13 @@ ids, reports = gulf()
 g = np.random.default_rng(1)
 corner = reports[g.integers(0, len(ids), 200), 1:3] - g.uniform(0, 12000, (200, 2))
 zones = np.hstack([corner, corner + 12000])
-for method in ("core, weighted", "corner points, best path", "rectangle", "shortest side", "time buckets", "scan"):
+for method in ("core, weighted", "corner points, best path", "rectangle",
+               "shortest side", "time buckets", "scan"):
     fleet = Fleet(horizon=1800 / 16, zone=6500, method=method)
     fleet.update(ids, reports, now=7200)
     p = fleet.pages(zones, 7200)
-    print(f"{method:24s} {p['certain'].mean():5.1f} pages for the certain list, {p['possible'].mean():5.1f} for the possible one")
+    print(f"{method:24s} {p['certain'].mean():5.1f} pages for the certain list, "
+          f"{p['possible'].mean():5.1f} for the possible one")
 ```
 
 prints
@@ -90,7 +104,7 @@ Ships in United States waters outside Alaska on eight days of 2024 and aircraft 
 
 | tree | ships, 15 min | ships, 30 min | ships, 60 min | aircraft, 15 min |
 |---|---|---|---|---|
-| enclosing rectangle (as in the TPR-tree) | 5.7 | 7.5 | 10.5 | 21.8 |
+| enclosing rectangle (as in the TPR-tree and the TPRU-tree) | 5.7 | 7.5 | 10.5 | 21.8 |
 | shortest side (the rule of the U-tree) | 5.1 | 5.5 | 5.9 | 8.2 |
 | time buckets (in the style of the Bx-tree) | 6.2 | 6.3 | 6.0 | 9.1 |
 | **core, weighted (ours)** | 3.6 | 3.8 | 3.6 | 4.1 |
@@ -101,7 +115,9 @@ Ships in United States waters outside Alaska on eight days of 2024 and aircraft 
 * **The list of possible objects** costs 0.95 to 1.11 times the pages of the enclosing rectangle.
 * **Right or wrong.** At most 0.015 percent of the certain answers were wrong, and at most 0.009 percent of the objects in a zone were missing from the longer list.
 
-Two of twelve expectations that we had written down before failed ([`results_seyir/tables/expected.csv`](results_seyir/tables/expected.csv)). All tables with intervals: [`results_seyir/tables/tables.md`](results_seyir/tables/tables.md).
+Before the runs we had written down seven expectations with their limits ([plan](study/plan/PLAN.md)). Two limits were missed, both by a little. For aircraft the list of possible objects costs 1.11 times the pages of the enclosing rectangle, and we had allowed 1.10. A server that simply extrapolates the last report errs for 4.6 percent of the ships (zones of 5 kilometres, a report every 30 minutes), and we had expected at least 5. [`expected.csv`](results_seyir/tables/expected.csv) has rows of its own for each fleet, so the miss for aircraft stands there twice.
+
+All tables with intervals: [`results_seyir/tables/tables.md`](results_seyir/tables/tables.md).
 
 ## Where it does not help
 
@@ -132,8 +148,11 @@ No graphics processor was used.
 ```bash
 git clone https://github.com/ilkimaydar/Seyir && cd Seyir
 pip install ".[dev]"
-python verify_seyir_theory.py       # the statements behind the method in exact arithmetic
-python verify_seyir_harness.py      # all methods against a loop over all objects, sources, unit tests, our numbers again from the raw rows, tables, figures
+# the statements behind the method in exact arithmetic
+python verify_seyir_theory.py
+# all methods against a loop over all objects, sources, unit tests, our numbers again from
+# the raw rows, tables, figures
+python verify_seyir_harness.py
 ```
 
 ### 2. The runs

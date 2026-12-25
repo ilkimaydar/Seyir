@@ -1,10 +1,11 @@
-"""python -m pytest tests: both lists against a plain loop over all objects, for fleets, later reports and zones that hypothesis draws."""
+"""python -m pytest tests: both lists against a plain loop over all objects, for fleets, later reports and zones that hypothesis draws, and the pages of every method against stored numbers."""
 import numpy as np
 import pytest
 from hypothesis import given, settings
 from hypothesis import strategies as st
 
-from seyir import METHODS, Fleet
+from seyir import METHODS, Fleet, gulf
+from seyir.boxes import truth
 
 
 def reports(g, n, t):
@@ -60,6 +61,11 @@ def test_both_lists_equal_the_loop(method, seed, n, steps, ahead):
         a, (certain, possible) = fleet.ask(zone, t), plain_loop(last, zone, t)
         assert a.certain.tolist() == sorted(certain)
         assert a.possible.tolist() == sorted(possible)
+    ids = np.array(sorted(last))                                          # the loop in numpy that the larger checks of this repository use, on zones that touch a box
+    rows = np.array([last[i] for i in ids.tolist()])
+    for x, y, r in rows[:5, [1, 2, 5]]:
+        zone = (x - r, y - r, x + r, y + r)
+        assert [ids[m].tolist() for m in truth(rows, zone, now)] == [sorted(v) for v in plain_loop(last, zone, now)]
 
 
 @settings(max_examples=60, deadline=None)
@@ -78,10 +84,38 @@ def test_rounding_never_makes_an_answer_certain(seed, start, far):
         assert set(a.possible.tolist()) >= set(possible)
 
 
+PAGES = {"core, weighted": [977, 2189, 926, 3249], "core": [1152, 2237, 1124, 3327], "rectangle": [2237, 2237, 3327, 3327], "rectangle, best path": [2514, 2514, 3564, 3564], "shortest side": [2007, 2237, 2336, 3327],
+         "shortest side, weighted": [1930, 2342, 2202, 3450], "corner points": [919, 2358, 920, 4006], "corner points, best path": [899, 2251, 884, 3722], "core and side, weighted": [975, 2189, 873, 3249],
+         "core above leaves only": [977, 2189, 926, 3249], "centres and radii": [2084, 3640, 1756, 4261], "time buckets": [3612, 7200, 3004, 7200], "scan": [4800] * 4}
+
+
+@pytest.mark.parametrize("method", METHODS)
+def test_the_example_gives_the_stored_pages(method):
+    """1,600 invented ships and 300 zones, at the last report and five minutes later: pages for the certain and for the possible ones"""
+    ids, rows = gulf()
+    g = np.random.default_rng(3)
+    side = g.choice([1000, 5000, 20000], 300)[:, None]
+    corner = rows[g.integers(0, 1600, 300), 1:3] - side / 2 + g.uniform(-500, 500, (300, 2))
+    zones = np.hstack([corner, corner + side])
+    fleet = Fleet(horizon=112, zone=5000, method=method)
+    fleet.update(ids, rows, now=7200)
+    read = [int(fleet.pages(zones, t)[k].sum()) for t in (7200, 7500) for k in ("certain", "possible")]
+    assert read == pytest.approx(PAGES[method], rel=0.01)
+    assert tuple(int(v[0]) for v in fleet.pages(zones[:1], 7200).values()) == fleet.ask(zones[0], 7200).pages
+    for bad in (zones[:, :3], zones[:, [2, 3, 0, 1]], np.vstack([zones, zones[:1, [2, 1, 0, 3]]])):
+        with pytest.raises(ValueError):
+            fleet.pages(bad, 7200)
+
+
 @pytest.mark.parametrize("ask", [lambda f: f.ask((0, 0, 1, 1), 5), lambda f: f.ask((1, 0, 0, 1), 20), lambda f: f.report([1], 9, 0, 0, error=1), lambda f: f.report([1], 11, 0, 0, error=-1), lambda f: f.report(["a"], 11, 0, 0, error=1),
-                                 lambda f: f.report([1, 1], 11, 0, 0, error=1), lambda f: Fleet(method="best"), lambda f: Fleet(zone=0)])
+                                 lambda f: f.report([1, 1], 11, 0, 0, error=1), lambda f: f.report([3, 4], [11, 12], 0, 0, error=1, now=11.5), lambda f: Fleet(method="best"), lambda f: Fleet(zone=0)])
 def test_a_question_that_cannot_be_answered_is_refused(ask):
     fleet = Fleet()
     fleet.report([1, 2], 10, [0, 5], [0, 5], error=1)
     with pytest.raises(ValueError):
         ask(fleet)
+
+
+def test_the_self_test_passes():
+    from seyir import selftest
+    assert selftest.main() == 0

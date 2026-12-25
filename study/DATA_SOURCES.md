@@ -2,7 +2,7 @@
 
 `data_files.csv` lists every file that our runs have fetched, with its size in bytes and its SHA-256 as our runs read it. The programs print both again at every run.
 
-| Data in the manuscript | Source | What is fetched | Licence | Where the licence stands |
+| Data in our experiments | Source | What is fetched | Licence | Where the licence stands |
 |---|---|---|---|---|
 | Ships | NOAA Office for Coastal Management, Marine Cadastre, Nationwide Automatic Identification System 2024, `https://noaaocm.blob.core.windows.net/ais/csv2/csv2024/ais-2024-MM-DD.csv.zst` | one file per day, 220 to 310 MB: 20 February and 20 July 2024 (growth curves, tuning), the 10th of January to August 2024 (test) | CC0 1.0 | NOAA's own repository of the vessel data says: "All content is licensed under the CC0 1.0 Universal public domain dedication." (https://github.com/ocm-marinecadastre/ais-vessel-traffic, section License, read on 24 December 2026). The catalogue entry of the 2025 data gives the same licence as a link (https://catalog.data.gov/dataset/nationwide-automatic-identification-system-2025). The entry of 2024 names no access constraints (https://catalog.data.gov/dataset/nationwide-automatic-identification-system-20241); the metadata of 2024 are at https://www.fisheries.noaa.gov/inport/item/73064 |
 | Aircraft | adsb.lol, globe_history, daily archives of 2024 as releases on GitHub, `https://github.com/adsblol/globe_history_2024` | one or two files per day, 1.6 to 2.4 GB: 20 July 2024 (growth curve, tuning) and the test days that `data_files.csv` lists | Open Database License 1.0 (ODbL), contains information from adsb.lol | https://www.adsb.lol/docs/open-data/historical/ |

@@ -22,7 +22,7 @@ METHODS = {"core, weighted": dict(kind="core", path=0, group=0.2), "core": dict(
            "shortest side": dict(kind="side", path=0), "shortest side, weighted": dict(kind="side", path=0, group=0.2), "corner points": dict(kind="corner", path=0), "corner points, best path": dict(kind="corner", path=1),
            "core and side, weighted": dict(kind="inner", path=0, group=0.2),
            "core above leaves only": dict(kind="core1", path=0, group=0.2), "centres and radii": dict(kind="radius", path=0, group=0.2), "time buckets": dict(kind="buckets"), "scan": dict(kind="scan")}
-"""core, weighted: the index of the manuscript, whose entries hold a bound from the inside beside the enclosing rectangle. rectangle: entries of the TPR-tree; best path: the insertion of the
+"""core, weighted: our index, whose entries hold a bound from the inside beside the enclosing rectangle. rectangle: entries of the TPR-tree; best path: the insertion of the
 TPR*-tree; shortest side: the rule of the U-tree carried over to moving boxes; corner points: the same entries as core, in a TPR-tree that takes the lower and the upper side of a box on both
 axes for one moving point in four dimensions; time buckets: in the style of the Bx-tree; scan: every object. All of them give the same answers."""
 
