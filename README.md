@@ -100,7 +100,7 @@ scan                      16.0 pages for the certain list,  16.0 for the possibl
 
 ## What we measured
 
-Ships in United States waters outside Alaska on eight days of 2024 and aircraft on four days, thinned to one report every 1 to 60 minutes (the table shows the longer gaps). The places in between are the truth. All methods run in one program, and each is tuned on another day. Pages of 4,096 bytes that a zone opens for its certain objects:
+Ships in United States waters outside Alaska on eight days of 2024, thinned to one report every 1 to 60 minutes, and aircraft on four days, thinned to one report every 5 or 15 minutes (the table shows the longer gaps). Aircraft never ran with more than 15 minutes between two reports, so nothing here says what happens then. The places in between are the truth. All methods run in one program, and each is tuned on another day. Pages of 4,096 bytes that a zone opens for its certain objects:
 
 | tree | ships, 15 min | ships, 30 min | ships, 60 min | aircraft, 15 min |
 |---|---|---|---|---|
@@ -125,7 +125,7 @@ All tables with intervals: [`results_seyir/tables/tables.md`](results_seyir/tabl
 * **Only the possible objects are asked for.** The enclosing rectangle alone answers that question.
 * **Both lists at once.** A search for the possible objects finds the certain ones as well, so the core saves pages only if the certain list is asked for alone (`Fleet.certain`).
 * **Aircraft.** Take `method="corner points, best path"`: with one report every 15 minutes our tree opens 22 percent more pages for the certain list and 16 percent more for the possible one.
-* **Many updates, few questions.** An update takes 25.1 microseconds in place of 13.5 with the usual insertion into rectangles (112,418 ships in memory).
+* **Many updates, few questions.** An update takes 25.1 microseconds in place of 13.5 with the usual insertion into rectangles (112,418 ships in memory). It takes 2.7 searches for certain ships per update to make up for that.
 * **The word certain is a promise about the errors that you state.** It holds as far as the reported errors, growth and acceleration cover the truth. With settings from other days, our boxes held between 99.84 and 99.95 percent of the true places.
 * The index lives in memory. It counts pages of 4 KB as a disk would read them, but it does not write them to a disk.
 

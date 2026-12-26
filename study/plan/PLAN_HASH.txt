@@ -135,3 +135,9 @@ c9aa43549f5b8202058ddb9caf5e08c707d9ba96427d7fcb75a4ee656f2e2a4e  code/tests/tes
 6a25231901d3f0dfbf1176715bf27340e37291f7f90a93b818a94b2681f72963  code/recount.py
 ab97418da55c7ab6db3c32aa9c52f865fa726f75b3bf525d366ce806e4410c3a  code/derive.py
 1e4de238254b201493544b2fa8d3fbf52ce8692b07ebbd1ac0fce75775f4acf5  paper/make_numbers.py
+
+Tenth version of two programs, counting only, 2026-12-26T04:21:52Z: derive.py (function later) and recount.py (function afterwards) count four things from the stored rows that no plan foresaw and a test reader asked for: pages per update of every tree, the searches that repay a slower update, the four query times with eight days laid over one another, the fitted pairs of acceleration and time. No old value changes, no run was made. The boxes that hold 99 percent (plan, section 2, "reported without a claim") are printed in the manuscript now.
+4733245b24a92ffefbacaf59d3bf88bbe207b0b56be6afd345cb414b53327692  code/derive.py
+2b3e075f8adb5b5f8c31b37fea50350e080173dc4d75f5101ae34ee2e9f9175c  code/recount.py
+3655b326cc631d414fd692f2e2d3c8fc277d6460eab418503be11c5384505ea5  code/analyse.py
+1e4de238254b201493544b2fa8d3fbf52ce8692b07ebbd1ac0fce75775f4acf5  paper/make_numbers.py

@@ -105,6 +105,35 @@ def again(R, U, got, wide, want):
     for m in cp: got["%s.update_ratio.%s" % (tag, m)] = w(ours) / w(m)
 
 
+def afterwards(folder, got):
+    """What the last referee asked for, 26 December 2026: pages per update, the searches that repay an update, the four moments of the merged days, the fitted pairs."""
+    sums = {}
+    for name, tag in (("structures_ships.csv", "ships.main"), ("structures_corner_ships.csv", "ships.main"), ("structures_aircraft.csv", "aircraft.main"), ("structures_corner_aircraft.csv", "aircraft.again")):
+        mine = {}
+        for r in rows(folder, name):
+            if r["part"] == "main": t = mine.setdefault("%s.g%g.update_pages.%s" % (tag, float(r["gap_min"]), r["method"]), [0, 0.0]); t[0] += 1; t[1] += float(r["reads"]); t[1] += float(r["writes"])
+        sums.update(mine)
+    got.update({k: total / n for k, (n, total) in sums.items()})
+    cost = {(int(float(r["copies"])), r["method"]): float(r["us_per_update"]) for r in rows(folder, "structures_time_corner_ships.csv")}; search, moment = {}, {}
+    for r in rows(folder, "time_corner_ships.csv"):
+        if r["query"] != "certain" or not 1000 <= float(r["side"]) <= 20000: continue
+        c = int(float(r["copies"])); search.setdefault((c, r["method"]), []).append(float(r["us"]))
+        if c == 8: moment.setdefault((r["method"], int(float(r["cp"]))), []).append(float(r["pages"]) / float(r["zones"]))
+    middle = lambda x: sum(x) / len(x); repay = {}
+    for c in sorted({k[0] for k in search}):
+        slower = cost[c, "core, weighted"] - cost[c, "rectangle"]; faster = middle(search[c, "rectangle"]) - middle(search[c, "core, weighted"]); repay[c] = slower / faster; got["trees.c%d.g15.repay" % c] = repay[c]
+    if repay: got["trees.repay.least"], got["trees.repay.most"] = min(repay.values()), max(repay.values())
+    if moment:
+        end = max(k[1] for k in moment)
+        for m in ("core, weighted", "corner points, best path"): got["trees.c8.g15.last.pages." + m] = middle(moment[m, end]); got["trees.c8.g15.before.pages." + m] = middle([middle(v) for k, v in moment.items() if k[0] == m and k[1] != end])
+    for src, names in {"ships": {"0": "still", "1": "slow", "2": "fast"}, "aircraft": {"0": "level", "1": "other", "2": "unknown"}}.items():
+        p = os.path.join(folder, "result_%s.json" % src)
+        if not os.path.exists(p): continue
+        with open(p, encoding="utf-8") as f: d = json.load(f)
+        for i, pair in (d.get("result") or d)["growth"].items():
+            if i in names: got["%s.fit.%s.alpha" % (src, names[i])], got["%s.fit.%s.sigma" % (src, names[i])] = pair["dv"] / pair["sat"], pair["dv"] / pair["acc"]
+
+
 def main(folder, numbers, least=None):
     want = {k: v["value"] for k, v in json.load(open(numbers, encoding="utf-8"))["numbers"].items() if isinstance(v.get("value"), (int, float))}; got, wide = {}, {}; rnd = random.Random(7); bad_rows = 0
     for src in SIDES:
@@ -193,6 +222,7 @@ def main(folder, numbers, least=None):
     if u + "live" in got: got[u + "update_ratio"] = got[u + "update.core, weighted"] / got[u + "update.rectangle"]; got[u + "pages.vs_side"] = got[u + "pages.certain.core, weighted"] / got[u + "pages.certain.shortest side, weighted"]
     if os.path.exists(os.path.join(folder, "public_tree.json")):
         q = json.load(open(os.path.join(folder, "public_tree.json"))); n = {c: sum(r[c] for r in q) for c in ("public", "own", "own_best_path", "same_answers", "zones")}; got["public.plain_more"] = 100 * (n["own"] - n["public"]) / n["public"]; got["public.best_fewer"] = 100 * (n["public"] - n["own_best_path"]) / n["public"]; got["public.other_answers"] = 100 * (n["zones"] - n["same_answers"]) / n["zones"]
+    afterwards(folder, got)
     good, bad = 0, bad_rows; other = []
     if bad_rows: print("FAIL", bad_rows, "rows of the later run differ from the stored ones")
     for k, v in sorted(want.items()):

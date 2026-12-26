@@ -55,7 +55,40 @@ def derive(have, runs, code=""):
         if a and b: have["trees.c8.g15.pages.%s.vs_corner.%s" % (k, word)] = dict(a, value=100 * sign * (a["value"] / b["value"] - 1), round=".0f", unit="percent")
     a, b = (have.get("time.c8.g15.pages.certain.%s" % m) for m in ("core, weighted", "shortest side, weighted"))
     if a and b: have["time.c8.g15.pages.vs_side"] = dict(a, value=a["value"] / b["value"], round="pct0", unit="ratio")
+    later(have, runs, code)
     return have
+
+
+TREES = ("rectangle", "rectangle, best path", "shortest side", "shortest side, weighted", "core", "core, weighted", "corner points", "corner points, best path")
+
+
+def later(have, runs, code=""):
+    """Counted afterwards from the stored rows (questions of the last referee, 26 December 2026): pages that an update reads and writes, the searches that repay
+    a slower insertion, the four moments with eight days merged into one, and the fitted pairs of the largest change of the velocity per second and its time."""
+    table = lambda n: list(csv.DictReader(open(os.path.join(runs, n)))) if os.path.exists(os.path.join(runs, n)) else []
+    for n, tag, gaps in (("structures_ships.csv", "ships.main", (15, 30, 60)), ("structures_corner_ships.csv", "ships.main", (15, 30, 60)), ("structures_aircraft.csv", "aircraft.main", (15,)), ("structures_corner_aircraft.csv", "aircraft.again", (15,))):
+        T = [r for r in table(n) if r["part"] == "main"]
+        for g in gaps:
+            for m in TREES:
+                v = [float(r["reads"]) + float(r["writes"]) for r in T if float(r["gap_min"]) == g and r["method"] == m]
+                if v: have["%s.g%d.update_pages.%s" % (tag, g, m)] = dict(value=sum(v) / len(v), round=".1f", unit="pages", source="../runs/" + n, code=code)
+    for c in (1, 2, 4, 8):                                              # searches for certain answers per update that make up for our insertion, against the rectangle with the usual one
+        u, v, q, w = (have.get("trees.c%d.g15.%s" % (c, k)) for k in ("update.core, weighted", "update.rectangle", "certain.rectangle", "certain.core, weighted"))
+        if u and v and q and w: have["trees.c%d.g15.repay" % c] = dict(value=(u["value"] - v["value"]) / (q["value"] - w["value"]), round=".1f", unit="searches", source="../runs/time_corner_ships.csv", code=code)
+    x = [have["trees.c%d.g15.repay" % c] for c in (1, 2, 4, 8) if "trees.c%d.g15.repay" % c in have]
+    if len(x) == 4: have["trees.repay.least"], have["trees.repay.most"] = (f(x, key=lambda q: q["value"]) for f in (min, max))
+    T = [r for r in table("time_corner_ships.csv") if float(r["copies"]) == 8 and r["query"] == "certain" and float(r["side"]) in SIDES["ships"]]; last = max((float(r["cp"]) for r in T), default=0)
+    for name, own in (("last", lambda r: float(r["cp"]) == last), ("before", lambda r: float(r["cp"]) < last)):      # the last of the four moments, at which our tree has one level more than the corner points (levels_ships.csv), and the three before it
+        for m in ("core, weighted", "corner points, best path"):
+            v = [float(r["pages"]) / float(r["zones"]) for r in T if r["method"] == m and own(r)]
+            if v: have["trees.c8.g15.%s.pages.%s" % (name, m)] = dict(value=sum(v) / len(v), round=".1f", unit="pages", source="../runs/time_corner_ships.csv", code=code)
+    places = dict(still=(".3f", ".0f"), slow=(".2f", ".0f"), fast=(".2f", ".0f"), level=(".1f", ".0f"), other=(".1f", ".0f"), unknown=(".0f", ".1f"))      # two digits
+    for s, names in (("ships", ("still", "slow", "fast")), ("aircraft", ("level", "other", "unknown"))):      # classes in the order of streams.py; ships without a speed take the pair of the fast ones
+        p = os.path.join(runs, "result_%s.json" % s)
+        if os.path.exists(p):
+            G = json.load(open(p)); G = G.get("result", G)["growth"]
+            for i, n in enumerate(names):
+                for k, q, r, unit in (("alpha", "acc", places[n][0], "m/s2"), ("sigma", "sat", places[n][1], "s")): have["%s.fit.%s.%s" % (s, n, k)] = dict(value=G[str(i)][q], round=r, unit=unit, source="../runs/result_%s.json" % s, code=code)
 
 
 def example(path):
