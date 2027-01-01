@@ -8,7 +8,7 @@ ANA = os.environ.get("CP4_ANALYSIS", os.path.join(HERE, "..", "study", "results"
 import figstyle as fs
 import matplotlib.patches as mp
 from matplotlib.ticker import FixedLocator, FuncFormatter
-WIDE = 4.8                                                                  # inches, the text width of LNCS
+WIDE = 4.8                                                                  # inches, the text width of the page
 BLUE, AMBER, RED = fs.SLOTS[0]["color"], fs.SLOTS[1]["color"], fs.SLOTS[3]["color"]           # one meaning in all figures: certain answers, possible answers, the core
 GRAY, DARK = "#666666", "#2f2f2f"                                          # what is not ours: neutral
 

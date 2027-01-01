@@ -1,6 +1,6 @@
 # Seyir
 
-**Answers which ships, cars or planes are certainly in a zone and which ones may be there, while their last reports grow old.**
+**Answers which ships or planes are certainly in a zone and which ones may be there, while their last reports grow old.**
 
 Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation.
 
@@ -17,10 +17,10 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 
 <p align="center"><img src="results_seyir/figures/idea.png" width="820" alt="Left: the region where one ship can be grows from minute to minute. Middle: boxes that lie wholly in a zone are certain, boxes that touch it are possible. Right: one page of the index with its outer box and the core, the part that all its boxes share."></p>
 
-1. **Two lists for one zone** (`Fleet.ask`). A report carries the error of the place, the error of the speed and the largest acceleration. The list of certain objects holds whatever happened since the last report.
-2. **A bound from the inside** (the core). Trees for moving objects remember a group by the rectangle around it. That says which objects may be in a zone, but not that any of them is certainly there. The core is a second, smaller box that moves and grows with the group and stays valid until the next update. Pages without a certain answer stay closed.
+1. **Two lists for one zone** (`Fleet.ask`). A report carries the error of the place, the error of the speed and the largest acceleration. The list of certain objects holds as long as each object stays within the errors that its report states.
+2. **A bound from the inside** (the core). Trees for moving objects remember a group by the rectangle around it. That says which objects may be in a zone, but not that any of them is certainly there. The core is a second, smaller box that moves and grows with the group and stays valid until the next update. Pages that the core rules out stay closed.
 
-**Older work.** The outer rectangle over boxes that widen since the last report was published as TPRU-tree (B. Lin, H. Mokhtar, R. Pelaez-Aguilera and J. Su, 2003, [doi 10.1109/VETECF.2003.1286090](https://doi.org/10.1109/VETECF.2003.1286090)). The nearest index that we know is the TPU-tree (X.-F. Ding and others, 2008, [doi 10.3724/SP.J.1001.2008.02696](https://doi.org/10.3724/SP.J.1001.2008.02696)): it keeps a second rectangle, drawn round inner parts of the regions, and can be asked for any level of probability, which Seyir cannot. For the certain list the core closes every page that this second rectangle would close.
+**Older work.** The outer rectangle over boxes that widen since the last report was published as TPRU-tree (B. Lin, H. Mokhtar, R. Pelaez-Aguilera and J. Su, 2003, [doi 10.1109/VETECF.2003.1286090](https://doi.org/10.1109/VETECF.2003.1286090)). The nearest index that we know is the TPU-tree (X.-F. Ding and others, 2008, [doi 10.3724/SP.J.1001.2008.02696](https://doi.org/10.3724/SP.J.1001.2008.02696)): it keeps a second rectangle, drawn round inner parts of the regions, and can be asked for any level of probability, which Seyir cannot. For the certain list, the core of the same group of boxes closes every page that this second rectangle would close; we did not run the TPU-tree.
 
 ## Installation and quick start
 
@@ -101,7 +101,7 @@ scan                      16.0 pages for the certain list,  16.0 for the possibl
 
 ## What we measured
 
-Ships in United States waters outside Alaska on eight days of 2024, thinned to one report every 1 to 60 minutes, and aircraft on four days, thinned to one report every 5 or 15 minutes (the table shows the longer gaps). Aircraft never ran with more than 15 minutes between two reports, so nothing here says what happens then. The places in between are the truth. All methods run in one program, and each is tuned on another day. Pages of 4,096 bytes that a zone opens for its certain objects:
+Ships in United States waters outside Alaska, three hours on each of eight days of 2024, thinned to one report every 1 to 60 minutes, and aircraft, two hours on each of four days, thinned to one report every 5 or 15 minutes (the table shows the longer gaps). Aircraft never ran with more than 15 minutes between two reports, so nothing here says what happens then. The places in between are the truth. All methods run in one program, and each is tuned on another day. Pages of 4,096 bytes that a zone opens for its certain objects:
 
 | tree | ships, 15 min | ships, 30 min | ships, 60 min | aircraft, 15 min |
 |---|---|---|---|---|
@@ -111,18 +111,18 @@ Ships in United States waters outside Alaska on eight days of 2024, thinned to o
 | **core, weighted (ours)** | 3.6 | 3.8 | 3.6 | 4.1 |
 | core in a TPR-tree over corner points | 3.9 | 3.8 | 3.5 | 3.4 (ours 4.2 on the same draw) |
 
-* **Against the best tree without cores,** each tuned like ours, our tree opens 71 percent of the pages for ships at 15 minutes (95 percent interval 69 to 74), 61 at 60 minutes (59 to 64) and 50 for aircraft (47 to 53).
+* **Against the best tree without cores,** each tuned like ours, our tree opens 71 percent of the pages for ships at 15 minutes (95 percent interval 69 to 74), 61 at 60 minutes (59 to 64) and 50 for aircraft at 15 minutes (47 to 53).
 * **The core is what we add; two ways of grouping reach its gain.** With cores and the usual insertion a tree opens 0.94, 0.96 and 1.17 times the pages of the best tree without cores for ships at 15, 30 and 60 minutes. Our insertion weighs both lists, and it also makes the possible list a little cheaper for ships. The tree over corner points gains about the same for the certain ships and more for aircraft.
 * **The list of possible objects** costs 0.95 to 1.11 times the pages of the enclosing rectangle.
 * **Right or wrong.** At most 0.015 percent of the certain answers were wrong, and at most 0.009 percent of the objects in a zone were missing from the longer list.
 
-Before the runs we had written down seven expectations with their limits ([plan](study/plan/PLAN.md)). Two limits were missed, both by a little. For aircraft the list of possible objects costs 1.11 times the pages of the enclosing rectangle, and we had allowed 1.10. A server that simply extrapolates the last report errs for 4.6 percent of the ships (zones of 5 kilometres, a report every 30 minutes), and we had expected at least 5. [`expected.csv`](results_seyir/tables/expected.csv) has rows of its own for each fleet, so the miss for aircraft stands there twice.
+Before the runs we had written down seven expectations with their limits ([plan](study/plan/PLAN.md)). Two limits were missed, both by a little. For aircraft the list of possible objects costs 1.11 times the pages of the enclosing rectangle, and we had allowed 1.10. A server that simply extrapolates the last report errs for 4.6 percent of the ships inside the zone (zones of 5 kilometres, a report every 30 minutes), and we had expected at least 5. [`expected.csv`](results_seyir/tables/expected.csv) has rows of its own for each fleet, so the miss for aircraft stands there twice.
 
 All tables with intervals: [`results_seyir/tables/tables.md`](results_seyir/tables/tables.md).
 
 ## Where it does not help
 
-* **Objects that report often or lie far apart.** Their boxes are small compared with the region of a page, and the core saves hardly anything: 3 percent of the pages with one report every five minutes, and with one per minute nothing that we could show. The possible list costs up to 7 percent more pages there. Enclosing rectangles are then the simpler choice.
+* **Objects that report often or lie far apart.** Their boxes are small compared with the region of a page, and the core saves hardly anything: 3 percent of the pages for ships with one report every five minutes, and with one per minute nothing that we could show. The possible list costs up to 7 percent more pages there. Enclosing rectangles are then the simpler choice.
 * **Only the possible objects are asked for.** The enclosing rectangle alone answers that question.
 * **Both lists at once.** A search for the possible objects finds the certain ones as well, so the core saves pages only if the certain list is asked for alone (`Fleet.certain`).
 * **Aircraft.** Take `method="corner points, best path"`: with one report every 15 minutes our tree opens 22 percent more pages for the certain list and 16 percent more for the possible one.
