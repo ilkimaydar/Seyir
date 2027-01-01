@@ -48,7 +48,8 @@
   "arxiv": "",
   "doi_preprint": "",
   "doi_software": "",
-  "space": "https://huggingface.co/spaces/ilkimaydar/Seyir-demo"
+  "space": "https://huggingface.co/spaces/ilkimaydar/Seyir-demo",
+  "website": "https://ilkimaydar.github.io/Seyir/"
  },
  "tested": {
   "3.10": [
