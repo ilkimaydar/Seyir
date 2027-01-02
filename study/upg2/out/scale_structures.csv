@@ -1,0 +1,51 @@
+size,cp,method,objects,pages,leaves,height,leaf_cap,cap1
+four days,1,rectangle,47116,694,682,3,100,84
+four days,1,"shortest side, weighted",47116,731,715,3,100,72
+four days,1,core,47116,706,685,3,100,50
+four days,1,"core, weighted",47116,698,677,3,100,50
+four days,1,"corner points, best path",47116,703,683,3,100,50
+four days,2,rectangle,47258,715,701,3,100,84
+four days,2,"shortest side, weighted",47258,722,707,3,100,72
+four days,2,core,47258,720,698,3,100,50
+four days,2,"core, weighted",47258,703,683,3,100,50
+four days,2,"corner points, best path",47258,717,697,3,100,50
+four days,3,rectangle,47256,709,695,3,100,84
+four days,3,"shortest side, weighted",47256,722,707,3,100,72
+four days,3,core,47256,715,692,3,100,50
+four days,3,"core, weighted",47256,706,687,3,100,50
+four days,3,"corner points, best path",47256,718,697,3,100,50
+four days,4,rectangle,47168,711,696,3,100,84
+four days,4,"shortest side, weighted",47168,728,712,3,100,72
+four days,4,core,47168,709,688,3,100,50
+four days,4,"core, weighted",47168,701,681,3,100,50
+four days,4,"corner points, best path",47168,708,688,3,100,50
+copies 5,1,rectangle,235801,3519,3455,3,100,84
+copies 5,1,"shortest side, weighted",235801,3618,3547,3,100,72
+copies 5,1,core,235801,3545,3439,4,100,50
+copies 5,1,"core, weighted",235801,3534,3432,4,100,50
+copies 5,1,"corner points, best path",235801,3629,3528,4,100,50
+copies 5,2,rectangle,236411,3541,3478,3,100,84
+copies 5,2,"shortest side, weighted",236411,3629,3557,3,100,72
+copies 5,2,core,236411,3573,3467,4,100,50
+copies 5,2,"core, weighted",236411,3580,3476,4,100,50
+copies 5,2,"corner points, best path",236411,3653,3546,4,100,50
+copies 5,3,rectangle,236521,3511,3449,3,100,84
+copies 5,3,"shortest side, weighted",236521,3638,3562,4,100,72
+copies 5,3,core,236521,3574,3469,4,100,50
+copies 5,3,"core, weighted",236521,3583,3477,4,100,50
+copies 5,3,"corner points, best path",236521,3602,3501,4,100,50
+copies 5,4,rectangle,236078,3518,3454,3,100,84
+copies 5,4,"shortest side, weighted",236078,3612,3541,3,100,72
+copies 5,4,core,236078,3560,3453,4,100,50
+copies 5,4,"core, weighted",236078,3563,3459,4,100,50
+copies 5,4,"corner points, best path",236078,3601,3500,4,100,50
+copies 22,1,rectangle,1036849,15318,15050,4,100,84
+copies 22,1,"shortest side, weighted",1036849,15831,15519,4,100,72
+copies 22,1,core,1036849,15503,15059,4,100,50
+copies 22,1,"core, weighted",1036849,15588,15144,4,100,50
+copies 22,1,"corner points, best path",1036849,16090,15629,4,100,50
+copies 22,2,rectangle,1039697,15396,15128,4,100,84
+copies 22,2,"shortest side, weighted",1039697,15901,15590,4,100,72
+copies 22,2,core,1039697,15539,15092,4,100,50
+copies 22,2,"core, weighted",1039697,15706,15269,4,100,50
+copies 22,2,"corner points, best path",1039697,16104,15651,4,100,50

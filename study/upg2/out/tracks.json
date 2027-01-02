@@ -1,0 +1,78 @@
+[
+ {
+  "day": "2024-04-10",
+  "seconds": 56.2,
+  "objects": 29974,
+  "reports": 5366172,
+  "keys": 29552,
+  "keys_left_out": 13,
+  "jumps": 536,
+  "traces": 54771,
+  "errors": {},
+  "same_as_stored": {
+   "objects": true,
+   "reports": true,
+   "keys": true,
+   "keys_left_out": true,
+   "jumps": true,
+   "traces": true
+  }
+ },
+ {
+  "day": "2024-10-10",
+  "seconds": 67.4,
+  "objects": 34982,
+  "reports": 6445904,
+  "keys": 34554,
+  "keys_left_out": 7,
+  "jumps": 536,
+  "traces": 65217,
+  "errors": {},
+  "same_as_stored": {
+   "objects": true,
+   "reports": true,
+   "keys": true,
+   "keys_left_out": true,
+   "jumps": true,
+   "traces": true
+  }
+ },
+ {
+  "day": "2024-01-10",
+  "seconds": 44.0,
+  "objects": 23967,
+  "reports": 4204924,
+  "keys": 23810,
+  "keys_left_out": 1,
+  "jumps": 169,
+  "traces": 44306,
+  "errors": {},
+  "same_as_stored": {
+   "objects": true,
+   "reports": true,
+   "keys": true,
+   "keys_left_out": true,
+   "jumps": true,
+   "traces": true
+  }
+ },
+ {
+  "day": "2024-07-10",
+  "seconds": 68.6,
+  "objects": 34905,
+  "reports": 6428806,
+  "keys": 34546,
+  "keys_left_out": 20,
+  "jumps": 634,
+  "traces": 62001,
+  "errors": {},
+  "same_as_stored": {
+   "objects": true,
+   "reports": true,
+   "keys": true,
+   "keys_left_out": true,
+   "jumps": true,
+   "traces": true
+  }
+ }
+]

@@ -1,0 +1,701 @@
+size,copies,cp,live,side,query,method,zones,answers,pages,miss_0,miss_50,miss_500
+one day,1,1,8776,20000.0,certain,rectangle,100,4,1879,1779,926,128
+one day,1,1,8776,20000.0,certain,"shortest side, weighted",100,4,700,600,42,42
+one day,1,1,8776,20000.0,certain,core,100,4,682,582,159,99
+one day,1,1,8776,20000.0,certain,"core, weighted",100,4,281,181,55,55
+one day,1,1,8776,20000.0,certain,"corner points, best path",100,4,313,213,51,51
+one day,1,1,8776,20000.0,possible,rectangle,100,27457,1879,1779,926,128
+one day,1,1,8776,20000.0,possible,"shortest side, weighted",100,27457,2094,1994,1146,138
+one day,1,1,8776,20000.0,possible,core,100,27457,2010,1910,921,130
+one day,1,1,8776,20000.0,possible,"core, weighted",100,27457,1919,1819,951,119
+one day,1,1,8776,20000.0,possible,"corner points, best path",100,27457,1923,1823,929,128
+one day,1,1,8776,50000.0,certain,rectangle,100,33,1730,1630,947,133
+one day,1,1,8776,50000.0,certain,"shortest side, weighted",100,33,711,611,51,51
+one day,1,1,8776,50000.0,certain,core,100,33,674,574,186,107
+one day,1,1,8776,50000.0,certain,"core, weighted",100,33,302,202,68,66
+one day,1,1,8776,50000.0,certain,"corner points, best path",100,33,312,212,55,55
+one day,1,1,8776,50000.0,possible,rectangle,100,26780,1730,1630,947,133
+one day,1,1,8776,50000.0,possible,"shortest side, weighted",100,26780,1883,1783,1167,143
+one day,1,1,8776,50000.0,possible,core,100,26780,1841,1741,1012,134
+one day,1,1,8776,50000.0,possible,"core, weighted",100,26780,1737,1637,997,123
+one day,1,1,8776,50000.0,possible,"corner points, best path",100,26780,1793,1693,987,132
+one day,1,1,8776,100000.0,certain,rectangle,100,123,1847,1747,987,133
+one day,1,1,8776,100000.0,certain,"shortest side, weighted",100,123,795,695,76,60
+one day,1,1,8776,100000.0,certain,core,100,123,744,644,197,106
+one day,1,1,8776,100000.0,certain,"core, weighted",100,123,335,235,79,72
+one day,1,1,8776,100000.0,certain,"corner points, best path",100,123,347,247,63,62
+one day,1,1,8776,100000.0,possible,rectangle,100,30845,1847,1747,987,133
+one day,1,1,8776,100000.0,possible,"shortest side, weighted",100,30845,2012,1912,1231,141
+one day,1,1,8776,100000.0,possible,core,100,30845,1918,1818,984,133
+one day,1,1,8776,100000.0,possible,"core, weighted",100,30845,1807,1707,979,122
+one day,1,1,8776,100000.0,possible,"corner points, best path",100,30845,1897,1797,1021,131
+one day,1,1,8776,200000.0,certain,rectangle,100,503,1925,1825,938,133
+one day,1,1,8776,200000.0,certain,"shortest side, weighted",100,503,1166,1066,367,96
+one day,1,1,8776,200000.0,certain,core,100,503,804,704,269,120
+one day,1,1,8776,200000.0,certain,"core, weighted",100,503,381,281,99,81
+one day,1,1,8776,200000.0,certain,"corner points, best path",100,503,410,310,90,79
+one day,1,1,8776,200000.0,possible,rectangle,100,34700,1925,1825,938,133
+one day,1,1,8776,200000.0,possible,"shortest side, weighted",100,34700,2116,2016,1209,140
+one day,1,1,8776,200000.0,possible,core,100,34700,2054,1954,1062,133
+one day,1,1,8776,200000.0,possible,"core, weighted",100,34700,1917,1817,928,123
+one day,1,1,8776,200000.0,possible,"corner points, best path",100,34700,1952,1852,938,132
+one day,1,1,8776,500000.0,certain,rectangle,100,3708,2469,2369,1513,131
+one day,1,1,8776,500000.0,certain,"shortest side, weighted",100,3708,2090,1990,1294,136
+one day,1,1,8776,500000.0,certain,core,100,3708,1254,1154,577,129
+one day,1,1,8776,500000.0,certain,"core, weighted",100,3708,674,574,294,114
+one day,1,1,8776,500000.0,certain,"corner points, best path",100,3708,653,553,217,107
+one day,1,1,8776,500000.0,possible,rectangle,100,57451,2469,2369,1513,131
+one day,1,1,8776,500000.0,possible,"shortest side, weighted",100,57451,2765,2665,1861,139
+one day,1,1,8776,500000.0,possible,core,100,57451,2581,2481,1584,132
+one day,1,1,8776,500000.0,possible,"core, weighted",100,57451,2456,2356,1502,121
+one day,1,1,8776,500000.0,possible,"corner points, best path",100,57451,2539,2439,1520,130
+one day,1,2,8837,20000.0,certain,rectangle,100,4,1769,1669,783,133
+one day,1,2,8837,20000.0,certain,"shortest side, weighted",100,4,587,487,41,41
+one day,1,2,8837,20000.0,certain,core,100,4,715,615,211,108
+one day,1,2,8837,20000.0,certain,"core, weighted",100,4,282,182,53,53
+one day,1,2,8837,20000.0,certain,"corner points, best path",100,4,302,202,48,48
+one day,1,2,8837,20000.0,possible,rectangle,100,24596,1769,1669,783,133
+one day,1,2,8837,20000.0,possible,"shortest side, weighted",100,24596,1933,1833,965,131
+one day,1,2,8837,20000.0,possible,core,100,24596,1968,1868,958,135
+one day,1,2,8837,20000.0,possible,"core, weighted",100,24596,1835,1735,863,124
+one day,1,2,8837,20000.0,possible,"corner points, best path",100,24596,1765,1665,756,131
+one day,1,2,8837,50000.0,certain,rectangle,100,18,1923,1823,899,129
+one day,1,2,8837,50000.0,certain,"shortest side, weighted",100,18,662,562,44,44
+one day,1,2,8837,50000.0,certain,core,100,18,789,689,265,109
+one day,1,2,8837,50000.0,certain,"core, weighted",100,18,294,194,55,54
+one day,1,2,8837,50000.0,certain,"corner points, best path",100,18,311,211,52,52
+one day,1,2,8837,50000.0,possible,rectangle,100,29120,1923,1823,899,129
+one day,1,2,8837,50000.0,possible,"shortest side, weighted",100,29120,2119,2019,1117,128
+one day,1,2,8837,50000.0,possible,core,100,29120,2160,2060,1126,130
+one day,1,2,8837,50000.0,possible,"core, weighted",100,29120,1987,1887,994,122
+one day,1,2,8837,50000.0,possible,"corner points, best path",100,29120,1896,1796,871,129
+one day,1,2,8837,100000.0,certain,rectangle,100,71,1807,1707,1029,133
+one day,1,2,8837,100000.0,certain,"shortest side, weighted",100,71,775,675,61,56
+one day,1,2,8837,100000.0,certain,core,100,71,797,697,274,111
+one day,1,2,8837,100000.0,certain,"core, weighted",100,71,327,227,84,77
+one day,1,2,8837,100000.0,certain,"corner points, best path",100,71,336,236,64,61
+one day,1,2,8837,100000.0,possible,rectangle,100,29255,1807,1707,1029,133
+one day,1,2,8837,100000.0,possible,"shortest side, weighted",100,29255,1936,1836,1139,130
+one day,1,2,8837,100000.0,possible,core,100,29255,1966,1866,1159,132
+one day,1,2,8837,100000.0,possible,"core, weighted",100,29255,1855,1755,1081,122
+one day,1,2,8837,100000.0,possible,"corner points, best path",100,29255,1838,1738,1033,130
+one day,1,2,8837,200000.0,certain,rectangle,100,408,2016,1916,1060,133
+one day,1,2,8837,200000.0,certain,"shortest side, weighted",100,408,1109,1009,323,88
+one day,1,2,8837,200000.0,certain,core,100,408,926,826,388,121
+one day,1,2,8837,200000.0,certain,"core, weighted",100,408,377,277,98,81
+one day,1,2,8837,200000.0,certain,"corner points, best path",100,408,383,283,87,75
+one day,1,2,8837,200000.0,possible,rectangle,100,33032,2016,1916,1060,133
+one day,1,2,8837,200000.0,possible,"shortest side, weighted",100,33032,2138,2038,1212,132
+one day,1,2,8837,200000.0,possible,core,100,33032,2221,2121,1239,135
+one day,1,2,8837,200000.0,possible,"core, weighted",100,33032,2038,1938,1136,125
+one day,1,2,8837,200000.0,possible,"corner points, best path",100,33032,1994,1894,1014,133
+one day,1,2,8837,500000.0,certain,rectangle,100,4111,2324,2224,1480,135
+one day,1,2,8837,500000.0,certain,"shortest side, weighted",100,4111,1883,1783,1033,125
+one day,1,2,8837,500000.0,certain,core,100,4111,1289,1189,637,129
+one day,1,2,8837,500000.0,certain,"core, weighted",100,4111,637,537,260,116
+one day,1,2,8837,500000.0,certain,"corner points, best path",100,4111,640,540,221,104
+one day,1,2,8837,500000.0,possible,rectangle,100,53659,2324,2224,1480,135
+one day,1,2,8837,500000.0,possible,"shortest side, weighted",100,53659,2503,2403,1680,132
+one day,1,2,8837,500000.0,possible,core,100,53659,2513,2413,1633,136
+one day,1,2,8837,500000.0,possible,"core, weighted",100,53659,2340,2240,1476,125
+one day,1,2,8837,500000.0,possible,"corner points, best path",100,53659,2347,2247,1410,133
+one day,1,3,8867,20000.0,certain,rectangle,100,5,1642,1542,773,129
+one day,1,3,8867,20000.0,certain,"shortest side, weighted",100,5,622,522,39,39
+one day,1,3,8867,20000.0,certain,core,100,5,688,588,197,106
+one day,1,3,8867,20000.0,certain,"core, weighted",100,5,286,186,53,53
+one day,1,3,8867,20000.0,certain,"corner points, best path",100,5,323,223,49,49
+one day,1,3,8867,20000.0,possible,rectangle,100,24828,1642,1542,773,129
+one day,1,3,8867,20000.0,possible,"shortest side, weighted",100,24828,1905,1805,997,138
+one day,1,3,8867,20000.0,possible,core,100,24828,1904,1804,945,137
+one day,1,3,8867,20000.0,possible,"core, weighted",100,24828,1810,1710,967,127
+one day,1,3,8867,20000.0,possible,"corner points, best path",100,24828,1586,1486,709,121
+one day,1,3,8867,50000.0,certain,rectangle,100,14,1868,1768,862,131
+one day,1,3,8867,50000.0,certain,"shortest side, weighted",100,14,804,704,57,55
+one day,1,3,8867,50000.0,certain,core,100,14,764,664,202,107
+one day,1,3,8867,50000.0,certain,"core, weighted",100,14,327,227,66,63
+one day,1,3,8867,50000.0,certain,"corner points, best path",100,14,340,240,54,54
+one day,1,3,8867,50000.0,possible,rectangle,100,29008,1868,1768,862,131
+one day,1,3,8867,50000.0,possible,"shortest side, weighted",100,29008,2213,2113,1185,141
+one day,1,3,8867,50000.0,possible,core,100,29008,2150,2050,1100,140
+one day,1,3,8867,50000.0,possible,"core, weighted",100,29008,2132,2032,1122,129
+one day,1,3,8867,50000.0,possible,"corner points, best path",100,29008,1733,1633,684,122
+one day,1,3,8867,100000.0,certain,rectangle,100,99,1866,1766,946,129
+one day,1,3,8867,100000.0,certain,"shortest side, weighted",100,99,873,773,120,64
+one day,1,3,8867,100000.0,certain,core,100,99,806,706,260,117
+one day,1,3,8867,100000.0,certain,"core, weighted",100,99,346,246,85,79
+one day,1,3,8867,100000.0,certain,"corner points, best path",100,99,348,248,65,64
+one day,1,3,8867,100000.0,possible,rectangle,100,30583,1866,1766,946,129
+one day,1,3,8867,100000.0,possible,"shortest side, weighted",100,30583,2140,2040,1201,139
+one day,1,3,8867,100000.0,possible,core,100,30583,2150,2050,1129,139
+one day,1,3,8867,100000.0,possible,"core, weighted",100,30583,2069,1969,1169,128
+one day,1,3,8867,100000.0,possible,"corner points, best path",100,30583,1713,1613,791,120
+one day,1,3,8867,200000.0,certain,rectangle,100,488,1985,1885,1050,132
+one day,1,3,8867,200000.0,certain,"shortest side, weighted",100,488,1201,1101,428,97
+one day,1,3,8867,200000.0,certain,core,100,488,931,831,347,125
+one day,1,3,8867,200000.0,certain,"core, weighted",100,488,410,310,124,100
+one day,1,3,8867,200000.0,certain,"corner points, best path",100,488,415,315,86,75
+one day,1,3,8867,200000.0,possible,rectangle,100,37556,1985,1885,1050,132
+one day,1,3,8867,200000.0,possible,"shortest side, weighted",100,37556,2299,2199,1392,141
+one day,1,3,8867,200000.0,possible,core,100,37556,2297,2197,1311,142
+one day,1,3,8867,200000.0,possible,"core, weighted",100,37556,2209,2109,1326,130
+one day,1,3,8867,200000.0,possible,"corner points, best path",100,37556,1886,1786,901,123
+one day,1,3,8867,500000.0,certain,rectangle,100,4470,2424,2324,1279,131
+one day,1,3,8867,500000.0,certain,"shortest side, weighted",100,4470,2112,2012,1074,129
+one day,1,3,8867,500000.0,certain,core,100,4470,1337,1237,592,136
+one day,1,3,8867,500000.0,certain,"core, weighted",100,4470,705,605,325,124
+one day,1,3,8867,500000.0,certain,"corner points, best path",100,4470,651,551,205,102
+one day,1,3,8867,500000.0,possible,rectangle,100,57737,2424,2324,1279,131
+one day,1,3,8867,500000.0,possible,"shortest side, weighted",100,57737,2810,2710,1673,140
+one day,1,3,8867,500000.0,possible,core,100,57737,2759,2659,1568,141
+one day,1,3,8867,500000.0,possible,"core, weighted",100,57737,2668,2568,1534,129
+one day,1,3,8867,500000.0,possible,"corner points, best path",100,57737,2289,2189,1181,123
+one day,1,4,8840,20000.0,certain,rectangle,100,4,1634,1534,701,130
+one day,1,4,8840,20000.0,certain,"shortest side, weighted",100,4,684,584,46,46
+one day,1,4,8840,20000.0,certain,core,100,4,731,631,215,110
+one day,1,4,8840,20000.0,certain,"core, weighted",100,4,297,197,55,55
+one day,1,4,8840,20000.0,certain,"corner points, best path",100,4,321,221,54,54
+one day,1,4,8840,20000.0,possible,rectangle,100,21149,1634,1534,701,130
+one day,1,4,8840,20000.0,possible,"shortest side, weighted",100,21149,1863,1763,800,132
+one day,1,4,8840,20000.0,possible,core,100,21149,1764,1664,789,132
+one day,1,4,8840,20000.0,possible,"core, weighted",100,21149,1728,1628,804,123
+one day,1,4,8840,20000.0,possible,"corner points, best path",100,21149,1657,1557,712,133
+one day,1,4,8840,50000.0,certain,rectangle,100,22,1748,1648,879,131
+one day,1,4,8840,50000.0,certain,"shortest side, weighted",100,22,675,575,48,48
+one day,1,4,8840,50000.0,certain,core,100,22,756,656,235,112
+one day,1,4,8840,50000.0,certain,"core, weighted",100,22,326,226,75,68
+one day,1,4,8840,50000.0,certain,"corner points, best path",100,22,331,231,51,51
+one day,1,4,8840,50000.0,possible,rectangle,100,25793,1748,1648,879,131
+one day,1,4,8840,50000.0,possible,"shortest side, weighted",100,25793,1950,1850,994,134
+one day,1,4,8840,50000.0,possible,core,100,25793,1870,1770,935,132
+one day,1,4,8840,50000.0,possible,"core, weighted",100,25793,1832,1732,962,123
+one day,1,4,8840,50000.0,possible,"corner points, best path",100,25793,1773,1673,882,135
+one day,1,4,8840,100000.0,certain,rectangle,100,84,1821,1721,806,133
+one day,1,4,8840,100000.0,certain,"shortest side, weighted",100,84,764,664,71,59
+one day,1,4,8840,100000.0,certain,core,100,84,819,719,259,113
+one day,1,4,8840,100000.0,certain,"core, weighted",100,84,358,258,86,78
+one day,1,4,8840,100000.0,certain,"corner points, best path",100,84,357,257,61,60
+one day,1,4,8840,100000.0,possible,rectangle,100,27292,1821,1721,806,133
+one day,1,4,8840,100000.0,possible,"shortest side, weighted",100,27292,2018,1918,933,135
+one day,1,4,8840,100000.0,possible,core,100,27292,1954,1854,913,135
+one day,1,4,8840,100000.0,possible,"core, weighted",100,27292,1891,1791,916,124
+one day,1,4,8840,100000.0,possible,"corner points, best path",100,27292,1843,1743,873,137
+one day,1,4,8840,200000.0,certain,rectangle,100,500,2086,1986,955,128
+one day,1,4,8840,200000.0,certain,"shortest side, weighted",100,500,1257,1157,393,95
+one day,1,4,8840,200000.0,certain,core,100,500,940,840,321,122
+one day,1,4,8840,200000.0,certain,"core, weighted",100,500,419,319,113,87
+one day,1,4,8840,200000.0,certain,"corner points, best path",100,500,431,331,89,70
+one day,1,4,8840,200000.0,possible,rectangle,100,36159,2086,1986,955,128
+one day,1,4,8840,200000.0,possible,"shortest side, weighted",100,36159,2350,2250,1175,131
+one day,1,4,8840,200000.0,possible,core,100,36159,2249,2149,1125,130
+one day,1,4,8840,200000.0,possible,"core, weighted",100,36159,2191,2091,1076,121
+one day,1,4,8840,200000.0,possible,"corner points, best path",100,36159,2114,2014,946,132
+one day,1,4,8840,500000.0,certain,rectangle,100,4312,2273,2173,1272,132
+one day,1,4,8840,500000.0,certain,"shortest side, weighted",100,4312,1881,1781,967,125
+one day,1,4,8840,500000.0,certain,core,100,4312,1275,1175,556,132
+one day,1,4,8840,500000.0,certain,"core, weighted",100,4312,675,575,253,111
+one day,1,4,8840,500000.0,certain,"corner points, best path",100,4312,647,547,220,113
+one day,1,4,8840,500000.0,possible,rectangle,100,52398,2273,2173,1272,132
+one day,1,4,8840,500000.0,possible,"shortest side, weighted",100,52398,2545,2445,1490,134
+one day,1,4,8840,500000.0,possible,core,100,52398,2415,2315,1418,133
+one day,1,4,8840,500000.0,possible,"core, weighted",100,52398,2357,2257,1331,123
+one day,1,4,8840,500000.0,possible,"corner points, best path",100,52398,2332,2232,1294,136
+four days,1,1,47116,20000.0,certain,rectangle,100,18,5669,5569,5339,905
+four days,1,1,47116,20000.0,certain,"shortest side, weighted",100,18,957,857,371,136
+four days,1,1,47116,20000.0,certain,core,100,18,1253,1153,741,332
+four days,1,1,47116,20000.0,certain,"core, weighted",100,18,543,443,228,162
+four days,1,1,47116,20000.0,certain,"corner points, best path",100,18,307,207,100,91
+four days,1,1,47116,20000.0,possible,rectangle,100,119201,5669,5569,5339,905
+four days,1,1,47116,20000.0,possible,"shortest side, weighted",100,119201,6669,6569,6420,1293
+four days,1,1,47116,20000.0,possible,core,100,119201,6032,5932,5781,997
+four days,1,1,47116,20000.0,possible,"core, weighted",100,119201,6334,6234,6125,1120
+four days,1,1,47116,20000.0,possible,"corner points, best path",100,119201,5245,5145,4910,879
+four days,1,1,47116,50000.0,certain,rectangle,100,69,6251,6151,6061,1126
+four days,1,1,47116,50000.0,certain,"shortest side, weighted",100,69,1188,1088,579,172
+four days,1,1,47116,50000.0,certain,core,100,69,1394,1294,918,367
+four days,1,1,47116,50000.0,certain,"core, weighted",100,69,575,475,275,179
+four days,1,1,47116,50000.0,certain,"corner points, best path",100,69,323,223,114,98
+four days,1,1,47116,50000.0,possible,rectangle,100,132793,6251,6151,6061,1126
+four days,1,1,47116,50000.0,possible,"shortest side, weighted",100,132793,7127,7027,6970,1658
+four days,1,1,47116,50000.0,possible,core,100,132793,6531,6431,6367,1273
+four days,1,1,47116,50000.0,possible,"core, weighted",100,132793,6826,6726,6683,1424
+four days,1,1,47116,50000.0,possible,"corner points, best path",100,132793,5633,5533,5372,1005
+four days,1,1,47116,100000.0,certain,rectangle,100,318,6382,6282,6150,1073
+four days,1,1,47116,100000.0,certain,"shortest side, weighted",100,318,1590,1490,916,227
+four days,1,1,47116,100000.0,certain,core,100,318,1519,1419,983,400
+four days,1,1,47116,100000.0,certain,"core, weighted",100,318,668,568,356,237
+four days,1,1,47116,100000.0,certain,"corner points, best path",100,318,415,315,190,142
+four days,1,1,47116,100000.0,possible,rectangle,100,140667,6382,6282,6150,1073
+four days,1,1,47116,100000.0,possible,"shortest side, weighted",100,140667,7324,7224,7102,1500
+four days,1,1,47116,100000.0,possible,core,100,140667,6694,6594,6422,1235
+four days,1,1,47116,100000.0,possible,"core, weighted",100,140667,7005,6905,6826,1330
+four days,1,1,47116,100000.0,possible,"corner points, best path",100,140667,5847,5747,5569,1037
+four days,1,1,47116,200000.0,certain,rectangle,100,2265,6934,6834,6661,1155
+four days,1,1,47116,200000.0,certain,"shortest side, weighted",100,2265,2596,2496,1956,348
+four days,1,1,47116,200000.0,certain,core,100,2265,1975,1875,1473,472
+four days,1,1,47116,200000.0,certain,"core, weighted",100,2265,992,892,667,362
+four days,1,1,47116,200000.0,certain,"corner points, best path",100,2265,564,464,293,200
+four days,1,1,47116,200000.0,possible,rectangle,100,171460,6934,6834,6661,1155
+four days,1,1,47116,200000.0,possible,"shortest side, weighted",100,171460,7925,7825,7726,1534
+four days,1,1,47116,200000.0,possible,core,100,171460,7269,7169,7030,1213
+four days,1,1,47116,200000.0,possible,"core, weighted",100,171460,7623,7523,7455,1342
+four days,1,1,47116,200000.0,possible,"corner points, best path",100,171460,6393,6293,6112,1126
+four days,1,1,47116,500000.0,certain,rectangle,100,16285,8091,7991,7893,1555
+four days,1,1,47116,500000.0,certain,"shortest side, weighted",100,16285,5168,5068,4902,967
+four days,1,1,47116,500000.0,certain,core,100,16285,2987,2887,2615,676
+four days,1,1,47116,500000.0,certain,"core, weighted",100,16285,1957,1857,1658,560
+four days,1,1,47116,500000.0,certain,"corner points, best path",100,16285,1257,1157,992,398
+four days,1,1,47116,500000.0,possible,rectangle,100,246414,8091,7991,7893,1555
+four days,1,1,47116,500000.0,possible,"shortest side, weighted",100,246414,9350,9250,9193,2180
+four days,1,1,47116,500000.0,possible,core,100,246414,8508,8408,8370,1703
+four days,1,1,47116,500000.0,possible,"core, weighted",100,246414,8762,8662,8630,1699
+four days,1,1,47116,500000.0,possible,"corner points, best path",100,246414,7621,7521,7410,1573
+four days,1,2,47258,20000.0,certain,rectangle,100,14,6248,6148,5963,896
+four days,1,2,47258,20000.0,certain,"shortest side, weighted",100,14,1322,1222,493,144
+four days,1,2,47258,20000.0,certain,core,100,14,1432,1332,874,354
+four days,1,2,47258,20000.0,certain,"core, weighted",100,14,556,456,198,148
+four days,1,2,47258,20000.0,certain,"corner points, best path",100,14,315,215,114,98
+four days,1,2,47258,20000.0,possible,rectangle,100,131387,6248,6148,5963,896
+four days,1,2,47258,20000.0,possible,"shortest side, weighted",100,131387,7417,7317,7241,1335
+four days,1,2,47258,20000.0,possible,core,100,131387,6703,6603,6464,1023
+four days,1,2,47258,20000.0,possible,"core, weighted",100,131387,7311,7211,7145,1175
+four days,1,2,47258,20000.0,possible,"corner points, best path",100,131387,5610,5510,5295,875
+four days,1,2,47258,50000.0,certain,rectangle,100,99,5973,5873,5711,1027
+four days,1,2,47258,50000.0,certain,"shortest side, weighted",100,99,1506,1406,730,181
+four days,1,2,47258,50000.0,certain,core,100,99,1464,1364,983,358
+four days,1,2,47258,50000.0,certain,"core, weighted",100,99,582,482,264,179
+four days,1,2,47258,50000.0,certain,"corner points, best path",100,99,347,247,136,113
+four days,1,2,47258,50000.0,possible,rectangle,100,132328,5973,5873,5711,1027
+four days,1,2,47258,50000.0,possible,"shortest side, weighted",100,132328,7049,6949,6874,1427
+four days,1,2,47258,50000.0,possible,core,100,132328,6547,6447,6324,1284
+four days,1,2,47258,50000.0,possible,"core, weighted",100,132328,7083,6983,6951,1354
+four days,1,2,47258,50000.0,possible,"corner points, best path",100,132328,5526,5426,5251,1029
+four days,1,2,47258,100000.0,certain,rectangle,100,459,6444,6344,6231,1049
+four days,1,2,47258,100000.0,certain,"shortest side, weighted",100,459,1887,1787,1005,232
+four days,1,2,47258,100000.0,certain,core,100,459,1621,1521,1061,372
+four days,1,2,47258,100000.0,certain,"core, weighted",100,459,645,545,324,207
+four days,1,2,47258,100000.0,certain,"corner points, best path",100,459,396,296,179,132
+four days,1,2,47258,100000.0,possible,rectangle,100,146772,6444,6344,6231,1049
+four days,1,2,47258,100000.0,possible,"shortest side, weighted",100,146772,7698,7598,7531,1375
+four days,1,2,47258,100000.0,possible,core,100,146772,7080,6980,6901,1191
+four days,1,2,47258,100000.0,possible,"core, weighted",100,146772,7617,7517,7453,1307
+four days,1,2,47258,100000.0,possible,"corner points, best path",100,146772,5981,5881,5704,1084
+four days,1,2,47258,200000.0,certain,rectangle,100,2218,6425,6325,6157,1137
+four days,1,2,47258,200000.0,certain,"shortest side, weighted",100,2218,2773,2673,2257,369
+four days,1,2,47258,200000.0,certain,core,100,2218,1947,1847,1538,458
+four days,1,2,47258,200000.0,certain,"core, weighted",100,2218,913,813,629,318
+four days,1,2,47258,200000.0,certain,"corner points, best path",100,2218,556,456,313,198
+four days,1,2,47258,200000.0,possible,rectangle,100,162105,6425,6325,6157,1137
+four days,1,2,47258,200000.0,possible,"shortest side, weighted",100,162105,7415,7315,7256,1470
+four days,1,2,47258,200000.0,possible,core,100,162105,6843,6743,6645,1216
+four days,1,2,47258,200000.0,possible,"core, weighted",100,162105,7410,7310,7237,1427
+four days,1,2,47258,200000.0,possible,"corner points, best path",100,162105,6041,5941,5786,1120
+four days,1,2,47258,500000.0,certain,rectangle,100,20048,8813,8713,8638,2066
+four days,1,2,47258,500000.0,certain,"shortest side, weighted",100,20048,6034,5934,5809,1048
+four days,1,2,47258,500000.0,certain,core,100,20048,3265,3165,2720,740
+four days,1,2,47258,500000.0,certain,"core, weighted",100,20048,2171,2071,1871,642
+four days,1,2,47258,500000.0,certain,"corner points, best path",100,20048,1364,1264,1096,430
+four days,1,2,47258,500000.0,possible,rectangle,100,270244,8813,8713,8638,2066
+four days,1,2,47258,500000.0,possible,"shortest side, weighted",100,270244,10200,10100,10053,2375
+four days,1,2,47258,500000.0,possible,core,100,270244,9284,9184,9134,2236
+four days,1,2,47258,500000.0,possible,"core, weighted",100,270244,10008,9908,9886,2294
+four days,1,2,47258,500000.0,possible,"corner points, best path",100,270244,8374,8274,8163,2001
+four days,1,3,47256,20000.0,certain,rectangle,100,7,6087,5987,5847,931
+four days,1,3,47256,20000.0,certain,"shortest side, weighted",100,7,805,705,248,113
+four days,1,3,47256,20000.0,certain,core,100,7,1470,1370,885,339
+four days,1,3,47256,20000.0,certain,"core, weighted",100,7,564,464,219,148
+four days,1,3,47256,20000.0,certain,"corner points, best path",100,7,299,199,88,81
+four days,1,3,47256,20000.0,possible,rectangle,100,127533,6087,5987,5847,931
+four days,1,3,47256,20000.0,possible,"shortest side, weighted",100,127533,7149,7049,6934,1260
+four days,1,3,47256,20000.0,possible,core,100,127533,6595,6495,6351,1074
+four days,1,3,47256,20000.0,possible,"core, weighted",100,127533,7269,7169,7068,1245
+four days,1,3,47256,20000.0,possible,"corner points, best path",100,127533,5539,5439,5225,938
+four days,1,3,47256,50000.0,certain,rectangle,100,108,5848,5748,5601,1039
+four days,1,3,47256,50000.0,certain,"shortest side, weighted",100,108,984,884,409,161
+four days,1,3,47256,50000.0,certain,core,100,108,1508,1408,995,363
+four days,1,3,47256,50000.0,certain,"core, weighted",100,108,609,509,280,190
+four days,1,3,47256,50000.0,certain,"corner points, best path",100,108,328,228,111,100
+four days,1,3,47256,50000.0,possible,rectangle,100,126242,5848,5748,5601,1039
+four days,1,3,47256,50000.0,possible,"shortest side, weighted",100,126242,6747,6647,6558,1337
+four days,1,3,47256,50000.0,possible,core,100,126242,6328,6228,6170,1167
+four days,1,3,47256,50000.0,possible,"core, weighted",100,126242,6992,6892,6859,1287
+four days,1,3,47256,50000.0,possible,"corner points, best path",100,126242,5335,5235,5096,1027
+four days,1,3,47256,100000.0,certain,rectangle,100,331,6127,6027,5939,1019
+four days,1,3,47256,100000.0,certain,"shortest side, weighted",100,331,1331,1231,696,213
+four days,1,3,47256,100000.0,certain,core,100,331,1625,1525,1138,406
+four days,1,3,47256,100000.0,certain,"core, weighted",100,331,702,602,376,223
+four days,1,3,47256,100000.0,certain,"corner points, best path",100,331,382,282,176,140
+four days,1,3,47256,100000.0,possible,rectangle,100,137604,6127,6027,5939,1019
+four days,1,3,47256,100000.0,possible,"shortest side, weighted",100,137604,7096,6996,6928,1287
+four days,1,3,47256,100000.0,possible,core,100,137604,6677,6577,6480,1134
+four days,1,3,47256,100000.0,possible,"core, weighted",100,137604,7317,7217,7172,1308
+four days,1,3,47256,100000.0,possible,"corner points, best path",100,137604,5578,5478,5297,984
+four days,1,3,47256,200000.0,certain,rectangle,100,2326,7131,7031,6918,1495
+four days,1,3,47256,200000.0,certain,"shortest side, weighted",100,2326,2943,2843,2369,396
+four days,1,3,47256,200000.0,certain,core,100,2326,2175,2075,1773,502
+four days,1,3,47256,200000.0,certain,"core, weighted",100,2326,1051,951,727,373
+four days,1,3,47256,200000.0,certain,"corner points, best path",100,2326,594,494,374,237
+four days,1,3,47256,200000.0,possible,rectangle,100,175036,7131,7031,6918,1495
+four days,1,3,47256,200000.0,possible,"shortest side, weighted",100,175036,8142,8042,7983,1765
+four days,1,3,47256,200000.0,possible,core,100,175036,7816,7716,7641,1714
+four days,1,3,47256,200000.0,possible,"core, weighted",100,175036,8305,8205,8181,1767
+four days,1,3,47256,200000.0,possible,"corner points, best path",100,175036,6534,6434,6320,1358
+four days,1,3,47256,500000.0,certain,rectangle,100,17419,8852,8752,8665,1668
+four days,1,3,47256,500000.0,certain,"shortest side, weighted",100,17419,5922,5822,5703,1048
+four days,1,3,47256,500000.0,certain,core,100,17419,3418,3318,2982,712
+four days,1,3,47256,500000.0,certain,"core, weighted",100,17419,2222,2122,1901,654
+four days,1,3,47256,500000.0,certain,"corner points, best path",100,17419,1354,1254,1089,421
+four days,1,3,47256,500000.0,possible,rectangle,100,265363,8852,8752,8665,1668
+four days,1,3,47256,500000.0,possible,"shortest side, weighted",100,265363,9933,9833,9755,2015
+four days,1,3,47256,500000.0,possible,core,100,265363,9524,9424,9339,2013
+four days,1,3,47256,500000.0,possible,"core, weighted",100,265363,10049,9949,9922,1986
+four days,1,3,47256,500000.0,possible,"corner points, best path",100,265363,8292,8192,8083,1699
+four days,1,4,47168,20000.0,certain,rectangle,100,13,4956,4856,4686,1078
+four days,1,4,47168,20000.0,certain,"shortest side, weighted",100,13,1186,1086,566,189
+four days,1,4,47168,20000.0,certain,core,100,13,1253,1153,815,336
+four days,1,4,47168,20000.0,certain,"core, weighted",100,13,509,409,196,146
+four days,1,4,47168,20000.0,certain,"corner points, best path",100,13,292,192,96,85
+four days,1,4,47168,20000.0,possible,rectangle,100,105437,4956,4856,4686,1078
+four days,1,4,47168,20000.0,possible,"shortest side, weighted",100,105437,6043,5943,5847,1316
+four days,1,4,47168,20000.0,possible,core,100,105437,5268,5168,5023,1033
+four days,1,4,47168,20000.0,possible,"core, weighted",100,105437,5978,5878,5761,1270
+four days,1,4,47168,20000.0,possible,"corner points, best path",100,105437,4540,4440,4225,1004
+four days,1,4,47168,50000.0,certain,rectangle,100,69,5281,5181,5014,1023
+four days,1,4,47168,50000.0,certain,"shortest side, weighted",100,69,1423,1323,794,208
+four days,1,4,47168,50000.0,certain,core,100,69,1366,1266,923,368
+four days,1,4,47168,50000.0,certain,"core, weighted",100,69,582,482,245,173
+four days,1,4,47168,50000.0,certain,"corner points, best path",100,69,331,231,137,111
+four days,1,4,47168,50000.0,possible,rectangle,100,110322,5281,5181,5014,1023
+four days,1,4,47168,50000.0,possible,"shortest side, weighted",100,110322,6495,6395,6329,1346
+four days,1,4,47168,50000.0,possible,core,100,110322,5568,5468,5360,1039
+four days,1,4,47168,50000.0,possible,"core, weighted",100,110322,6416,6316,6254,1224
+four days,1,4,47168,50000.0,possible,"corner points, best path",100,110322,4811,4711,4545,920
+four days,1,4,47168,100000.0,certain,rectangle,100,424,5951,5851,5703,1110
+four days,1,4,47168,100000.0,certain,"shortest side, weighted",100,424,1846,1746,1147,238
+four days,1,4,47168,100000.0,certain,core,100,424,1611,1511,1130,408
+four days,1,4,47168,100000.0,certain,"core, weighted",100,424,717,617,383,239
+four days,1,4,47168,100000.0,certain,"corner points, best path",100,424,403,303,191,142
+four days,1,4,47168,100000.0,possible,rectangle,100,136496,5951,5851,5703,1110
+four days,1,4,47168,100000.0,possible,"shortest side, weighted",100,136496,7347,7247,7138,1555
+four days,1,4,47168,100000.0,possible,core,100,136496,6484,6384,6247,1204
+four days,1,4,47168,100000.0,possible,"core, weighted",100,136496,7167,7067,6982,1414
+four days,1,4,47168,100000.0,possible,"corner points, best path",100,136496,5528,5428,5289,1094
+four days,1,4,47168,200000.0,certain,rectangle,100,2237,6540,6440,6344,1320
+four days,1,4,47168,200000.0,certain,"shortest side, weighted",100,2237,3246,3146,2689,407
+four days,1,4,47168,200000.0,certain,core,100,2237,1903,1803,1463,484
+four days,1,4,47168,200000.0,certain,"core, weighted",100,2237,1021,921,686,349
+four days,1,4,47168,200000.0,certain,"corner points, best path",100,2237,545,445,325,213
+four days,1,4,47168,200000.0,possible,rectangle,100,166623,6540,6440,6344,1320
+four days,1,4,47168,200000.0,possible,"shortest side, weighted",100,166623,7906,7806,7775,1686
+four days,1,4,47168,200000.0,possible,core,100,166623,6811,6711,6615,1378
+four days,1,4,47168,200000.0,possible,"core, weighted",100,166623,7696,7596,7535,1587
+four days,1,4,47168,200000.0,possible,"corner points, best path",100,166623,6102,6002,5877,1226
+four days,1,4,47168,500000.0,certain,rectangle,100,22931,9041,8941,8925,1934
+four days,1,4,47168,500000.0,certain,"shortest side, weighted",100,22931,6664,6564,6478,1135
+four days,1,4,47168,500000.0,certain,core,100,22931,3413,3313,3033,693
+four days,1,4,47168,500000.0,certain,"core, weighted",100,22931,2387,2287,2064,637
+four days,1,4,47168,500000.0,certain,"corner points, best path",100,22931,1485,1385,1235,430
+four days,1,4,47168,500000.0,possible,rectangle,100,286586,9041,8941,8925,1934
+four days,1,4,47168,500000.0,possible,"shortest side, weighted",100,286586,10680,10580,10569,2818
+four days,1,4,47168,500000.0,possible,core,100,286586,9467,9367,9324,2014
+four days,1,4,47168,500000.0,possible,"core, weighted",100,286586,10273,10173,10166,2664
+four days,1,4,47168,500000.0,possible,"corner points, best path",100,286586,8542,8442,8425,1692
+copies 5,5,1,235580,20000.0,certain,rectangle,100,27,21948,21848,21834,17498
+copies 5,5,1,235580,20000.0,certain,"shortest side, weighted",100,27,1430,1330,831,342
+copies 5,5,1,235580,20000.0,certain,core,100,27,2274,2174,1651,732
+copies 5,5,1,235580,20000.0,certain,"core, weighted",100,27,853,753,488,325
+copies 5,5,1,235580,20000.0,certain,"corner points, best path",100,27,415,315,178,152
+copies 5,5,1,235580,20000.0,possible,rectangle,100,571817,21948,21848,21834,17498
+copies 5,5,1,235580,20000.0,possible,"shortest side, weighted",100,571817,26608,26508,26504,21761
+copies 5,5,1,235580,20000.0,possible,core,100,571817,22963,22863,22812,18466
+copies 5,5,1,235580,20000.0,possible,"core, weighted",100,571817,25226,25126,25106,20962
+copies 5,5,1,235580,20000.0,possible,"corner points, best path",100,571817,19756,19656,19583,15350
+copies 5,5,1,235580,50000.0,certain,rectangle,100,252,24680,24580,24574,18586
+copies 5,5,1,235580,50000.0,certain,"shortest side, weighted",100,252,2649,2549,1798,532
+copies 5,5,1,235580,50000.0,certain,core,100,252,2559,2459,1898,874
+copies 5,5,1,235580,50000.0,certain,"core, weighted",100,252,1079,979,708,423
+copies 5,5,1,235580,50000.0,certain,"corner points, best path",100,252,482,382,243,197
+copies 5,5,1,235580,50000.0,possible,rectangle,100,671533,24680,24580,24574,18586
+copies 5,5,1,235580,50000.0,possible,"shortest side, weighted",100,671533,30032,29932,29932,23073
+copies 5,5,1,235580,50000.0,possible,core,100,671533,25720,25620,25599,19423
+copies 5,5,1,235580,50000.0,possible,"core, weighted",100,671533,28376,28276,28270,22331
+copies 5,5,1,235580,50000.0,possible,"corner points, best path",100,671533,22379,22279,22255,16479
+copies 5,5,1,235580,100000.0,certain,rectangle,100,1356,24408,24308,24298,18952
+copies 5,5,1,235580,100000.0,certain,"shortest side, weighted",100,1356,4555,4455,4057,1122
+copies 5,5,1,235580,100000.0,certain,core,100,1356,2855,2755,2217,1034
+copies 5,5,1,235580,100000.0,certain,"core, weighted",100,1356,1291,1191,954,545
+copies 5,5,1,235580,100000.0,certain,"corner points, best path",100,1356,623,523,371,280
+copies 5,5,1,235580,100000.0,possible,rectangle,100,687175,24408,24308,24298,18952
+copies 5,5,1,235580,100000.0,possible,"shortest side, weighted",100,687175,29228,29128,29123,22357
+copies 5,5,1,235580,100000.0,possible,core,100,687175,25143,25043,25015,19547
+copies 5,5,1,235580,100000.0,possible,"core, weighted",100,687175,27523,27423,27407,21631
+copies 5,5,1,235580,100000.0,possible,"corner points, best path",100,687175,22174,22074,22049,17029
+copies 5,5,1,235580,200000.0,certain,rectangle,100,8429,27940,27840,27829,23051
+copies 5,5,1,235580,200000.0,certain,"shortest side, weighted",100,8429,8592,8492,8473,3898
+copies 5,5,1,235580,200000.0,certain,core,100,8429,4055,3955,3720,2072
+copies 5,5,1,235580,200000.0,certain,"core, weighted",100,8429,2126,2026,1809,1172
+copies 5,5,1,235580,200000.0,certain,"corner points, best path",100,8429,1145,1045,905,579
+copies 5,5,1,235580,200000.0,possible,rectangle,100,856980,27940,27840,27829,23051
+copies 5,5,1,235580,200000.0,possible,"shortest side, weighted",100,856980,32961,32861,32858,28393
+copies 5,5,1,235580,200000.0,possible,core,100,856980,28919,28819,28796,23936
+copies 5,5,1,235580,200000.0,possible,"core, weighted",100,856980,31499,31399,31384,27004
+copies 5,5,1,235580,200000.0,possible,"corner points, best path",100,856980,25592,25492,25472,20532
+copies 5,5,1,235580,500000.0,certain,rectangle,100,87171,37416,37316,37309,33639
+copies 5,5,1,235580,500000.0,certain,"shortest side, weighted",100,87171,19710,19610,19606,15158
+copies 5,5,1,235580,500000.0,certain,core,100,87171,9052,8952,8899,6325
+copies 5,5,1,235580,500000.0,certain,"core, weighted",100,87171,6822,6722,6683,5034
+copies 5,5,1,235580,500000.0,certain,"corner points, best path",100,87171,4228,4128,4080,2920
+copies 5,5,1,235580,500000.0,possible,rectangle,100,1370753,37416,37316,37309,33639
+copies 5,5,1,235580,500000.0,possible,"shortest side, weighted",100,1370753,42872,42772,42767,39033
+copies 5,5,1,235580,500000.0,possible,core,100,1370753,38792,38692,38674,34691
+copies 5,5,1,235580,500000.0,possible,"core, weighted",100,1370753,41483,41383,41373,37501
+copies 5,5,1,235580,500000.0,possible,"corner points, best path",100,1370753,35095,34995,34979,31274
+copies 5,5,2,236290,20000.0,certain,rectangle,100,26,19700,19600,19554,15564
+copies 5,5,2,236290,20000.0,certain,"shortest side, weighted",100,26,2152,2052,1601,422
+copies 5,5,2,236290,20000.0,certain,core,100,26,2046,1946,1635,714
+copies 5,5,2,236290,20000.0,certain,"core, weighted",100,26,913,813,552,330
+copies 5,5,2,236290,20000.0,certain,"corner points, best path",100,26,445,345,189,157
+copies 5,5,2,236290,20000.0,possible,rectangle,100,503571,19700,19600,19554,15564
+copies 5,5,2,236290,20000.0,possible,"shortest side, weighted",100,503571,25145,25045,25039,20212
+copies 5,5,2,236290,20000.0,possible,core,100,503571,20195,20095,20077,15957
+copies 5,5,2,236290,20000.0,possible,"core, weighted",100,503571,23480,23380,23364,18906
+copies 5,5,2,236290,20000.0,possible,"corner points, best path",100,503571,17607,17507,17458,13427
+copies 5,5,2,236290,50000.0,certain,rectangle,100,266,21688,21588,21588,17559
+copies 5,5,2,236290,50000.0,certain,"shortest side, weighted",100,266,3942,3842,3541,674
+copies 5,5,2,236290,50000.0,certain,core,100,266,2233,2133,1785,850
+copies 5,5,2,236290,50000.0,certain,"core, weighted",100,266,1143,1043,734,431
+copies 5,5,2,236290,50000.0,certain,"corner points, best path",100,266,476,376,232,194
+copies 5,5,2,236290,50000.0,possible,rectangle,100,600306,21688,21588,21588,17559
+copies 5,5,2,236290,50000.0,possible,"shortest side, weighted",100,600306,28294,28194,28178,23628
+copies 5,5,2,236290,50000.0,possible,core,100,600306,22473,22373,22349,18137
+copies 5,5,2,236290,50000.0,possible,"core, weighted",100,600306,26212,26112,26085,21860
+copies 5,5,2,236290,50000.0,possible,"corner points, best path",100,600306,19879,19779,19732,15551
+copies 5,5,2,236290,100000.0,certain,rectangle,100,1411,23643,23543,23542,19004
+copies 5,5,2,236290,100000.0,certain,"shortest side, weighted",100,1411,5418,5318,5091,1265
+copies 5,5,2,236290,100000.0,certain,core,100,1411,2632,2532,2258,1148
+copies 5,5,2,236290,100000.0,certain,"core, weighted",100,1411,1462,1362,1092,636
+copies 5,5,2,236290,100000.0,certain,"corner points, best path",100,1411,622,522,378,291
+copies 5,5,2,236290,100000.0,possible,rectangle,100,677268,23643,23543,23542,19004
+copies 5,5,2,236290,100000.0,possible,"shortest side, weighted",100,677268,30328,30228,30225,25299
+copies 5,5,2,236290,100000.0,possible,core,100,677268,24314,24214,24191,19343
+copies 5,5,2,236290,100000.0,possible,"core, weighted",100,677268,28250,28150,28139,23159
+copies 5,5,2,236290,100000.0,possible,"corner points, best path",100,677268,21773,21673,21657,16745
+copies 5,5,2,236290,200000.0,certain,rectangle,100,8053,26558,26458,26448,21519
+copies 5,5,2,236290,200000.0,certain,"shortest side, weighted",100,8053,8966,8866,8768,3924
+copies 5,5,2,236290,200000.0,certain,core,100,8053,3792,3692,3386,2033
+copies 5,5,2,236290,200000.0,certain,"core, weighted",100,8053,2439,2339,2071,1352
+copies 5,5,2,236290,200000.0,certain,"corner points, best path",100,8053,1124,1024,874,589
+copies 5,5,2,236290,200000.0,possible,rectangle,100,823935,26558,26458,26448,21519
+copies 5,5,2,236290,200000.0,possible,"shortest side, weighted",100,823935,33238,33138,33138,27579
+copies 5,5,2,236290,200000.0,possible,core,100,823935,27482,27382,27359,22094
+copies 5,5,2,236290,200000.0,possible,"core, weighted",100,823935,31416,31316,31294,25772
+copies 5,5,2,236290,200000.0,possible,"corner points, best path",100,823935,24602,24502,24454,19481
+copies 5,5,2,236290,500000.0,certain,rectangle,100,87150,36629,36529,36528,31003
+copies 5,5,2,236290,500000.0,certain,"shortest side, weighted",100,87150,20675,20575,20567,14395
+copies 5,5,2,236290,500000.0,certain,core,100,87150,8498,8398,8353,6279
+copies 5,5,2,236290,500000.0,certain,"core, weighted",100,87150,7061,6961,6866,5560
+copies 5,5,2,236290,500000.0,certain,"corner points, best path",100,87150,4133,4033,3943,2938
+copies 5,5,2,236290,500000.0,possible,rectangle,100,1365153,36629,36529,36528,31003
+copies 5,5,2,236290,500000.0,possible,"shortest side, weighted",100,1365153,44174,44074,44072,39447
+copies 5,5,2,236290,500000.0,possible,core,100,1365153,37332,37232,37207,32113
+copies 5,5,2,236290,500000.0,possible,"core, weighted",100,1365153,41727,41627,41611,36521
+copies 5,5,2,236290,500000.0,possible,"corner points, best path",100,1365153,34516,34416,34378,28587
+copies 5,5,3,236280,20000.0,certain,rectangle,100,31,20727,20627,20604,16125
+copies 5,5,3,236280,20000.0,certain,"shortest side, weighted",100,31,2023,1923,1112,389
+copies 5,5,3,236280,20000.0,certain,core,100,31,1790,1690,1339,661
+copies 5,5,3,236280,20000.0,certain,"core, weighted",100,31,891,791,495,317
+copies 5,5,3,236280,20000.0,certain,"corner points, best path",100,31,405,305,170,139
+copies 5,5,3,236280,20000.0,possible,rectangle,100,549958,20727,20627,20604,16125
+copies 5,5,3,236280,20000.0,possible,"shortest side, weighted",100,549958,29237,29137,29123,23724
+copies 5,5,3,236280,20000.0,possible,core,100,549958,21100,21000,20951,16308
+copies 5,5,3,236280,20000.0,possible,"core, weighted",100,549958,25532,25432,25415,20475
+copies 5,5,3,236280,20000.0,possible,"corner points, best path",100,549958,18688,18588,18537,13441
+copies 5,5,3,236280,50000.0,certain,rectangle,100,321,22757,22657,22650,18725
+copies 5,5,3,236280,50000.0,certain,"shortest side, weighted",100,321,2948,2848,2202,586
+copies 5,5,3,236280,50000.0,certain,core,100,321,2077,1977,1682,739
+copies 5,5,3,236280,50000.0,certain,"core, weighted",100,321,1096,996,721,377
+copies 5,5,3,236280,50000.0,certain,"corner points, best path",100,321,482,382,227,186
+copies 5,5,3,236280,50000.0,possible,rectangle,100,636636,22757,22657,22650,18725
+copies 5,5,3,236280,50000.0,possible,"shortest side, weighted",100,636636,31201,31101,31085,27896
+copies 5,5,3,236280,50000.0,possible,core,100,636636,23132,23032,23001,19041
+copies 5,5,3,236280,50000.0,possible,"core, weighted",100,636636,27432,27332,27315,23667
+copies 5,5,3,236280,50000.0,possible,"corner points, best path",100,636636,20519,20419,20398,16103
+copies 5,5,3,236280,100000.0,certain,rectangle,100,1313,22715,22615,22610,17887
+copies 5,5,3,236280,100000.0,certain,"shortest side, weighted",100,1313,4343,4243,3832,1083
+copies 5,5,3,236280,100000.0,certain,core,100,1313,2455,2355,2059,1078
+copies 5,5,3,236280,100000.0,certain,"core, weighted",100,1313,1358,1258,990,537
+copies 5,5,3,236280,100000.0,certain,"corner points, best path",100,1313,624,524,370,280
+copies 5,5,3,236280,100000.0,possible,rectangle,100,638519,22715,22615,22610,17887
+copies 5,5,3,236280,100000.0,possible,"shortest side, weighted",100,638519,31075,30975,30956,25882
+copies 5,5,3,236280,100000.0,possible,core,100,638519,23131,23031,22959,18423
+copies 5,5,3,236280,100000.0,possible,"core, weighted",100,638519,27686,27586,27548,22737
+copies 5,5,3,236280,100000.0,possible,"corner points, best path",100,638519,20636,20536,20486,15873
+copies 5,5,3,236280,200000.0,certain,rectangle,100,7568,25674,25574,25570,21662
+copies 5,5,3,236280,200000.0,certain,"shortest side, weighted",100,7568,9031,8931,8846,4005
+copies 5,5,3,236280,200000.0,certain,core,100,7568,3473,3373,3190,1970
+copies 5,5,3,236280,200000.0,certain,"core, weighted",100,7568,2119,2019,1861,1259
+copies 5,5,3,236280,200000.0,certain,"corner points, best path",100,7568,1053,953,817,594
+copies 5,5,3,236280,200000.0,possible,rectangle,100,795700,25674,25574,25570,21662
+copies 5,5,3,236280,200000.0,possible,"shortest side, weighted",100,795700,33630,33530,33520,29339
+copies 5,5,3,236280,200000.0,possible,core,100,795700,26000,25900,25883,22050
+copies 5,5,3,236280,200000.0,possible,"core, weighted",100,795700,30438,30338,30332,26151
+copies 5,5,3,236280,200000.0,possible,"corner points, best path",100,795700,23546,23446,23438,19682
+copies 5,5,3,236280,500000.0,certain,rectangle,100,93249,39623,39523,39521,35872
+copies 5,5,3,236280,500000.0,certain,"shortest side, weighted",100,93249,24208,24108,24087,18366
+copies 5,5,3,236280,500000.0,certain,core,100,93249,8898,8798,8770,6479
+copies 5,5,3,236280,500000.0,certain,"core, weighted",100,93249,7422,7322,7272,5649
+copies 5,5,3,236280,500000.0,certain,"corner points, best path",100,93249,4368,4268,4226,3162
+copies 5,5,3,236280,500000.0,possible,rectangle,100,1456975,39623,39523,39521,35872
+copies 5,5,3,236280,500000.0,possible,"shortest side, weighted",100,1456975,50330,50230,50221,47677
+copies 5,5,3,236280,500000.0,possible,core,100,1456975,40225,40125,40092,36791
+copies 5,5,3,236280,500000.0,possible,"core, weighted",100,1456975,46218,46118,46114,43295
+copies 5,5,3,236280,500000.0,possible,"corner points, best path",100,1456975,37102,37002,36991,33295
+copies 5,5,4,235840,20000.0,certain,rectangle,100,23,20139,20039,20005,15189
+copies 5,5,4,235840,20000.0,certain,"shortest side, weighted",100,23,1682,1582,963,361
+copies 5,5,4,235840,20000.0,certain,core,100,23,2334,2234,1718,760
+copies 5,5,4,235840,20000.0,certain,"core, weighted",100,23,864,764,480,297
+copies 5,5,4,235840,20000.0,certain,"corner points, best path",100,23,428,328,182,153
+copies 5,5,4,235840,20000.0,possible,rectangle,100,541423,20139,20039,20005,15189
+copies 5,5,4,235840,20000.0,possible,"shortest side, weighted",100,541423,26729,26629,26629,20338
+copies 5,5,4,235840,20000.0,possible,core,100,541423,25816,25716,25714,18746
+copies 5,5,4,235840,20000.0,possible,"core, weighted",100,541423,24865,24765,24749,19275
+copies 5,5,4,235840,20000.0,possible,"corner points, best path",100,541423,18721,18621,18576,13727
+copies 5,5,4,235840,50000.0,certain,rectangle,100,228,21793,21693,21690,17378
+copies 5,5,4,235840,50000.0,certain,"shortest side, weighted",100,228,2315,2215,1685,489
+copies 5,5,4,235840,50000.0,certain,core,100,228,2721,2621,2144,977
+copies 5,5,4,235840,50000.0,certain,"core, weighted",100,228,1062,962,681,397
+copies 5,5,4,235840,50000.0,certain,"corner points, best path",100,228,505,405,250,204
+copies 5,5,4,235840,50000.0,possible,rectangle,100,597674,21793,21693,21690,17378
+copies 5,5,4,235840,50000.0,possible,"shortest side, weighted",100,597674,28726,28626,28625,22511
+copies 5,5,4,235840,50000.0,possible,core,100,597674,28071,27971,27971,21273
+copies 5,5,4,235840,50000.0,possible,"core, weighted",100,597674,26634,26534,26511,21665
+copies 5,5,4,235840,50000.0,possible,"corner points, best path",100,597674,20167,20067,20043,15530
+copies 5,5,4,235840,100000.0,certain,rectangle,100,1441,23221,23121,23117,18347
+copies 5,5,4,235840,100000.0,certain,"shortest side, weighted",100,1441,3679,3579,3208,1057
+copies 5,5,4,235840,100000.0,certain,core,100,1441,3136,3036,2634,1346
+copies 5,5,4,235840,100000.0,certain,"core, weighted",100,1441,1333,1233,940,570
+copies 5,5,4,235840,100000.0,certain,"corner points, best path",100,1441,623,523,387,310
+copies 5,5,4,235840,100000.0,possible,rectangle,100,667132,23221,23121,23117,18347
+copies 5,5,4,235840,100000.0,possible,"shortest side, weighted",100,667132,30356,30256,30255,24858
+copies 5,5,4,235840,100000.0,possible,core,100,667132,29201,29101,29079,23343
+copies 5,5,4,235840,100000.0,possible,"core, weighted",100,667132,28417,28317,28300,23440
+copies 5,5,4,235840,100000.0,possible,"corner points, best path",100,667132,21695,21595,21567,16780
+copies 5,5,4,235840,200000.0,certain,rectangle,100,9311,27414,27314,27314,22965
+copies 5,5,4,235840,200000.0,certain,"shortest side, weighted",100,9311,7816,7716,7686,3463
+copies 5,5,4,235840,200000.0,certain,core,100,9311,4539,4439,4211,2382
+copies 5,5,4,235840,200000.0,certain,"core, weighted",100,9311,2308,2208,1972,1232
+copies 5,5,4,235840,200000.0,certain,"corner points, best path",100,9311,1192,1092,935,635
+copies 5,5,4,235840,200000.0,possible,rectangle,100,865491,27414,27314,27314,22965
+copies 5,5,4,235840,200000.0,possible,"shortest side, weighted",100,865491,34978,34878,34877,29609
+copies 5,5,4,235840,200000.0,possible,core,100,865491,33912,33812,33810,28077
+copies 5,5,4,235840,200000.0,possible,"core, weighted",100,865491,32924,32824,32806,27980
+copies 5,5,4,235840,200000.0,possible,"corner points, best path",100,865491,25806,25706,25690,21306
+copies 5,5,4,235840,500000.0,certain,rectangle,100,90308,37485,37385,37385,34228
+copies 5,5,4,235840,500000.0,certain,"shortest side, weighted",100,90308,20909,20809,20806,15878
+copies 5,5,4,235840,500000.0,certain,core,100,90308,9883,9783,9761,7083
+copies 5,5,4,235840,500000.0,certain,"core, weighted",100,90308,7326,7226,7198,5662
+copies 5,5,4,235840,500000.0,certain,"corner points, best path",100,90308,4357,4257,4161,3159
+copies 5,5,4,235840,500000.0,possible,rectangle,100,1394144,37485,37385,37385,34228
+copies 5,5,4,235840,500000.0,possible,"shortest side, weighted",100,1394144,46012,45912,45912,43457
+copies 5,5,4,235840,500000.0,possible,core,100,1394144,44267,44167,44167,41327
+copies 5,5,4,235840,500000.0,possible,"core, weighted",100,1394144,43703,43603,43596,41045
+copies 5,5,4,235840,500000.0,possible,"corner points, best path",100,1394144,35988,35888,35879,32458
+copies 22,22,1,1036552,20000.0,certain,rectangle,100,100,83110,83010,83008,82195
+copies 22,22,1,1036552,20000.0,certain,"shortest side, weighted",100,100,6738,6638,6398,1679
+copies 22,22,1,1036552,20000.0,certain,core,100,100,5466,5366,5126,2509
+copies 22,22,1,1036552,20000.0,certain,"core, weighted",100,100,1744,1644,1391,747
+copies 22,22,1,1036552,20000.0,certain,"corner points, best path",100,100,503,403,272,235
+copies 22,22,1,1036552,20000.0,possible,rectangle,100,2325370,83110,83010,83008,82195
+copies 22,22,1,1036552,20000.0,possible,"shortest side, weighted",100,2325370,130309,130209,130198,129584
+copies 22,22,1,1036552,20000.0,possible,core,100,2325370,85202,85102,85100,84299
+copies 22,22,1,1036552,20000.0,possible,"core, weighted",100,2325370,93212,93112,93102,92482
+copies 22,22,1,1036552,20000.0,possible,"corner points, best path",100,2325370,71477,71377,71373,70634
+copies 22,22,1,1036552,50000.0,certain,rectangle,100,958,85836,85736,85733,85253
+copies 22,22,1,1036552,50000.0,certain,"shortest side, weighted",100,958,13726,13626,13585,5847
+copies 22,22,1,1036552,50000.0,certain,core,100,958,6068,5968,5830,3214
+copies 22,22,1,1036552,50000.0,certain,"core, weighted",100,958,2150,2050,1780,1042
+copies 22,22,1,1036552,50000.0,certain,"corner points, best path",100,958,643,543,420,342
+copies 22,22,1,1036552,50000.0,possible,rectangle,100,2535276,85836,85736,85733,85253
+copies 22,22,1,1036552,50000.0,possible,"shortest side, weighted",100,2535276,131791,131691,131681,131465
+copies 22,22,1,1036552,50000.0,possible,core,100,2535276,88842,88742,88741,88383
+copies 22,22,1,1036552,50000.0,possible,"core, weighted",100,2535276,96201,96101,96098,95861
+copies 22,22,1,1036552,50000.0,possible,"corner points, best path",100,2535276,75108,75008,75005,74655
+copies 22,22,1,1036552,100000.0,certain,rectangle,100,6067,104099,103999,103998,103217
+copies 22,22,1,1036552,100000.0,certain,"shortest side, weighted",100,6067,26255,26155,26143,18030
+copies 22,22,1,1036552,100000.0,certain,core,100,6067,8110,8010,7939,4838
+copies 22,22,1,1036552,100000.0,certain,"core, weighted",100,6067,3304,3204,2976,2028
+copies 22,22,1,1036552,100000.0,certain,"corner points, best path",100,6067,1115,1015,899,697
+copies 22,22,1,1036552,100000.0,possible,rectangle,100,3237796,104099,103999,103998,103217
+copies 22,22,1,1036552,100000.0,possible,"shortest side, weighted",100,3237796,152624,152524,152524,152428
+copies 22,22,1,1036552,100000.0,possible,core,100,3237796,107104,107004,107002,106235
+copies 22,22,1,1036552,100000.0,possible,"core, weighted",100,3237796,115059,114959,114959,114171
+copies 22,22,1,1036552,100000.0,possible,"corner points, best path",100,3237796,91721,91621,91620,91092
+copies 22,22,1,1036552,200000.0,certain,rectangle,100,33772,107403,107303,107301,106744
+copies 22,22,1,1036552,200000.0,certain,"shortest side, weighted",100,33772,45496,45396,45361,41764
+copies 22,22,1,1036552,200000.0,certain,core,100,33772,11504,11404,11350,8801
+copies 22,22,1,1036552,200000.0,certain,"core, weighted",100,33772,5893,5793,5742,4546
+copies 22,22,1,1036552,200000.0,certain,"corner points, best path",100,33772,2535,2435,2379,1940
+copies 22,22,1,1036552,200000.0,possible,rectangle,100,3650528,107403,107303,107301,106744
+copies 22,22,1,1036552,200000.0,possible,"shortest side, weighted",100,3650528,152649,152549,152524,152272
+copies 22,22,1,1036552,200000.0,possible,core,100,3650528,110767,110667,110667,110277
+copies 22,22,1,1036552,200000.0,possible,"core, weighted",100,3650528,118147,118047,118044,117854
+copies 22,22,1,1036552,200000.0,possible,"corner points, best path",100,3650528,96613,96513,96513,96168
+copies 22,22,1,1036552,500000.0,certain,rectangle,100,357497,156419,156319,156319,155882
+copies 22,22,1,1036552,500000.0,certain,"shortest side, weighted",100,357497,100769,100669,100669,99669
+copies 22,22,1,1036552,500000.0,certain,core,100,357497,29425,29325,29306,28048
+copies 22,22,1,1036552,500000.0,certain,"core, weighted",100,357497,23046,22946,22928,22012
+copies 22,22,1,1036552,500000.0,certain,"corner points, best path",100,357497,14457,14357,14350,13769
+copies 22,22,1,1036552,500000.0,possible,rectangle,100,6042467,156419,156319,156319,155882
+copies 22,22,1,1036552,500000.0,possible,"shortest side, weighted",100,6042467,207489,207389,207389,207351
+copies 22,22,1,1036552,500000.0,possible,core,100,6042467,161700,161600,161600,161286
+copies 22,22,1,1036552,500000.0,possible,"core, weighted",100,6042467,170406,170306,170306,170006
+copies 22,22,1,1036552,500000.0,possible,"corner points, best path",100,6042467,144985,144885,144885,144505
+copies 22,22,2,1039676,20000.0,certain,rectangle,100,89,76077,75977,75972,75509
+copies 22,22,2,1039676,20000.0,certain,"shortest side, weighted",100,89,7169,7069,6917,1562
+copies 22,22,2,1039676,20000.0,certain,core,100,89,6158,6058,5894,3137
+copies 22,22,2,1039676,20000.0,certain,"core, weighted",100,89,1673,1573,1320,710
+copies 22,22,2,1039676,20000.0,certain,"corner points, best path",100,89,490,390,266,224
+copies 22,22,2,1039676,20000.0,possible,rectangle,100,2294560,76077,75977,75972,75509
+copies 22,22,2,1039676,20000.0,possible,"shortest side, weighted",100,2294560,121132,121032,121031,120398
+copies 22,22,2,1039676,20000.0,possible,core,100,2294560,102390,102290,102290,101912
+copies 22,22,2,1039676,20000.0,possible,"core, weighted",100,2294560,85870,85770,85769,85340
+copies 22,22,2,1039676,20000.0,possible,"corner points, best path",100,2294560,68092,67992,67989,67602
+copies 22,22,2,1039676,50000.0,certain,rectangle,100,905,76408,76308,76305,76023
+copies 22,22,2,1039676,50000.0,certain,"shortest side, weighted",100,905,13859,13759,13683,5098
+copies 22,22,2,1039676,50000.0,certain,core,100,905,6466,6366,6279,3738
+copies 22,22,2,1039676,50000.0,certain,"core, weighted",100,905,1958,1858,1653,993
+copies 22,22,2,1039676,50000.0,certain,"corner points, best path",100,905,647,547,435,362
+copies 22,22,2,1039676,50000.0,possible,rectangle,100,2398460,76408,76308,76305,76023
+copies 22,22,2,1039676,50000.0,possible,"shortest side, weighted",100,2398460,117773,117673,117673,117189
+copies 22,22,2,1039676,50000.0,possible,core,100,2398460,100830,100730,100727,100489
+copies 22,22,2,1039676,50000.0,possible,"core, weighted",100,2398460,86065,85965,85965,85737
+copies 22,22,2,1039676,50000.0,possible,"corner points, best path",100,2398460,69128,69028,69026,68527
+copies 22,22,2,1039676,100000.0,certain,rectangle,100,4721,87437,87337,87332,86873
+copies 22,22,2,1039676,100000.0,certain,"shortest side, weighted",100,4721,30255,30155,30144,17317
+copies 22,22,2,1039676,100000.0,certain,core,100,4721,8669,8569,8514,5544
+copies 22,22,2,1039676,100000.0,certain,"core, weighted",100,4721,2662,2562,2364,1698
+copies 22,22,2,1039676,100000.0,certain,"corner points, best path",100,4721,971,871,779,608
+copies 22,22,2,1039676,100000.0,possible,rectangle,100,2756210,87437,87337,87332,86873
+copies 22,22,2,1039676,100000.0,possible,"shortest side, weighted",100,2756210,134391,134291,134291,134139
+copies 22,22,2,1039676,100000.0,possible,core,100,2756210,116534,116434,116434,115945
+copies 22,22,2,1039676,100000.0,possible,"core, weighted",100,2756210,97841,97741,97741,97294
+copies 22,22,2,1039676,100000.0,possible,"corner points, best path",100,2756210,79073,78973,78971,78561
+copies 22,22,2,1039676,200000.0,certain,rectangle,100,35265,107811,107711,107709,107553
+copies 22,22,2,1039676,200000.0,certain,"shortest side, weighted",100,35265,52849,52749,52747,49597
+copies 22,22,2,1039676,200000.0,certain,core,100,35265,13183,13083,13062,10191
+copies 22,22,2,1039676,200000.0,certain,"core, weighted",100,35265,5867,5767,5709,4759
+copies 22,22,2,1039676,200000.0,certain,"corner points, best path",100,35265,2580,2480,2441,2044
+copies 22,22,2,1039676,200000.0,possible,rectangle,100,3616912,107811,107711,107709,107553
+copies 22,22,2,1039676,200000.0,possible,"shortest side, weighted",100,3616912,157401,157301,157301,157193
+copies 22,22,2,1039676,200000.0,possible,core,100,3616912,138126,138026,138024,137862
+copies 22,22,2,1039676,200000.0,possible,"core, weighted",100,3616912,119867,119767,119766,119535
+copies 22,22,2,1039676,200000.0,possible,"corner points, best path",100,3616912,98203,98103,98097,97743
+copies 22,22,2,1039676,500000.0,certain,rectangle,100,378835,147203,147103,147101,146892
+copies 22,22,2,1039676,500000.0,certain,"shortest side, weighted",100,378835,95534,95434,95431,94868
+copies 22,22,2,1039676,500000.0,certain,core,100,378835,32768,32668,32664,30614
+copies 22,22,2,1039676,500000.0,certain,"core, weighted",100,378835,22476,22376,22366,21540
+copies 22,22,2,1039676,500000.0,certain,"corner points, best path",100,378835,14425,14325,14315,13720
+copies 22,22,2,1039676,500000.0,possible,rectangle,100,5803368,147203,147103,147101,146892
+copies 22,22,2,1039676,500000.0,possible,"shortest side, weighted",100,5803368,198837,198737,198737,198732
+copies 22,22,2,1039676,500000.0,possible,core,100,5803368,178810,178710,178710,178699
+copies 22,22,2,1039676,500000.0,possible,"core, weighted",100,5803368,160735,160635,160634,160558
+copies 22,22,2,1039676,500000.0,possible,"corner points, best path",100,5803368,138009,137909,137909,137762

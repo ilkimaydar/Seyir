@@ -18,3 +18,9 @@ plan/PLAN_R1.md	80a7fb8e764cfedbdd8548d9248ad2b629478cd3befec750f0189be24e1a36dc
 plan/PLAN_R2.md	3779373f0f5ef43fd6cb82acb11ed836d88c7be7693baf050cb1abe7b7e540fa	words replaced in comments and texts, the program is the same
 plan/PLAN_R3.md	f555e2db8945605f1853adb7b5c1da8523ad86e37a2c3970bf16a1d8070b64c3	words replaced in comments and texts, the program is the same
 plan/README.md	65e33e773bfd98debd50b567fc94fb68ce82ebbb3c92bf638fbadbc90b96eac0	words replaced in comments and texts, the program is the same
+upg1/PLAN_U1.md	-	cleaned copy: names of internal files taken out, words that point to the manuscript replaced
+upg2/PLAN_U2.md	-	cleaned copy: names of internal files taken out, words that point to the manuscript replaced
+upg1/run_u1.py	-	paths of this repository; words replaced in comments
+upg1/numbers_u1.py	-	paths of this repository; words replaced in comments
+upg1/recount_u1.py	-	paths of this repository
+upg2/run_u2.py	-	paths of this repository; words replaced in comments and one message

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checks the software and the numbers: self test with all methods, sources equal to those of the experiments, their unit tests, all numbers again from the raw rows of the runs, tables, figures. Two to three minutes."""
+"""Checks the software and the numbers: self test with all methods, sources equal to those of the experiments, their unit tests, all numbers again from the raw rows of the runs and of the later aircraft runs, tables, figures. Two to three minutes."""
 import importlib
 import json
 import os
@@ -53,6 +53,8 @@ def main():
         check("tables from these numbers", made and all(open(os.path.join(d, "tables", f), encoding="utf-8").read() == text("results_seyir", "tables", f) for f in made), f"{len(made)} files equal the stored ones" + r.stderr[-400:])
         r = run("export_seyir_tables.py", "--out", os.path.join(d, "printed"))
         check("printed tables", r.returncode == 0 and text(d, "printed", "tables.md") == text("results_seyir", "tables", "tables.md"), r.stderr[-400:])
+    r = run("later_check.py", cwd=os.path.join(ROOT, "study"))
+    check("the numbers of the later aircraft runs again from their stored rows", r.returncode == 0, "; ".join(r.stdout.strip().split("\n")) + r.stderr[-600:])
     with tempfile.TemporaryDirectory() as d:
         r = run("plot_seyir_figures.py", "--out", d)
         check("figures", r.returncode == 0, f"{sum(f.endswith('.pdf') for f in os.listdir(d))} drawn" + (r.stdout[-600:] + r.stderr[-600:] if r.returncode else ""))

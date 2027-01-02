@@ -1,0 +1,196 @@
+{
+ "four days, own": {
+  "pages": {
+   "ours": 7.0181249999999995,
+   "corner": 3.9981250000000004,
+   "rectangle": 61.404375,
+   "side": 17.239375,
+   "plain": 15.9475,
+   "ours_over_coreless": 0.4070985752093681,
+   "corner_over_ours": 0.5696856354083178,
+   "possible_over_rectangle": 1.163893045080257
+  },
+  "miss_50": {
+   "ours": 3.783125,
+   "corner": 1.835625,
+   "rectangle": 58.953125,
+   "side": 10.765625,
+   "plain": 11.058125,
+   "ours_over_coreless": 0.3514078374455733,
+   "corner_over_ours": 0.48521394349909136,
+   "possible_over_rectangle": 1.1840657301881794
+  },
+  "miss_500": {
+   "ours": 2.270625,
+   "corner": 1.3631250000000001,
+   "rectangle": 10.864375,
+   "side": 2.33375,
+   "plain": 3.949375,
+   "ours_over_coreless": 0.9729512587038027,
+   "corner_over_ours": 0.6003303055326178,
+   "possible_over_rectangle": 1.2415003164010814
+  }
+ },
+ "four days, shared": {
+  "pages": {
+   "ours": 7.0181249999999995,
+   "corner": 3.9981250000000004,
+   "rectangle": 61.404375,
+   "side": 17.239375,
+   "plain": 15.9475,
+   "ours_over_coreless": 0.4070985752093681,
+   "corner_over_ours": 0.5696856354083178,
+   "possible_over_rectangle": 1.163893045080257
+  },
+  "miss_50": {
+   "ours": 3.783125,
+   "corner": 1.835625,
+   "rectangle": 58.953125,
+   "side": 10.765625,
+   "plain": 11.058125,
+   "ours_over_coreless": 0.3514078374455733,
+   "corner_over_ours": 0.48521394349909136,
+   "possible_over_rectangle": 1.1840657301881794
+  },
+  "miss_500": {
+   "ours": 2.270625,
+   "corner": 1.3631250000000001,
+   "rectangle": 10.864375,
+   "side": 2.33375,
+   "plain": 3.949375,
+   "ours_over_coreless": 0.9729512587038027,
+   "corner_over_ours": 0.6003303055326178,
+   "possible_over_rectangle": 1.2415003164010814
+  }
+ },
+ "copies 5, own": {
+  "pages": {
+   "ours": 15.838125000000002,
+   "corner": 6.941249999999999,
+   "rectangle": 235.03375,
+   "side": 46.673125,
+   "plain": 29.091874999999998,
+   "ours_over_coreless": 0.3393414304270392,
+   "corner_over_ours": 0.4382621048893097,
+   "possible_over_rectangle": 1.2347721337892963
+  },
+  "miss_50": {
+   "ours": 12.25375,
+   "corner": 4.17,
+   "rectangle": 233.99812500000002,
+   "side": 42.805,
+   "plain": 25.174999999999997,
+   "ours_over_coreless": 0.2862691274383834,
+   "corner_over_ours": 0.34030398857492605,
+   "possible_over_rectangle": 1.2351220762986883
+  },
+  "miss_500": {
+   "ours": 7.210625,
+   "corner": 3.078125,
+   "rectangle": 189.5775,
+   "side": 14.913125,
+   "plain": 13.175,
+   "ours_over_coreless": 0.48350865428942624,
+   "corner_over_ours": 0.4268874057380601,
+   "possible_over_rectangle": 1.2779008584879534
+  }
+ },
+ "copies 5, shared": {
+  "pages": {
+   "ours": 13.960625,
+   "corner": 6.6525,
+   "rectangle": 234.378125,
+   "side": 44.713125,
+   "plain": 28.106875000000002,
+   "ours_over_coreless": 0.3122265554017976,
+   "corner_over_ours": 0.4765187804987241,
+   "possible_over_rectangle": 1.1890774789669472
+  },
+  "miss_50": {
+   "ours": 10.3425,
+   "corner": 4.192500000000001,
+   "rectangle": 233.266875,
+   "side": 39.80875,
+   "plain": 23.454375,
+   "ours_over_coreless": 0.2598046911797029,
+   "corner_over_ours": 0.40536620739666435,
+   "possible_over_rectangle": 1.1896915282120533
+  },
+  "miss_500": {
+   "ours": 6.375,
+   "corner": 3.0875,
+   "rectangle": 187.506875,
+   "side": 14.7575,
+   "plain": 12.10625,
+   "ours_over_coreless": 0.4319837370828392,
+   "corner_over_ours": 0.4843137254901961,
+   "possible_over_rectangle": 1.223338477589155
+  }
+ },
+ "copies 22, own": {
+  "pages": {
+   "ours": 36.958749999999995,
+   "corner": 11.9175,
+   "rectangle": 922.49125,
+   "side": 227.4075,
+   "plain": 82.04125,
+   "ours_over_coreless": 0.1625221243802425,
+   "corner_over_ours": 0.3224540873270877,
+   "possible_over_rectangle": 1.1391463062657774
+  },
+  "miss_50": {
+   "ours": 34.363749999999996,
+   "corner": 10.166250000000002,
+   "rectangle": 921.4549999999999,
+   "side": 225.6725,
+   "plain": 79.78,
+   "ours_over_coreless": 0.1522726517409077,
+   "corner_over_ours": 0.2958422756538504,
+   "possible_over_rectangle": 1.1393231356930074
+  },
+  "miss_500": {
+   "ours": 25.08125,
+   "corner": 8.5525,
+   "rectangle": 915.5250000000001,
+   "side": 167.02,
+   "plain": 53.5475,
+   "ours_over_coreless": 0.1501691414201892,
+   "corner_over_ours": 0.3409917767256417,
+   "possible_over_rectangle": 1.1423363643810929
+  }
+ },
+ "copies 22, shared": {
+  "pages": {
+   "ours": 31.56375,
+   "corner": 11.855,
+   "rectangle": 910.2262499999999,
+   "side": 245.43374999999997,
+   "plain": 82.03,
+   "ours_over_coreless": 0.1286039511680851,
+   "corner_over_ours": 0.3755890855807691,
+   "possible_over_rectangle": 1.1154671709368964
+  },
+  "miss_50": {
+   "ours": 28.668750000000003,
+   "corner": 9.86375,
+   "rectangle": 909.1975,
+   "side": 243.7225,
+   "plain": 79.9925,
+   "ours_over_coreless": 0.11762865554062511,
+   "corner_over_ours": 0.3440592980161325,
+   "possible_over_rectangle": 1.1156046953494703
+  },
+  "miss_500": {
+   "ours": 20.653750000000002,
+   "corner": 8.065000000000001,
+   "rectangle": 904.20875,
+   "side": 176.1175,
+   "plain": 52.465,
+   "ours_over_coreless": 0.11727255951282525,
+   "corner_over_ours": 0.39048598922713795,
+   "possible_over_rectangle": 1.1173774861170056
+  }
+ },
+ "reading_A_saving_grows": true,
+ "reading_B_shared_times_favour_cores": false
+}

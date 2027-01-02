@@ -1,0 +1,31 @@
+20:42:56 cpu 0 peak 38 MB start
+20:43:52 cpu 54 peak 1813 MB tracks 2024-04-10 equal to stored
+20:45:00 cpu 119 peak 2167 MB tracks 2024-10-10 equal to stored
+20:45:44 cpu 162 peak 2167 MB tracks 2024-01-10 equal to stored
+20:46:52 cpu 228 peak 2167 MB tracks 2024-07-10 equal to stored
+20:46:55 cpu 230 peak 2167 MB stream four days 565527 reports
+20:47:01 cpu 236 peak 2167 MB checkpoint four days 1 live 47116 8.8 s
+20:47:03 cpu 238 peak 2167 MB checkpoint four days 2 live 47258 10.4 s
+20:47:04 cpu 239 peak 2167 MB checkpoint four days 3 live 47256 12.1 s
+20:47:06 cpu 241 peak 2167 MB checkpoint four days 4 live 47168 13.8 s
+20:47:06 cpu 241 peak 2167 MB size done four days 13.8 s
+20:47:06 cpu 241 peak 2167 MB control 200 rows, 0 differ
+20:47:16 cpu 251 peak 2167 MB stream copies 5 2827164 reports
+20:47:48 cpu 283 peak 2167 MB checkpoint copies 5 1 live 235801 41.7 s
+20:48:00 cpu 295 peak 2167 MB checkpoint copies 5 2 live 236411 53.8 s
+20:48:11 cpu 306 peak 2167 MB checkpoint copies 5 3 live 236521 65.3 s
+20:48:23 cpu 318 peak 2167 MB checkpoint copies 5 4 live 236078 77.0 s
+20:48:23 cpu 318 peak 2167 MB size done copies 5 77.0 s
+20:49:06 cpu 360 peak 2292 MB stream copies 22 12438735 reports
+20:52:01 cpu 535 peak 2292 MB checkpoint copies 22 1 live 1036849 217.8 s
+20:53:07 cpu 599 peak 2292 MB checkpoint copies 22 2 live 1039697 283.5 s
+20:53:07 cpu 599 peak 2292 MB size done copies 22 283.5 s
+four days, own {'pages': {'ours': 7.018, 'corner': 3.998, 'rectangle': 61.404, 'side': 17.239, 'plain': 15.947, 'ours_over_coreless': 0.407, 'corner_over_ours': 0.57, 'possible_over_rectangle': 1.164}, 'miss_50': {'ours': 3.783, 'corner': 1.836, 'rectangle': 58.953, 'side': 10.766, 'plain': 11.058, 'ours_over_coreless': 0.351, 'corner_over_ours': 0.485, 'possible_over_rectangle': 1.184}, 'miss_500': {'ours': 2.271, 'corner': 1.363, 'rectangle': 10.864, 'side': 2.334, 'plain': 3.949, 'ours_over_coreless': 0.973, 'corner_over_ours': 0.6, 'possible_over_rectangle': 1.242}}
+four days, shared {'pages': {'ours': 7.018, 'corner': 3.998, 'rectangle': 61.404, 'side': 17.239, 'plain': 15.947, 'ours_over_coreless': 0.407, 'corner_over_ours': 0.57, 'possible_over_rectangle': 1.164}, 'miss_50': {'ours': 3.783, 'corner': 1.836, 'rectangle': 58.953, 'side': 10.766, 'plain': 11.058, 'ours_over_coreless': 0.351, 'corner_over_ours': 0.485, 'possible_over_rectangle': 1.184}, 'miss_500': {'ours': 2.271, 'corner': 1.363, 'rectangle': 10.864, 'side': 2.334, 'plain': 3.949, 'ours_over_coreless': 0.973, 'corner_over_ours': 0.6, 'possible_over_rectangle': 1.242}}
+copies 5, own {'pages': {'ours': 15.838, 'corner': 6.941, 'rectangle': 235.034, 'side': 46.673, 'plain': 29.092, 'ours_over_coreless': 0.339, 'corner_over_ours': 0.438, 'possible_over_rectangle': 1.235}, 'miss_50': {'ours': 12.254, 'corner': 4.17, 'rectangle': 233.998, 'side': 42.805, 'plain': 25.175, 'ours_over_coreless': 0.286, 'corner_over_ours': 0.34, 'possible_over_rectangle': 1.235}, 'miss_500': {'ours': 7.211, 'corner': 3.078, 'rectangle': 189.577, 'side': 14.913, 'plain': 13.175, 'ours_over_coreless': 0.484, 'corner_over_ours': 0.427, 'possible_over_rectangle': 1.278}}
+copies 5, shared {'pages': {'ours': 13.961, 'corner': 6.652, 'rectangle': 234.378, 'side': 44.713, 'plain': 28.107, 'ours_over_coreless': 0.312, 'corner_over_ours': 0.477, 'possible_over_rectangle': 1.189}, 'miss_50': {'ours': 10.342, 'corner': 4.193, 'rectangle': 233.267, 'side': 39.809, 'plain': 23.454, 'ours_over_coreless': 0.26, 'corner_over_ours': 0.405, 'possible_over_rectangle': 1.19}, 'miss_500': {'ours': 6.375, 'corner': 3.087, 'rectangle': 187.507, 'side': 14.758, 'plain': 12.106, 'ours_over_coreless': 0.432, 'corner_over_ours': 0.484, 'possible_over_rectangle': 1.223}}
+copies 22, own {'pages': {'ours': 36.959, 'corner': 11.918, 'rectangle': 922.491, 'side': 227.407, 'plain': 82.041, 'ours_over_coreless': 0.163, 'corner_over_ours': 0.322, 'possible_over_rectangle': 1.139}, 'miss_50': {'ours': 34.364, 'corner': 10.166, 'rectangle': 921.455, 'side': 225.673, 'plain': 79.78, 'ours_over_coreless': 0.152, 'corner_over_ours': 0.296, 'possible_over_rectangle': 1.139}, 'miss_500': {'ours': 25.081, 'corner': 8.553, 'rectangle': 915.525, 'side': 167.02, 'plain': 53.547, 'ours_over_coreless': 0.15, 'corner_over_ours': 0.341, 'possible_over_rectangle': 1.142}}
+copies 22, shared {'pages': {'ours': 31.564, 'corner': 11.855, 'rectangle': 910.226, 'side': 245.434, 'plain': 82.03, 'ours_over_coreless': 0.129, 'corner_over_ours': 0.376, 'possible_over_rectangle': 1.115}, 'miss_50': {'ours': 28.669, 'corner': 9.864, 'rectangle': 909.197, 'side': 243.722, 'plain': 79.993, 'ours_over_coreless': 0.118, 'corner_over_ours': 0.344, 'possible_over_rectangle': 1.116}, 'miss_500': {'ours': 20.654, 'corner': 8.065, 'rectangle': 904.209, 'side': 176.118, 'plain': 52.465, 'ours_over_coreless': 0.117, 'corner_over_ours': 0.39, 'possible_over_rectangle': 1.117}}
+reading_A_saving_grows True
+reading_B_shared_times_favour_cores False
+20:53:07 cpu 599 peak 2292 MB done

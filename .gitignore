@@ -11,4 +11,7 @@ dist/
 study/public/
 study/out/
 out/
+# the stored outputs of the later aircraft runs are part of the repository
+!study/upg1/out/
+!study/upg2/out/
 .hypothesis/
